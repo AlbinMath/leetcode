@@ -117,7 +117,7 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [2817. Minimum Absolute Difference Between Elements With Constraint](../../2501-3000/2817-minimum-absolute-difference-between-elements-with-constraint/)
 - [1984. Minimum Difference Between Highest and Lowest of K Scores](../../1501-2000/1984-minimum-difference-between-highest-and-lowest-of-k-scores/)
-- [3880. Minimum Absolute Difference Between Two Values](../../3501-4000/3880-minimum-absolute-difference-between-two-values/)
+- [2016. Maximum Difference Between Increasing Elements](../../2001-2500/2016-maximum-difference-between-increasing-elements/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/absolute-difference-between-maximum-and-minimum-k-elements/)

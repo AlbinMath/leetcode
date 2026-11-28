@@ -127,9 +127,9 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
+- [2185. Counting Words With a Given Prefix](../../2001-2500/2185-counting-words-with-a-given-prefix/)
 - [190. Reverse Bits](../../0001-0500/0190-reverse-bits/)
 - [191. Number of 1 Bits](../../0001-0500/0191-number-of-1-bits/)
-- [693. Binary Number with Alternating Bits](../../0501-1000/0693-binary-number-with-alternating-bits/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/counting-bits/)

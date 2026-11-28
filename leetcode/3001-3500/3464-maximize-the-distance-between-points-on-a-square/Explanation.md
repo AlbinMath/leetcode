@@ -148,9 +148,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [2943. Maximize Area of Square Hole in Grid](../../2501-3000/2943-maximize-area-of-square-hole-in-grid/)
-- [3143. Maximum Points Inside the Square](../../3001-3500/3143-maximum-points-inside-the-square/)
-- [1637. Widest Vertical Area Between Two Points Containing No Points](../../1501-2000/1637-widest-vertical-area-between-two-points-containing-no-points/)
+- [783. Minimum Distance Between BST Nodes](../../0501-1000/0783-minimum-distance-between-bst-nodes/)
+- [1184. Distance Between Bus Stops](../../1001-1500/1184-distance-between-bus-stops/)
+- [1385. Find the Distance Value Between Two Arrays](../../1001-1500/1385-find-the-distance-value-between-two-arrays/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximize-the-distance-between-points-on-a-square/)

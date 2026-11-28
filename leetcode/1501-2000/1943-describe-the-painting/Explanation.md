@@ -147,8 +147,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [1931. Painting a Grid With Three Different Colors](../../1501-2000/1931-painting-a-grid-with-three-different-colors/)
+- [2742. Painting the Walls](../../2501-3000/2742-painting-the-walls/)
 - [1. Two Sum](../../0001-0500/0001-two-sum/)
-- [49. Group Anagrams](../../0001-0500/0049-group-anagrams/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/describe-the-painting/)

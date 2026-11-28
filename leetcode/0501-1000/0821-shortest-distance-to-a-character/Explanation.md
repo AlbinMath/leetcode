@@ -116,9 +116,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2515. Shortest Distance to Target String in a Circular Array](../../2501-3000/2515-shortest-distance-to-target-string-in-a-circular-array/)
 - [3243. Shortest Distance After Road Addition Queries I](../../3001-3500/3243-shortest-distance-after-road-addition-queries-i/)
 - [3244. Shortest Distance After Road Addition Queries II](../../3001-3500/3244-shortest-distance-after-road-addition-queries-ii/)
-- [214. Shortest Palindrome](../../0001-0500/0214-shortest-palindrome/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/shortest-distance-to-a-character/)

@@ -152,9 +152,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
+- [3190. Find Minimum Operations to Make All Elements Divisible by Three](../../3001-3500/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/)
 - [3195. Find the Minimum Area to Cover All Ones I](../../3001-3500/3195-find-the-minimum-area-to-cover-all-ones-i/)
 - [3197. Find the Minimum Area to Cover All Ones II](../../3001-3500/3197-find-the-minimum-area-to-cover-all-ones-ii/)
-- [3341. Find Minimum Time to Reach Last Room I](../../3001-3500/3341-find-minimum-time-to-reach-last-room-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs/)

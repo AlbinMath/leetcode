@@ -94,8 +94,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [2216. Minimum Deletions to Make Array Beautiful](../../2001-2500/2216-minimum-deletions-to-make-array-beautiful/)
-- [3006. Find Beautiful Indices in the Given Array I](../../3001-3500/3006-find-beautiful-indices-in-the-given-array-i/)
-- [3008. Find Beautiful Indices in the Given Array II](../../3001-3500/3008-find-beautiful-indices-in-the-given-array-ii/)
+- [2834. Find the Minimum Possible Sum of a Beautiful Array](../../2501-3000/2834-find-the-minimum-possible-sum-of-a-beautiful-array/)
+- [2919. Minimum Increment Operations to Make Array Beautiful](../../2501-3000/2919-minimum-increment-operations-to-make-array-beautiful/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/beautiful-array/)

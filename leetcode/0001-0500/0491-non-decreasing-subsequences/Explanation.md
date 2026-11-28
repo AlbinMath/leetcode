@@ -112,7 +112,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [665. Non-decreasing Array](../../0501-1000/0665-non-decreasing-array/)
 - [2289. Steps to Make Array Non-decreasing](../../2001-2500/2289-steps-to-make-array-non-decreasing/)
-- [2945. Find Maximum Non-decreasing Array Length](../../2501-3000/2945-find-maximum-non-decreasing-array-length/)
+- [2771. Longest Non-decreasing Subarray From Two Arrays](../../2501-3000/2771-longest-non-decreasing-subarray-from-two-arrays/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/non-decreasing-subsequences/)

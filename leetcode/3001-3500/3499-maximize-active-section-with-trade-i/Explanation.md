@@ -176,8 +176,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3501. Maximize Active Section with Trade II](../../3501-4000/3501-maximize-active-section-with-trade-ii/)
-- [1817. Finding the Users Active Minutes](../../1501-2000/1817-finding-the-users-active-minutes/)
 - [849. Maximize Distance to Closest Person](../../0501-1000/0849-maximize-distance-to-closest-person/)
+- [1005. Maximize Sum Of Array After K Negations](../../1001-1500/1005-maximize-sum-of-array-after-k-negations/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximize-active-section-with-trade-i/)

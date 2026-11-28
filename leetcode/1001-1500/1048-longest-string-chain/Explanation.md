@@ -120,8 +120,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [1405. Longest Happy String](../../1001-1500/1405-longest-happy-string/)
+- [2609. Find the Longest Balanced Substring of a Binary String](../../2501-3000/2609-find-the-longest-balanced-substring-of-a-binary-string/)
 - [2745. Construct the Longest New String](../../2501-3000/2745-construct-the-longest-new-string/)
-- [646. Maximum Length of Pair Chain](../../0501-1000/0646-maximum-length-of-pair-chain/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/longest-string-chain/)

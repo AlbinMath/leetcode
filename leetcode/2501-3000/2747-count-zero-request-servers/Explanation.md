@@ -139,9 +139,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [1267. Count Servers that Communicate](../../1001-1500/1267-count-servers-that-communicate/)
 - [2169. Count Operations to Obtain Zero](../../2001-2500/2169-count-operations-to-obtain-zero/)
-- [38. Count and Say](../../0001-0500/0038-count-and-say/)
+- [1267. Count Servers that Communicate](../../1001-1500/1267-count-servers-that-communicate/)
+- [3067. Count Pairs of Connectable Servers in a Weighted Tree Network](../../3001-3500/3067-count-pairs-of-connectable-servers-in-a-weighted-tree-network/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-zero-request-servers/)

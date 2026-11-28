@@ -113,7 +113,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [1503. Last Moment Before All Ants Fall Out of a Plank](../../1501-2000/1503-last-moment-before-all-ants-fall-out-of-a-plank/)
 - [2032. Two Out of Three](../../2001-2500/2032-two-out-of-three/)
-- [62. Unique Paths](../../0001-0500/0062-unique-paths/)
+- [3028. Ant on the Boundary](../../3001-3500/3028-ant-on-the-boundary/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/out-of-boundary-paths/)

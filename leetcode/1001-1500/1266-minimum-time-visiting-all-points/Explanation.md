@@ -115,7 +115,7 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 ## Related Problems
 - [1443. Minimum Time to Collect All Apples in a Tree](../../1001-1500/1443-minimum-time-to-collect-all-apples-in-a-tree/)
 - [1723. Find Minimum Time to Finish All Jobs](../../1501-2000/1723-find-minimum-time-to-finish-all-jobs/)
-- [2589. Minimum Time to Complete All Tasks](../../2501-3000/2589-minimum-time-to-complete-all-tasks/)
+- [2167. Minimum Time to Remove All Cars Containing Illegal Goods](../../2001-2500/2167-minimum-time-to-remove-all-cars-containing-illegal-goods/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-time-visiting-all-points/)

@@ -108,8 +108,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [1013. Partition Array Into Three Parts With Equal Sum](../../1001-1500/1013-partition-array-into-three-parts-with-equal-sum/)
+- [2176. Count Equal and Divisible Pairs in an Array](../../2001-2500/2176-count-equal-and-divisible-pairs-in-an-array/)
 - [2966. Divide Array Into Arrays With Max Difference](../../2501-3000/2966-divide-array-into-arrays-with-max-difference/)
-- [3010. Divide an Array Into Subarrays With Minimum Cost I](../../3001-3500/3010-divide-an-array-into-subarrays-with-minimum-cost-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/divide-array-into-equal-pairs/)

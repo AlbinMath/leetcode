@@ -106,9 +106,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [179. Largest Number](../../0001-0500/0179-largest-number/)
+- [2264. Largest 3-Same-Digit Number in String](../../2001-2500/2264-largest-3-same-digit-number-in-string/)
 - [434. Number of Segments in a String](../../0001-0500/0434-number-of-segments-in-a-string/)
-- [586. Customer Placing the Largest Number of Orders](../../0501-1000/0586-customer-placing-the-largest-number-of-orders/)
+- [806. Number of Lines To Write String](../../0501-1000/0806-number-of-lines-to-write-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/largest-odd-number-in-string/)

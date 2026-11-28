@@ -145,9 +145,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [2932. Maximum Strong Pair XOR I](../../2501-3000/2932-maximum-strong-pair-xor-i/)
-- [2935. Maximum Strong Pair XOR II](../../2501-3000/2935-maximum-strong-pair-xor-ii/)
+- [2299. Strong Password Checker II](../../2001-2500/2299-strong-password-checker-ii/)
 - [1051. Height Checker](../../1001-1500/1051-height-checker/)
+- [2932. Maximum Strong Pair XOR I](../../2501-3000/2932-maximum-strong-pair-xor-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/strong-password-checker/)

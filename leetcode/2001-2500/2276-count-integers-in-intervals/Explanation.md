@@ -152,8 +152,8 @@ By utilizing **Heap**, each element is processed efficiently, ensuring optimal p
 
 ## Related Problems
 - [2180. Count Integers With Even Digit Sum](../../2001-2500/2180-count-integers-with-even-digit-sum/)
+- [2376. Count Special Integers](../../2001-2500/2376-count-special-integers/)
 - [2442. Count Number of Distinct Integers After Reverse Operations](../../2001-2500/2442-count-number-of-distinct-integers-after-reverse-operations/)
-- [2843.   Count Symmetric Integers](../../2501-3000/2843-count-symmetric-integers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-integers-in-intervals/)

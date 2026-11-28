@@ -130,9 +130,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [21. Merge Two Sorted Lists](../../0001-0500/0021-merge-two-sorted-lists/)
-- [23. Merge k Sorted Lists](../../0001-0500/0023-merge-k-sorted-lists/)
-- [56. Merge Intervals](../../0001-0500/0056-merge-intervals/)
+- [1203. Sort Items by Groups Respecting Dependencies](../../1001-1500/1203-sort-items-by-groups-respecting-dependencies/)
+- [1773. Count Items Matching a Rule](../../1501-2000/1773-count-items-matching-a-rule/)
+- [2146. K Highest Ranked Items Within a Price Range](../../2001-2500/2146-k-highest-ranked-items-within-a-price-range/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/merge-similar-items/)

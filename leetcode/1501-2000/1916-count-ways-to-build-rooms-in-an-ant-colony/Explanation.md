@@ -160,9 +160,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2466. Count Ways To Build Good Strings](../../2001-2500/2466-count-ways-to-build-good-strings/)
 - [1735. Count Ways to Make Array With Product](../../1501-2000/1735-count-ways-to-make-array-with-product/)
-- [2580. Count Ways to Group Overlapping Ranges](../../2501-3000/2580-count-ways-to-group-overlapping-ranges/)
-- [3725. Count Ways to Choose Coprime Integers from Rows](../../3501-4000/3725-count-ways-to-choose-coprime-integers-from-rows/)
+- [2320. Count Number of Ways to Place Houses](../../2001-2500/2320-count-number-of-ways-to-place-houses/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-ways-to-build-rooms-in-an-ant-colony/)

@@ -105,9 +105,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
+- [2919. Minimum Increment Operations to Make Array Beautiful](../../2501-3000/2919-minimum-increment-operations-to-make-array-beautiful/)
 - [1551. Minimum Operations to Make Array Equal](../../1501-2000/1551-minimum-operations-to-make-array-equal/)
 - [1558. Minimum Numbers of Function Calls to Make Target Array](../../1501-2000/1558-minimum-numbers-of-function-calls-to-make-target-array/)
-- [1671. Minimum Number of Removals to Make Mountain Array](../../1501-2000/1671-minimum-number-of-removals-to-make-mountain-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-increment-to-make-array-unique/)

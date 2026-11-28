@@ -136,7 +136,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [371. Sum of Two Integers](../../0001-0500/0371-sum-of-two-integers/)
 - [1317. Convert Integer to the Sum of Two No-Zero Integers](../../1001-1500/1317-convert-integer-to-the-sum-of-two-no-zero-integers/)
-- [3226. Number of Bit Changes to Make Two Integers Equal](../../3001-3500/3226-number-of-bit-changes-to-make-two-integers-equal/)
+- [2235. Add Two Integers](../../2001-2500/2235-add-two-integers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/divide-two-integers/)

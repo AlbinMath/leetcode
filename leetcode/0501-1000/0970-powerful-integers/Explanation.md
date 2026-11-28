@@ -116,9 +116,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2999. Count the Number of Powerful Integers](../../2501-3000/2999-count-the-number-of-powerful-integers/)
 - [29. Divide Two Integers](../../0001-0500/0029-divide-two-integers/)
 - [371. Sum of Two Integers](../../0001-0500/0371-sum-of-two-integers/)
-- [600. Non-negative Integers without Consecutive Ones](../../0501-1000/0600-non-negative-integers-without-consecutive-ones/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/powerful-integers/)

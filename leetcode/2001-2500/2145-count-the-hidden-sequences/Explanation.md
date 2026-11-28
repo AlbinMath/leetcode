@@ -130,8 +130,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2954. Count the Number of Infection Sequences](../../2501-3000/2954-count-the-number-of-infection-sequences/)
+- [3320. Count The Number of Winning Sequences](../../3001-3500/3320-count-the-number-of-winning-sequences/)
 - [3850. Count Sequences to K](../../3501-4000/3850-count-sequences-to-k/)
-- [4002. Count Valid Sequences](../../4001-4500/4002-count-valid-sequences/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-the-hidden-sequences/)

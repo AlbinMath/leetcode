@@ -159,8 +159,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3382. Maximum Area Rectangle With Point Constraints II](../../3001-3500/3382-maximum-area-rectangle-with-point-constraints-ii/)
-- [223. Rectangle Area](../../0001-0500/0223-rectangle-area/)
-- [850. Rectangle Area II](../../0501-1000/0850-rectangle-area-ii/)
+- [3000. Maximum Area of Longest Diagonal Rectangle](../../2501-3000/3000-maximum-area-of-longest-diagonal-rectangle/)
+- [1465. Maximum Area of a Piece of Cake After Horizontal and Vertical Cuts](../../1001-1500/1465-maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-area-rectangle-with-point-constraints-i/)

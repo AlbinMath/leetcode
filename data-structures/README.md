@@ -6,20 +6,22 @@ A comprehensive catalog of data structures utilized across all solved LeetCode p
 
 | Data Structure | Solved Count | Hub Link |
 |---|---|---|
-| **Array** | 1270 problems | [Browse Array](./array.md) |
+| **Array** | 1402 problems | [Browse Array](./array.md) |
 | **Array / Hash Set** | 48 problems | [Browse Array / Hash Set](./array-hash-set.md) |
-| **DP Table / Array** | 200 problems | [Browse DP Table / Array](./dp-table-array.md) |
-| **Dictionary / Hash Map** | 455 problems | [Browse Dictionary / Hash Map](./dictionary-hash-map.md) |
+| **Array / Priority Queue** | 1 problems | [Browse Array / Priority Queue](./array-priority-queue.md) |
+| **DP Table / Array** | 213 problems | [Browse DP Table / Array](./dp-table-array.md) |
+| **Dictionary / Hash Map** | 456 problems | [Browse Dictionary / Hash Map](./dictionary-hash-map.md) |
 | **Heap / Priority Queue** | 23 problems | [Browse Heap / Priority Queue](./heap-priority-queue.md) |
-| **Integer Bitmask** | 148 problems | [Browse Integer Bitmask](./integer-bitmask.md) |
+| **Integer Bitmask** | 153 problems | [Browse Integer Bitmask](./integer-bitmask.md) |
+| **Linked List** | 2 problems | [Browse Linked List](./linked-list.md) |
 | **Linked List / Pointer** | 17 problems | [Browse Linked List / Pointer](./linked-list-pointer.md) |
-| **Prefix Array** | 48 problems | [Browse Prefix Array](./prefix-array.md) |
-| **Primitive Types** | 146 problems | [Browse Primitive Types](./primitive-types.md) |
-| **Recursion Tree** | 56 problems | [Browse Recursion Tree](./recursion-tree.md) |
+| **Prefix Array** | 50 problems | [Browse Prefix Array](./prefix-array.md) |
+| **Primitive Types** | 152 problems | [Browse Primitive Types](./primitive-types.md) |
+| **Recursion Tree** | 57 problems | [Browse Recursion Tree](./recursion-tree.md) |
 | **Relational Table** | 88 problems | [Browse Relational Table](./relational-table.md) |
-| **Sorted Array** | 173 problems | [Browse Sorted Array](./sorted-array.md) |
-| **Stack** | 222 problems | [Browse Stack](./stack.md) |
-| **Tree / Graph / Grid** | 121 problems | [Browse Tree / Graph / Grid](./tree-graph-grid.md) |
+| **Sorted Array** | 174 problems | [Browse Sorted Array](./sorted-array.md) |
+| **Stack** | 223 problems | [Browse Stack](./stack.md) |
+| **Tree / Graph / Grid** | 130 problems | [Browse Tree / Graph / Grid](./tree-graph-grid.md) |
 | **Trie Node** | 8 problems | [Browse Trie Node](./trie-node.md) |
 
 ---

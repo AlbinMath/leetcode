@@ -142,8 +142,8 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 
 ## Related Problems
 - [2039. The Time When the Network Becomes Idle](../../2001-2500/2039-the-time-when-the-network-becomes-idle/)
-- [1883. Minimum Skips to Arrive at Meeting On Time](../../1501-2000/1883-minimum-skips-to-arrive-at-meeting-on-time/)
-- [2127. Maximum Employees to Be Invited to a Meeting](../../2001-2500/2127-maximum-employees-to-be-invited-to-a-meeting/)
+- [2008. Maximum Earnings From Taxi](../../2001-2500/2008-maximum-earnings-from-taxi/)
+- [849. Maximize Distance to Closest Person](../../0501-1000/0849-maximize-distance-to-closest-person/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximize-meeting-earnings-with-idle-gaps/)

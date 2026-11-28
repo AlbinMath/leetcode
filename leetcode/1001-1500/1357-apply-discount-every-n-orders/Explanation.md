@@ -157,9 +157,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [1475. Final Prices With a Special Discount in a Shop](../../1001-1500/1475-final-prices-with-a-special-discount-in-a-shop/)
-- [2144. Minimum Cost of Buying Candies With Discount](../../2001-2500/2144-minimum-cost-of-buying-candies-with-discount/)
+- [2288. Apply Discount to Prices](../../2001-2500/2288-apply-discount-to-prices/)
 - [2460. Apply Operations to an Array](../../2001-2500/2460-apply-operations-to-an-array/)
+- [2546. Apply Bitwise Operations to Make Strings Equal](../../2501-3000/2546-apply-bitwise-operations-to-make-strings-equal/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/)

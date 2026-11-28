@@ -127,7 +127,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [2058. Find the Minimum and Maximum Number of Nodes Between Critical Points](../../2001-2500/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/)
 - [2576. Find the Maximum Number of Marked Indices](../../2501-3000/2576-find-the-maximum-number-of-marked-indices/)
-- [3020. Find the Maximum Number of Elements in Subset](../../3001-3500/3020-find-the-maximum-number-of-elements-in-subset/)
+- [2769. Find the Maximum Achievable Number](../../2501-3000/2769-find-the-maximum-achievable-number/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-maximum-number-of-string-pairs/)

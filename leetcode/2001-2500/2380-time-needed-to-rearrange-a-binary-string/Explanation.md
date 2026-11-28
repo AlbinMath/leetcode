@@ -118,7 +118,7 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 ## Related Problems
 - [1376. Time Needed to Inform All Employees](../../1001-1500/1376-time-needed-to-inform-all-employees/)
 - [2073. Time Needed to Buy Tickets](../../2001-2500/2073-time-needed-to-buy-tickets/)
-- [606. Construct String from Binary Tree](../../0501-1000/0606-construct-string-from-binary-tree/)
+- [2385. Amount of Time for Binary Tree to Be Infected](../../2001-2500/2385-amount-of-time-for-binary-tree-to-be-infected/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/time-needed-to-rearrange-a-binary-string/)

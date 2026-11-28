@@ -136,7 +136,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [882. Reachable Nodes In Subdivided Graph](../../0501-1000/0882-reachable-nodes-in-subdivided-graph/)
 - [2543. Check if Point Is Reachable](../../2501-3000/2543-check-if-point-is-reachable/)
-- [2858. Minimum Edge Reversals So Every Node Is Reachable](../../2501-3000/2858-minimum-edge-reversals-so-every-node-is-reachable/)
+- [2849. Determine if a Cell Is Reachable at a Given Time](../../2501-3000/2849-determine-if-a-cell-is-reachable-at-a-given-time/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/reachable-nodes-with-restrictions/)

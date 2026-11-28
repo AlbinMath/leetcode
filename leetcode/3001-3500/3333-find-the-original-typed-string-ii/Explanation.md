@@ -146,9 +146,9 @@ By utilizing **Sliding Window**, each element is processed efficiently, ensuring
 - **Follow-up:** How do you handle non-positive integer values in subarray sum windows?
 
 ## Related Problems
+- [3330. Find the Original Typed String I](../../3001-3500/3330-find-the-original-typed-string-i/)
 - [28. Find the Index of the First Occurrence in a String](../../0001-0500/0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - [438. Find All Anagrams in a String](../../0001-0500/0438-find-all-anagrams-in-a-string/)
-- [833. Find And Replace in String](../../0501-1000/0833-find-and-replace-in-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-original-typed-string-ii/)

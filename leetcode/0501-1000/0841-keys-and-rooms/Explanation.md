@@ -124,7 +124,7 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [650. 2 Keys Keyboard](../../0501-1000/0650-2-keys-keyboard/)
 - [864. Shortest Path to Get All Keys](../../0501-1000/0864-shortest-path-to-get-all-keys/)
-- [1916. Count Ways to Build Rooms in an Ant Colony](../../1501-2000/1916-count-ways-to-build-rooms-in-an-ant-colony/)
+- [3019. Number of Changing Keys](../../3001-3500/3019-number-of-changing-keys/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/keys-and-rooms/)

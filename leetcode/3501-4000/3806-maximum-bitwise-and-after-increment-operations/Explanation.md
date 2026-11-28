@@ -131,8 +131,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [2317. Maximum XOR After Operations ](../../2001-2500/2317-maximum-xor-after-operations/)
+- [2925. Maximum Score After Applying Operations on a Tree](../../2501-3000/2925-maximum-score-after-applying-operations-on-a-tree/)
 - [3035. Maximum Palindromes After Operations](../../3001-3500/3035-maximum-palindromes-after-operations/)
-- [3346. Maximum Frequency of an Element After Performing Operations I](../../3001-3500/3346-maximum-frequency-of-an-element-after-performing-operations-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-bitwise-and-after-increment-operations/)

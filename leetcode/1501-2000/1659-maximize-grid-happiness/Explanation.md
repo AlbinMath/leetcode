@@ -225,8 +225,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [3075. Maximize Happiness of Selected Children](../../3001-3500/3075-maximize-happiness-of-selected-children/)
 - [2943. Maximize Area of Square Hole in Grid](../../2501-3000/2943-maximize-area-of-square-hole-in-grid/)
+- [3075. Maximize Happiness of Selected Children](../../3001-3500/3075-maximize-happiness-of-selected-children/)
 - [840. Magic Squares In Grid](../../0501-1000/0840-magic-squares-in-grid/)
 
 ## LeetCode

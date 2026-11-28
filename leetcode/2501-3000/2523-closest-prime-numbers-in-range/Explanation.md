@@ -158,7 +158,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [201. Bitwise AND of Numbers Range](../../0001-0500/0201-bitwise-and-of-numbers-range/)
 - [1523. Count Odd Numbers in an Interval Range](../../1501-2000/1523-count-odd-numbers-in-an-interval-range/)
-- [3751. Total Waviness of Numbers in Range I](../../3501-4000/3751-total-waviness-of-numbers-in-range-i/)
+- [2801. Count Stepping Numbers in Range](../../2501-3000/2801-count-stepping-numbers-in-range/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/closest-prime-numbers-in-range/)

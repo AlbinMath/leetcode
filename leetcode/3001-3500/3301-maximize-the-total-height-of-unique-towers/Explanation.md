@@ -1,7 +1,7 @@
 # LeetCode 3301: Maximize the Total Height of Unique Towers
 
 **LeetCode Problem #3301 — Maximize the Total Height of Unique Towers**
-Solve LeetCode Maximize the Total Height of Unique Towers using JavaScript and Math & Logic. This solution finds the optimal result using Mathematical Simulation & Modular Arithmetic in O(n) time.
+Solve LeetCode Maximize the Total Height of Unique Towers using JavaScript and Tree & Graph. This solution finds the optimal result using Depth-First Search (DFS) / Breadth-First Search (BFS) in O(n) time.
 
 ## Problem Information
 | Property | Value |
@@ -10,11 +10,11 @@ Solve LeetCode Maximize the Total Height of Unique Towers using JavaScript and M
 | LeetCode | #3301 |
 | Difficulty | Medium |
 | Language | JavaScript |
-| Algorithm | Mathematical Simulation & Modular Arithmetic |
-| Data Structure | Primitive Types |
-| Pattern | Math & Logic |
+| Algorithm | Depth-First Search (DFS) / Breadth-First Search (BFS) |
+| Data Structure | Tree / Graph / Grid |
+| Pattern | Tree & Graph |
 | Time Complexity | O(n) |
-| Space Complexity | O(1) |
+| Space Complexity | O(n) |
 
 ## Problem Statement
 You are given an array `maximumHeight`, where `maximumHeight[i]` denotes the **maximum** height the `i^th` tower can be assigned.
@@ -47,7 +47,7 @@ Return the **maximum** possible total sum of the tower heights. If it's not poss
 - **Explanation:** It's impossible to assign positive heights to each index so that no two towers have the same height.
 
 ## Key Insight
-Leverage **Math & Logic** with **Primitive Types** to process inputs efficiently and achieve optimal time and space complexity.
+Leverage **Tree & Graph** with **Tree / Graph / Grid** to process inputs efficiently and achieve optimal time and space complexity.
 
 ## Approach
 To solve **Maximize the Total Height of Unique Towers**, we observe the problem requirements and utilize the **Array / General** technique. We iterate through the inputs using **In-Place Array Traversal & Index Mapping**, leveraging a **Array** to efficiently manage state and achieve optimal complexity.
@@ -59,7 +59,7 @@ To solve **Maximize the Total Height of Unique Towers**, we observe the problem 
 
 ## Example Walkthrough
 1. **Input State:** We begin with `maximumHeight = [2,3,4,3]`.
-2. **Processing Steps:** We apply **Mathematical Simulation & Modular Arithmetic** using our **Primitive Types**:
+2. **Processing Steps:** We apply **Depth-First Search (DFS) / Breadth-First Search (BFS)** using our **Tree / Graph / Grid**:
    - Initialize the state according to the problem setup.
    - Trace intermediate operations and invariant checks.
 3. **Result:** Arrive at the expected output `10`.
@@ -67,14 +67,16 @@ To solve **Maximize the Total Height of Unique Towers**, we observe the problem 
 
 ## Complexity Analysis
 - **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
-- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Primitive Types.
+- **Space Complexity:** O(n) — Memory footprint corresponds to auxiliary storage for Tree / Graph / Grid.
 
 ## Pattern
-**Math & Logic**
+**Tree & Graph**
 
 ## Topics
-- Math
-- Simulation
+- Tree
+- Graph
+- DFS
+- BFS
 
 ## Language
 JavaScript
@@ -105,7 +107,7 @@ var maximumTotalSum = function(maximumHeight) {
 ```
 
 ## Why This Works
-By utilizing **Math & Logic**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+By utilizing **Tree & Graph**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
 
 ## Common Mistakes
 1. Missing edge cases (empty inputs, boundary limits, negative values).
@@ -117,9 +119,9 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [3196. Maximize Total Cost of Alternating Subarrays](../../3001-3500/3196-maximize-total-cost-of-alternating-subarrays/)
 - [310. Minimum Height Trees](../../0001-0500/0310-minimum-height-trees/)
 - [406. Queue Reconstruction by Height](../../0001-0500/0406-queue-reconstruction-by-height/)
-- [1051. Height Checker](../../1001-1500/1051-height-checker/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximize-the-total-height-of-unique-towers/)

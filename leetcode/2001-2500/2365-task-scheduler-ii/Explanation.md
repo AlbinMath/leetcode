@@ -143,8 +143,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [621. Task Scheduler](../../0501-1000/0621-task-scheduler/)
+- [2432. The Employee That Worked on the Longest Task](../../2001-2500/2432-the-employee-that-worked-on-the-longest-task/)
 - [3408. Design Task Manager](../../3001-3500/3408-design-task-manager/)
-- [1. Two Sum](../../0001-0500/0001-two-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/task-scheduler-ii/)

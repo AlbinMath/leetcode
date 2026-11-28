@@ -11,6 +11,7 @@ A collection of LeetCode problems solved using **Backtracking** pattern techniqu
 | 1863 | [Sum of All Subset XOR Totals](../leetcode/1501-2000/1863-sum-of-all-subset-xor-totals/) | C++ | O(n) | O(1) | [Explanation](../leetcode/1501-2000/1863-sum-of-all-subset-xor-totals/Explanation.md) |
 | 1920 | [Build Array from Permutation](../leetcode/1501-2000/1920-build-array-from-permutation/) | C++ | O(n) | O(1) | [Explanation](../leetcode/1501-2000/1920-build-array-from-permutation/Explanation.md) |
 | 2717 | [Semi-Ordered Permutation](../leetcode/2501-3000/2717-semi-ordered-permutation/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/2501-3000/2717-semi-ordered-permutation/Explanation.md) |
+| 3146 | [Permutation Difference between Two Strings](../leetcode/3001-3500/3146-permutation-difference-between-two-strings/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3146-permutation-difference-between-two-strings/Explanation.md) |
 
 ### Medium
 

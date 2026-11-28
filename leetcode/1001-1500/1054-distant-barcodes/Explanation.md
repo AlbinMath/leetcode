@@ -102,9 +102,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
+- [2200. Find All K-Distant Indices in an Array](../../2001-2500/2200-find-all-k-distant-indices-in-an-array/)
 - [4051. Count Subarrays with Distant Sums](../../4001-4500/4051-count-subarrays-with-distant-sums/)
 - [1. Two Sum](../../0001-0500/0001-two-sum/)
-- [49. Group Anagrams](../../0001-0500/0049-group-anagrams/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/distant-barcodes/)

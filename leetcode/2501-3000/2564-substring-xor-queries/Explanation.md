@@ -129,8 +129,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [1310. XOR Queries of a Subarray](../../1001-1500/1310-xor-queries-of-a-subarray/)
+- [3277. Maximum XOR Score Subarray Queries](../../3001-3500/3277-maximum-xor-score-subarray-queries/)
 - [3653. XOR After Range Multiplication Queries I](../../3501-4000/3653-xor-after-range-multiplication-queries-i/)
-- [3655. XOR After Range Multiplication Queries II](../../3501-4000/3655-xor-after-range-multiplication-queries-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/substring-xor-queries/)

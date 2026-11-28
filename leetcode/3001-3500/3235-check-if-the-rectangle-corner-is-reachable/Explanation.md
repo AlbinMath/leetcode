@@ -158,8 +158,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2543. Check if Point Is Reachable](../../2501-3000/2543-check-if-point-is-reachable/)
+- [2849. Determine if a Cell Is Reachable at a Given Time](../../2501-3000/2849-determine-if-a-cell-is-reachable-at-a-given-time/)
 - [1003. Check If Word Is Valid After Substitutions](../../1001-1500/1003-check-if-word-is-valid-after-substitutions/)
-- [1232. Check If It Is a Straight Line](../../1001-1500/1232-check-if-it-is-a-straight-line/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/check-if-the-rectangle-corner-is-reachable/)

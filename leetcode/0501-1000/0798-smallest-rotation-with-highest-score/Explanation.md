@@ -127,8 +127,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [2049. Count Nodes With the Highest Score](../../2001-2500/2049-count-nodes-with-the-highest-score/)
+- [2155. All Divisions With the Highest Score of a Binary Array](../../2001-2500/2155-all-divisions-with-the-highest-score-of-a-binary-array/)
 - [2374. Node With Highest Edge Score](../../2001-2500/2374-node-with-highest-edge-score/)
-- [1886. Determine Whether Matrix Can Be Obtained By Rotation](../../1501-2000/1886-determine-whether-matrix-can-be-obtained-by-rotation/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/smallest-rotation-with-highest-score/)

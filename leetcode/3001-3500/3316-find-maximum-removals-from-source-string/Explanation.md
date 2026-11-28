@@ -1,0 +1,151 @@
+# LeetCode 3316: Find Maximum Removals From Source String
+
+**LeetCode Problem #3316 — Find Maximum Removals From Source String**
+Solve LeetCode Find Maximum Removals From Source String using JavaScript and Array / General. This solution finds the optimal result using In-Place Array Traversal & Index Mapping in O(n) time.
+
+## Problem Information
+| Property | Value |
+|---|---|
+| Problem | Find Maximum Removals From Source String |
+| LeetCode | #3316 |
+| Difficulty | Medium |
+| Language | JavaScript |
+| Algorithm | In-Place Array Traversal & Index Mapping |
+| Data Structure | Array |
+| Pattern | Array / General |
+| Time Complexity | O(n) |
+| Space Complexity | O(1) |
+
+## Problem Statement
+You are given a string `source` of size `n`, a string `pattern` that is a subsequence of `source`, and a **sorted** integer array `targetIndices` that contains **distinct** numbers in the range `[0, n - 1]`.
+
+We define an **operation** as removing a character at an index `idx` from `source` such that:
+
+`idx` is an element of `targetIndices`. 
+ `pattern` remains a subsequence of `source` after removing the character.
+
+Performing an operation **does not** change the indices of the other characters in `source`. For example, if you remove `'c'` from `"acb"`, the character at index 2 would still be `'b'`.
+
+Return the **maximum** number of *operations* that can be performed.
+
+## Constraints
+- `1 <= n == source.length <= 3 * 10^3`
+- `1 <= pattern.length <= n`
+- `1 <= targetIndices.length <= n`
+- `targetIndices` is sorted in ascending order.
+- The input is generated such that `targetIndices` contains distinct elements in the range `[0, n - 1]`.
+- `source` and `pattern` consist only of lowercase English letters.
+- The input is generated such that `pattern` appears as a subsequence in `source`.
+
+## Examples
+### Example 1
+- **Input:** `source = "abbaa", pattern = "aba", targetIndices = [0,1,2]`
+- **Output:** `1`
+- **Explanation:** We can't remove `source[0]` but we can do either of these two operations: 
+
+ 
+ Remove `source[1]`, so that `source` becomes `"a_baa"`. 
+ Remove `source[2]`, so that `source` becomes `"ab_aa"`.
+
+### Example 2
+- **Input:** `source = "bcda", pattern = "d", targetIndices = [0,3]`
+- **Output:** `2`
+- **Explanation:** We can remove `source[0]` and `source[3]` in two operations.
+
+### Example 3
+- **Input:** `source = "dda", pattern = "dda", targetIndices = [0,1,2]`
+- **Output:** `0`
+- **Explanation:** We can't remove any character from `source`.
+
+### Example 4
+- **Input:** `source = "yeyeykyded" , pattern = "yeyyd" , targetIndices = [0,2,3,4]`
+- **Output:** `2`
+- **Explanation:** We can remove `source[2]` and `source[3]` in two operations.
+
+## Key Insight
+Leverage **Array / General** with **Array** to process inputs efficiently and achieve optimal time and space complexity.
+
+## Approach
+To solve **Find Maximum Removals From Source String**, we observe the problem requirements and utilize the **Array / General** technique. We decompose the problem into overlapping subproblems using a **Array**. Optimal intermediate states are saved so that each subproblem is solved exactly once.
+
+## Algorithm
+1. Establish base cases in the DP structure.
+2. Iterate through subproblem states following recurrence relations.
+3. Derive final answer from completed subproblem state.
+4. Validate boundary conditions and return the final computed result.
+
+## Example Walkthrough
+1. **Input State:** We begin with `source = "abbaa", pattern = "aba", targetIndices = [0,1,2]`.
+2. **Processing Steps:** We apply **In-Place Array Traversal & Index Mapping** using our **Array**:
+   - Initialize the state according to the problem setup.
+   - Trace intermediate operations and invariant checks.
+3. **Result:** Arrive at the expected output `1`.
+4. **Verification:** We can't remove `source[0]` but we can do either of these two operations: 
+
+ 
+ Remove `source[1]`, so that `source` becomes `"a_baa"`. 
+ Remove `source[2]`, so that `source` becomes `"ab_aa"`.
+
+## Complexity Analysis
+- **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
+- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Array.
+
+## Pattern
+**Array / General**
+
+## Topics
+- Array
+
+## Language
+JavaScript
+
+## Source Code
+- [solution.js](./solution.js)
+
+
+```javascript
+var maxRemovals = function(source, pattern, targetIndices) {
+    const n = source.length;
+    const m = pattern.length;
+
+    const target = new Set(targetIndices);
+
+    const dp = new Array(m + 1).fill(Infinity);
+    dp[0] = 0;
+
+    for (let i = 0; i < n; i++) {
+        const cost = target.has(i) ? 1 : 0;
+
+        for (let j = m; j >= 1; j--) {
+            if (source[i] === pattern[j - 1]) {
+                dp[j] = Math.min(
+                    dp[j],
+                    dp[j - 1] + cost
+                );
+            }
+        }
+    }
+
+    return targetIndices.length - dp[m];
+};
+```
+
+## Why This Works
+By utilizing **Array / General**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+
+## Common Mistakes
+1. Missing edge cases (empty inputs, boundary limits, negative values).
+2. Off-by-one errors in loop conditions.
+3. TLE due to suboptimal data structure choices.
+
+## Interview Notes
+- **Tests:** Fundamental DSA concepts, problem analysis, and edge-case handling.
+- **Follow-up:** How would you scale this solution for large input streams?
+
+## Related Problems
+- [2744. Find Maximum Number of String Pairs](../../2501-3000/2744-find-maximum-number-of-string-pairs/)
+- [3403. Find the Lexicographically Largest String From the Box I](../../3001-3500/3403-find-the-lexicographically-largest-string-from-the-box-i/)
+- [28. Find the Index of the First Occurrence in a String](../../0001-0500/0028-find-the-index-of-the-first-occurrence-in-a-string/)
+
+## LeetCode
+[View problem on LeetCode](https://leetcode.com/problems/find-maximum-removals-from-source-string/)

@@ -114,8 +114,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [1371. Find the Longest Substring Containing Vowels in Even Counts](../../1001-1500/1371-find-the-longest-substring-containing-vowels-in-even-counts/)
+- [2609. Find the Longest Balanced Substring of a Binary String](../../2501-3000/2609-find-the-longest-balanced-substring-of-a-binary-string/)
 - [2730. Find the Longest Semi-Repetitive Substring](../../2501-3000/2730-find-the-longest-semi-repetitive-substring/)
-- [2981. Find Longest Special Substring That Occurs Thrice I](../../2501-3000/2981-find-longest-special-substring-that-occurs-thrice-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-longest-awesome-substring/)

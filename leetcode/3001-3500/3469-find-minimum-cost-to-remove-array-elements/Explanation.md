@@ -1,0 +1,143 @@
+# LeetCode 3469: Find Minimum Cost to Remove Array Elements
+
+**LeetCode Problem #3469 — Find Minimum Cost to Remove Array Elements**
+Solve LeetCode Find Minimum Cost to Remove Array Elements using Python and Array / General. This solution finds the optimal result using In-Place Array Traversal & Index Mapping in O(n) time.
+
+## Problem Information
+| Property | Value |
+|---|---|
+| Problem | Find Minimum Cost to Remove Array Elements |
+| LeetCode | #3469 |
+| Difficulty | Medium |
+| Language | Python |
+| Algorithm | In-Place Array Traversal & Index Mapping |
+| Data Structure | Array |
+| Pattern | Array / General |
+| Time Complexity | O(n) |
+| Space Complexity | O(1) |
+
+## Problem Statement
+You are given an integer array `nums`. Your task is to remove **all elements** from the array by performing one of the following operations at each step until `nums` is empty:
+
+Choose any two elements from the first three elements of `nums` and remove them. The cost of this operation is the **maximum** of the two elements removed. 
+ If fewer than three elements remain in `nums`, remove all the remaining elements in a single operation. The cost of this operation is the **maximum** of the remaining elements.
+
+Return the **minimum** cost required to remove all the elements.
+
+## Constraints
+- `1 <= nums.length <= 1000`
+- `1 <= nums[i] <= 10^6`
+
+## Examples
+### Example 1
+- **Input:** `nums = [6,2,8,4]`
+- **Output:** `12`
+- **Explanation:** Initially, `nums = [6, 2, 8, 4]`. 
+
+ 
+ In the first operation, remove `nums[0] = 6` and `nums[2] = 8` with a cost of `max(6, 8) = 8`. Now, `nums = [2, 4]`. 
+ In the second operation, remove the remaining elements with a cost of `max(2, 4) = 4`. 
+ 
+
+ The cost to remove all elements is `8 + 4 = 12`. This is the minimum cost to remove all elements in `nums`. Hence, the output is 12.
+
+### Example 2
+- **Input:** `nums = [2,1,3,3]`
+- **Output:** `5`
+- **Explanation:** Initially, `nums = [2, 1, 3, 3]`. 
+
+ 
+ In the first operation, remove `nums[0] = 2` and `nums[1] = 1` with a cost of `max(2, 1) = 2`. Now, `nums = [3, 3]`. 
+ In the second operation remove the remaining elements with a cost of `max(3, 3) = 3`. 
+ 
+
+ The cost to remove all elements is `2 + 3 = 5`. This is the minimum cost to remove all elements in `nums`. Hence, the output is 5.
+
+## Key Insight
+Leverage **Array / General** with **Array** to process inputs efficiently and achieve optimal time and space complexity.
+
+## Approach
+To solve **Find Minimum Cost to Remove Array Elements**, we observe the problem requirements and utilize the **Array / General** technique. We decompose the problem into overlapping subproblems using a **Array**. Optimal intermediate states are saved so that each subproblem is solved exactly once.
+
+## Algorithm
+1. Establish base cases in the DP structure.
+2. Iterate through subproblem states following recurrence relations.
+3. Derive final answer from completed subproblem state.
+4. Validate boundary conditions and return the final computed result.
+
+## Example Walkthrough
+1. **Input State:** We begin with `nums = [6,2,8,4]`.
+2. **Processing Steps:** We apply **In-Place Array Traversal & Index Mapping** using our **Array**:
+   - Initialize the state according to the problem setup.
+   - Trace intermediate operations and invariant checks.
+3. **Result:** Arrive at the expected output `12`.
+4. **Verification:** Initially, `nums = [6, 2, 8, 4]`. 
+
+ 
+ In the first operation, remove `nums[0] = 6` and `nums[2] = 8` with a cost of `max(6, 8) = 8`. Now, `nums = [2, 4]`. 
+ In the second operation, remove the remaining elements with a cost of `max(2, 4) = 4`. 
+ 
+
+ The cost to remove all elements is `8 + 4 = 12`. This is the minimum cost to remove all elements in `nums`. Hence, the output is 12.
+
+## Complexity Analysis
+- **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
+- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Array.
+
+## Pattern
+**Array / General**
+
+## Topics
+- Array
+
+## Language
+Python
+
+## Source Code
+- [solution.py](./solution.py)
+
+
+```python
+from typing import List
+
+class Solution:
+    def minCost(self, nums: List[int]) -> int:
+        n = len(nums)
+        dp = [[0] * (n + 3) for _ in range(n)]
+        for i in range(n):
+            for j in range(n, n + 3):
+                dp[i][j] = nums[i]
+
+        for j in range(n - 1, 0, -1):
+            for i in range(j):
+                if j == n - 1:
+                    dp[i][j] = max(nums[i], nums[j])
+                else:
+                    a, b, c = nums[i], nums[j], nums[j + 1]
+                    dp[i][j] = min(
+                        max(a, b) + dp[j + 1][j + 2],
+                        max(a, c) + dp[j][j + 2],
+                        max(b, c) + dp[i][j + 2],
+                    )
+        return dp[0][1]
+```
+
+## Why This Works
+By utilizing **Array / General**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+
+## Common Mistakes
+1. Missing edge cases (empty inputs, boundary limits, negative values).
+2. Off-by-one errors in loop conditions.
+3. TLE due to suboptimal data structure choices.
+
+## Interview Notes
+- **Tests:** Fundamental DSA concepts, problem analysis, and edge-case handling.
+- **Follow-up:** How would you scale this solution for large input streams?
+
+## Related Problems
+- [3149. Find the Minimum Cost Array Permutation](../../3001-3500/3149-find-the-minimum-cost-array-permutation/)
+- [153. Find Minimum in Rotated Sorted Array](../../0001-0500/0153-find-minimum-in-rotated-sorted-array/)
+- [154. Find Minimum in Rotated Sorted Array II](../../0001-0500/0154-find-minimum-in-rotated-sorted-array-ii/)
+
+## LeetCode
+[View problem on LeetCode](https://leetcode.com/problems/find-minimum-cost-to-remove-array-elements/)

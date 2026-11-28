@@ -115,9 +115,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [3575. Maximum Good Subtree Score](../../3501-4000/3575-maximum-good-subtree-score/)
 - [3026. Maximum Good Subarray Sum](../../3001-3500/3026-maximum-good-subarray-sum/)
-- [1255. Maximum Score Words Formed by Letters](../../1001-1500/1255-maximum-score-words-formed-by-letters/)
+- [3277. Maximum XOR Score Subarray Queries](../../3001-3500/3277-maximum-xor-score-subarray-queries/)
+- [3575. Maximum Good Subtree Score](../../3501-4000/3575-maximum-good-subtree-score/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-score-of-a-good-subarray/)

@@ -134,8 +134,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2482. Difference Between Ones and Zeros in Row and Column](../../2001-2500/2482-difference-between-ones-and-zeros-in-row-and-column/)
-- [1669. Merge In Between Linked Lists](../../1501-2000/1669-merge-in-between-linked-lists/)
 - [783. Minimum Distance Between BST Nodes](../../0501-1000/0783-minimum-distance-between-bst-nodes/)
+- [1669. Merge In Between Linked Lists](../../1501-2000/1669-merge-in-between-linked-lists/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/merge-nodes-in-between-zeros/)

@@ -102,8 +102,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [2215. Find the Difference of Two Arrays](../../2001-2500/2215-find-the-difference-of-two-arrays/)
-- [3847. Find the Score Difference in a Game](../../3501-4000/3847-find-the-score-difference-in-a-game/)
-- [28. Find the Index of the First Occurrence in a String](../../0001-0500/0028-find-the-index-of-the-first-occurrence-in-a-string/)
+- [2670. Find the Distinct Difference Array](../../2501-3000/2670-find-the-distinct-difference-array/)
+- [2903. Find Indices With Index and Value Difference I](../../2501-3000/2903-find-indices-with-index-and-value-difference-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-difference/)

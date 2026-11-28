@@ -103,7 +103,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [2180. Count Integers With Even Digit Sum](../../2001-2500/2180-count-integers-with-even-digit-sum/)
 - [2276. Count Integers in Intervals](../../2001-2500/2276-count-integers-in-intervals/)
-- [2442. Count Number of Distinct Integers After Reverse Operations](../../2001-2500/2442-count-number-of-distinct-integers-after-reverse-operations/)
+- [2376. Count Special Integers](../../2001-2500/2376-count-special-integers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-symmetric-integers/)
