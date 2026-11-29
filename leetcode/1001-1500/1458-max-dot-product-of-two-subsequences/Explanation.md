@@ -124,8 +124,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2002. Maximum Product of the Length of Two Palindromic Subsequences](../../2001-2500/2002-maximum-product-of-the-length-of-two-palindromic-subsequences/)
+- [3509. Maximum Product of Subsequences With an Alternating Sum Equal to K](../../3501-4000/3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k/)
 - [1464. Maximum Product of Two Elements in an Array](../../1001-1500/1464-maximum-product-of-two-elements-in-an-array/)
-- [1577. Number of Ways Where Square of Number Is Equal to Product of Two Numbers](../../1501-2000/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/max-dot-product-of-two-subsequences/)

@@ -187,9 +187,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [1982. Find Array Given Subset Sums](../../1501-2000/1982-find-array-given-subset-sums/)
-- [2915. Length of the Longest Subsequence That Sums to Target](../../2501-3000/2915-length-of-the-longest-subsequence-that-sums-to-target/)
-- [3752. Lexicographically Smallest Negated Permutation that Sums to Target](../../3501-4000/3752-lexicographically-smallest-negated-permutation-that-sums-to-target/)
+- [3314. Construct the Minimum Bitwise Array I](../../3001-3500/3314-construct-the-minimum-bitwise-array-i/)
+- [3315. Construct the Minimum Bitwise Array II](../../3001-3500/3315-construct-the-minimum-bitwise-array-ii/)
+- [3875. Construct Uniform Parity Array I](../../3501-4000/3875-construct-uniform-parity-array-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/construct-target-array-with-multiple-sums/)

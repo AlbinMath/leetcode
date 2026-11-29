@@ -161,7 +161,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [2739. Total Distance Traveled](../../2501-3000/2739-total-distance-traveled/)
 - [477. Total Hamming Distance](../../0001-0500/0477-total-hamming-distance/)
-- [783. Minimum Distance Between BST Nodes](../../0501-1000/0783-minimum-distance-between-bst-nodes/)
+- [1959. Minimum Total Space Wasted With K Resizing Operations](../../1501-2000/1959-minimum-total-space-wasted-with-k-resizing-operations/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-total-distance-traveled/)

@@ -129,9 +129,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [2634. Filter Elements from Array](../../2501-3000/2634-filter-elements-from-array/)
-- [3975. Filter Occupied Intervals](../../3501-4000/3975-filter-occupied-intervals/)
 - [1164. Product Price at a Given Date](../../1001-1500/1164-product-price-at-a-given-date/)
+- [1251. Average Selling Price](../../1001-1500/1251-average-selling-price/)
+- [2034. Stock Price Fluctuation ](../../2001-2500/2034-stock-price-fluctuation/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/filter-restaurants-by-vegan-friendly-price-and-distance/)

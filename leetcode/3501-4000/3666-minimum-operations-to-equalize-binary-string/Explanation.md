@@ -151,8 +151,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3980. Minimum Operations to Transform Binary String](../../3501-4000/3980-minimum-operations-to-transform-binary-string/)
-- [3674. Minimum Operations to Equalize Array](../../3501-4000/3674-minimum-operations-to-equalize-array/)
-- [3762. Minimum Operations to Equalize Subarrays](../../3501-4000/3762-minimum-operations-to-equalize-subarrays/)
+- [1830. Minimum Number of Operations to Make String Sorted](../../1501-2000/1830-minimum-number-of-operations-to-make-string-sorted/)
+- [2471. Minimum Number of Operations to Sort a Binary Tree by Level](../../2001-2500/2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-operations-to-equalize-binary-string/)

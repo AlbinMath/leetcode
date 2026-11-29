@@ -104,9 +104,9 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2139. Minimum Moves to Reach Target Score](../../2001-2500/2139-minimum-moves-to-reach-target-score/)
+- [3133. Minimum Array End](../../3001-3500/3133-minimum-array-end/)
 - [3629. Minimum Jumps to Reach End via Prime Teleportation](../../3501-4000/3629-minimum-jumps-to-reach-end-via-prime-teleportation/)
-- [3810. Minimum Operations to Reach Target Array](../../3501-4000/3810-minimum-operations-to-reach-target-array/)
+- [2139. Minimum Moves to Reach Target Score](../../2001-2500/2139-minimum-moves-to-reach-target-score/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/reach-end-of-array-with-max-score/)

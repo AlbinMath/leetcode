@@ -201,9 +201,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [8. String to Integer (atoi)](../../0001-0500/0008-string-to-integer-atoi/)
-- [28. Find the Index of the First Occurrence in a String](../../0001-0500/0028-find-the-index-of-the-first-occurrence-in-a-string/)
-- [87. Scramble String](../../0001-0500/0087-scramble-string/)
+- [2626. Array Reduce Transformation](../../2501-3000/2626-array-reduce-transformation/)
+- [3355. Zero Array Transformation I](../../3001-3500/3355-zero-array-transformation-i/)
+- [3356. Zero Array Transformation II](../../3001-3500/3356-zero-array-transformation-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/string-transformation/)

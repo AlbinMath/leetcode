@@ -132,9 +132,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
+- [3249. Count the Number of Good Nodes](../../3001-3500/3249-count-the-number-of-good-nodes/)
 - [1512. Number of Good Pairs](../../1501-2000/1512-number-of-good-pairs/)
 - [3162. Find the Number of Good Pairs I](../../3001-3500/3162-find-the-number-of-good-pairs-i/)
-- [3164. Find the Number of Good Pairs II](../../3001-3500/3164-find-the-number-of-good-pairs-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/number-of-good-leaf-nodes-pairs/)

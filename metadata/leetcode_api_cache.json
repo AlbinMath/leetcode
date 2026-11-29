@@ -1,4 +1,10 @@
 {
+  "find-the-mirror-exception": {
+    "id": 4125,
+    "title": "Find the Mirror Exception",
+    "slug": "find-the-mirror-exception",
+    "difficulty": "Easy"
+  },
   "count-dominant-elements": {
     "id": 4120,
     "title": "Count Dominant Elements",
@@ -29,6 +35,12 @@
     "slug": "count-consistent-subarrays-i",
     "difficulty": "Easy"
   },
+  "count-valid-k-distance-strings": {
+    "id": 4126,
+    "title": "Count Valid K-Distance Strings",
+    "slug": "count-valid-k-distance-strings",
+    "difficulty": "Medium"
+  },
   "maximize-score-after-zeroing-subtrees": {
     "id": 4112,
     "title": "Maximize Score After Zeroing Subtrees",
@@ -46,6 +58,12 @@
     "title": "Count Valid Substrings I",
     "slug": "count-valid-substrings-i",
     "difficulty": "Medium"
+  },
+  "weighted-range-sum-queries": {
+    "id": 4128,
+    "title": "Weighted Range Sum Queries",
+    "slug": "weighted-range-sum-queries",
+    "difficulty": "Hard"
   },
   "minimize-the-maximum-value-of-gcd-connected-array": {
     "id": 4098,
@@ -177,6 +195,12 @@
     "id": 4113,
     "title": "Game of Divisible Sums",
     "slug": "game-of-divisible-sums",
+    "difficulty": "Medium"
+  },
+  "maximum-billboard-revenue": {
+    "id": 4127,
+    "title": "Maximum Billboard Revenue",
+    "slug": "maximum-billboard-revenue",
     "difficulty": "Medium"
   },
   "longest-subarray-divisible-by-k-with-at-most-one-negation-ii": {

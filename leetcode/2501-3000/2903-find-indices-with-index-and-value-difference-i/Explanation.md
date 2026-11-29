@@ -133,8 +133,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2905. Find Indices With Index and Value Difference II](../../2501-3000/2905-find-indices-with-index-and-value-difference-ii/)
-- [28. Find the Index of the First Occurrence in a String](../../0001-0500/0028-find-the-index-of-the-first-occurrence-in-a-string/)
-- [724. Find Pivot Index](../../0501-1000/0724-find-pivot-index/)
+- [2089. Find Target Indices After Sorting Array](../../2001-2500/2089-find-target-indices-after-sorting-array/)
+- [2200. Find All K-Distant Indices in an Array](../../2001-2500/2200-find-all-k-distant-indices-in-an-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-indices-with-index-and-value-difference-i/)

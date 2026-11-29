@@ -119,7 +119,7 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 ## Related Problems
 - [2879. Display the First Three Rows](../../2501-3000/2879-display-the-first-three-rows/)
 - [1321. Restaurant Growth](../../1001-1500/1321-restaurant-growth/)
-- [1174. Immediate Food Delivery II](../../1001-1500/1174-immediate-food-delivery-ii/)
+- [586. Customer Placing the Largest Number of Orders](../../0501-1000/0586-customer-placing-the-largest-number-of-orders/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/display-table-of-food-orders-in-a-restaurant/)

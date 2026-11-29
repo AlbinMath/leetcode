@@ -152,9 +152,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
-- [2188. Minimum Time to Finish the Race](../../2001-2500/2188-minimum-time-to-finish-the-race/)
 - [1266. Minimum Time Visiting All Points](../../1001-1500/1266-minimum-time-visiting-all-points/)
 - [1443. Minimum Time to Collect All Apples in a Tree](../../1001-1500/1443-minimum-time-to-collect-all-apples-in-a-tree/)
+- [2167. Minimum Time to Remove All Cars Containing Illegal Goods](../../2001-2500/2167-minimum-time-to-remove-all-cars-containing-illegal-goods/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-minimum-time-to-finish-all-jobs/)
