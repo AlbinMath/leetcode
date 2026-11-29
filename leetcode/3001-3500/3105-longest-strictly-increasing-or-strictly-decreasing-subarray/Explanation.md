@@ -125,9 +125,9 @@ By utilizing **Monotonic Stack**, each element is processed efficiently, ensurin
 - **Follow-up:** How do you handle circular array boundaries?
 
 ## Related Problems
-- [2771. Longest Non-decreasing Subarray From Two Arrays](../../2501-3000/2771-longest-non-decreasing-subarray-from-two-arrays/)
 - [3825. Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND](../../3501-4000/3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and/)
-- [1370. Increasing Decreasing String](../../1001-1500/1370-increasing-decreasing-string/)
+- [2771. Longest Non-decreasing Subarray From Two Arrays](../../2501-3000/2771-longest-non-decreasing-subarray-from-two-arrays/)
+- [300. Longest Increasing Subsequence](../../0001-0500/0300-longest-increasing-subsequence/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray/)

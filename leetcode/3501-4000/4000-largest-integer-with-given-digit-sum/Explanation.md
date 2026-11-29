@@ -122,7 +122,7 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [410. Split Array Largest Sum](../../0001-0500/0410-split-array-largest-sum/)
 - [813. Largest Sum of Averages](../../0501-1000/0813-largest-sum-of-averages/)
-- [1281. Subtract the Product and Sum of Digits of an Integer](../../1001-1500/1281-subtract-the-product-and-sum-of-digits-of-an-integer/)
+- [949. Largest Time for Given Digits](../../0501-1000/0949-largest-time-for-given-digits/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/largest-integer-with-given-digit-sum/)

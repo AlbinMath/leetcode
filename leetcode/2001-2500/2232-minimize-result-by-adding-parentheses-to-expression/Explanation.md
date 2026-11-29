@@ -127,9 +127,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [10. Regular Expression Matching](../../0001-0500/0010-regular-expression-matching/)
-- [282. Expression Add Operators](../../0001-0500/0282-expression-add-operators/)
-- [736. Parse Lisp Expression](../../0501-1000/0736-parse-lisp-expression/)
+- [2259. Remove Digit From Number to Maximize Result](../../2001-2500/2259-remove-digit-from-number-to-maximize-result/)
+- [1073. Adding Two Negabinary Numbers](../../1001-1500/1073-adding-two-negabinary-numbers/)
+- [2109. Adding Spaces to a String](../../2001-2500/2109-adding-spaces-to-a-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression/)

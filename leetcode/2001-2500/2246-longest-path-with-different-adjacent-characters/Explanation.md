@@ -135,9 +135,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2900. Longest Unequal Adjacent Groups Subsequence I](../../2501-3000/2900-longest-unequal-adjacent-groups-subsequence-i/)
-- [2901. Longest Unequal Adjacent Groups Subsequence II](../../2501-3000/2901-longest-unequal-adjacent-groups-subsequence-ii/)
-- [2957. Remove Adjacent Almost-Equal Characters](../../2501-3000/2957-remove-adjacent-almost-equal-characters/)
+- [3. Longest Substring Without Repeating Characters](../../0001-0500/0003-longest-substring-without-repeating-characters/)
+- [329. Longest Increasing Path in a Matrix](../../0001-0500/0329-longest-increasing-path-in-a-matrix/)
+- [388. Longest Absolute File Path](../../0001-0500/0388-longest-absolute-file-path/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/longest-path-with-different-adjacent-characters/)

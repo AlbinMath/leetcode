@@ -1,7 +1,7 @@
 # LeetCode 3259: Maximum Energy Boost From Two Drinks
 
 **LeetCode Problem #3259 — Maximum Energy Boost From Two Drinks**
-Solve LeetCode Maximum Energy Boost From Two Drinks using JavaScript and Greedy. This solution finds the optimal result using Greedy Choice Strategy in O(n) time.
+Solve LeetCode Maximum Energy Boost From Two Drinks using JavaScript and Heap. This solution finds the optimal result using Min/Max Heap Priority Selection in O(n) time.
 
 ## Problem Information
 | Property | Value |
@@ -10,11 +10,11 @@ Solve LeetCode Maximum Energy Boost From Two Drinks using JavaScript and Greedy.
 | LeetCode | #3259 |
 | Difficulty | Medium |
 | Language | JavaScript |
-| Algorithm | Greedy Choice Strategy |
-| Data Structure | Array / Priority Queue |
-| Pattern | Greedy |
+| Algorithm | Min/Max Heap Priority Selection |
+| Data Structure | Heap / Priority Queue |
+| Pattern | Heap |
 | Time Complexity | O(n) |
-| Space Complexity | O(1) |
+| Space Complexity | O(n) |
 
 ## Problem Statement
 You are given two integer arrays `energyDrinkA` and `energyDrinkB` of the same length `n` by a futuristic sports scientist. These arrays represent the energy boosts per hour provided by two different energy drinks, A and B, respectively.
@@ -47,7 +47,7 @@ Return the **maximum** total energy boost you can gain in the next `n` hours.
  Gain the energy boost of the drink B in the third hour.
 
 ## Key Insight
-Leverage **Greedy** with **Array / Priority Queue** to process inputs efficiently and achieve optimal time and space complexity.
+Leverage **Heap** with **Heap / Priority Queue** to process inputs efficiently and achieve optimal time and space complexity.
 
 ## Approach
 To solve **Maximum Energy Boost From Two Drinks**, we observe the problem requirements and utilize the **Greedy** technique. We iterate through the inputs using **Greedy Choice Strategy**, leveraging a **Array / Priority Queue** to efficiently manage state and achieve optimal complexity.
@@ -59,7 +59,7 @@ To solve **Maximum Energy Boost From Two Drinks**, we observe the problem requir
 
 ## Example Walkthrough
 1. **Input State:** We begin with `energyDrinkA = [1,3,1], energyDrinkB = [3,1,1]`.
-2. **Processing Steps:** We apply **Greedy Choice Strategy** using our **Array / Priority Queue**:
+2. **Processing Steps:** We apply **Min/Max Heap Priority Selection** using our **Heap / Priority Queue**:
    - Initialize the state according to the problem setup.
    - Trace intermediate operations and invariant checks.
 3. **Result:** Arrive at the expected output `5`.
@@ -67,13 +67,14 @@ To solve **Maximum Energy Boost From Two Drinks**, we observe the problem requir
 
 ## Complexity Analysis
 - **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
-- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Array / Priority Queue.
+- **Space Complexity:** O(n) — Memory footprint corresponds to auxiliary storage for Heap / Priority Queue.
 
 ## Pattern
-**Greedy**
+**Heap**
 
 ## Topics
-- Greedy
+- Heap
+- Priority Queue
 - Sorting
 
 ## Language
@@ -115,7 +116,7 @@ var maxEnergyBoost = function(energyDrinkA, energyDrinkB) {
 ```
 
 ## Why This Works
-By utilizing **Greedy**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+By utilizing **Heap**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
 
 ## Common Mistakes
 1. Missing edge cases (empty inputs, boundary limits, negative values).
@@ -128,8 +129,8 @@ By utilizing **Greedy**, each element is processed efficiently, ensuring optimal
 
 ## Related Problems
 - [3147. Taking Maximum Energy From the Mystic Dungeon](../../3001-3500/3147-taking-maximum-energy-from-the-mystic-dungeon/)
-- [421. Maximum XOR of Two Numbers in an Array](../../0001-0500/0421-maximum-xor-of-two-numbers-in-an-array/)
 - [884. Uncommon Words from Two Sentences](../../0501-1000/0884-uncommon-words-from-two-sentences/)
+- [1298. Maximum Candies You Can Get from Boxes](../../1001-1500/1298-maximum-candies-you-can-get-from-boxes/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-energy-boost-from-two-drinks/)

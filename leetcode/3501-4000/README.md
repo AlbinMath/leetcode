@@ -1,20 +1,25 @@
 # LeetCode Problems: 3501-4000
 
-A collection of **352** solved LeetCode problems in the range **3501-4000**.
+A collection of **357** solved LeetCode problems in the range **3501-4000**.
 
 ## Problem Index
 
 | # | Problem | Difficulty | Pattern | Language | Solution |
 |---|---|---|---|---|---|
 | 3501 | [Maximize Active Section with Trade II](./3501-maximize-active-section-with-trade-ii/) | Hard | [Two Pointers](../../patterns/two-pointers.md) | PHP | [Explanation](./3501-maximize-active-section-with-trade-ii/Explanation.md) |
+| 3502 | [Minimum Cost to Reach Every Position](./3502-minimum-cost-to-reach-every-position/) | Easy | [Array / General](../../patterns/array-general.md) | Python | [Explanation](./3502-minimum-cost-to-reach-every-position/Explanation.md) |
 | 3503 | [Longest Palindrome After Substring Concatenation I](./3503-longest-palindrome-after-substring-concatenation-i/) | Medium | [Two Pointers](../../patterns/two-pointers.md) | Python | [Explanation](./3503-longest-palindrome-after-substring-concatenation-i/Explanation.md) |
+| 3504 | [Longest Palindrome After Substring Concatenation II](./3504-longest-palindrome-after-substring-concatenation-ii/) | Hard | [Two Pointers](../../patterns/two-pointers.md) | Python | [Explanation](./3504-longest-palindrome-after-substring-concatenation-ii/Explanation.md) |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](./3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | [Sliding Window](../../patterns/sliding-window.md) | Python | [Explanation](./3505-minimum-operations-to-make-elements-within-k-subarrays-equal/Explanation.md) |
 | 3507 | [Minimum Pair Removal to Sort Array I](./3507-minimum-pair-removal-to-sort-array-i/) | Easy | [Array / General](../../patterns/array-general.md) | Python | [Explanation](./3507-minimum-pair-removal-to-sort-array-i/Explanation.md) |
 | 3508 | [Implement Router](./3508-implement-router/) | Medium | [Trie](../../patterns/trie.md) | JavaScript | [Explanation](./3508-implement-router/Explanation.md) |
+| 3509 | [Maximum Product of Subsequences With an Alternating Sum Equal to K](./3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k/) | Hard | [Dynamic Programming](../../patterns/dynamic-programming.md) | Python | [Explanation](./3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k/Explanation.md) |
 | 3510 | [Minimum Pair Removal to Sort Array II](./3510-minimum-pair-removal-to-sort-array-ii/) | Hard | [Array / General](../../patterns/array-general.md) | Python | [Explanation](./3510-minimum-pair-removal-to-sort-array-ii/Explanation.md) |
+| 3512 | [Minimum Operations to Make Array Sum Divisible by K](./3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy | [Array / General](../../patterns/array-general.md) | Python | [Explanation](./3512-minimum-operations-to-make-array-sum-divisible-by-k/Explanation.md) |
 | 3513 | [Number of Unique XOR Triplets I](./3513-number-of-unique-xor-triplets-i/) | Medium | [Stack & Queue](../../patterns/stack-queue.md) | C++ | [Explanation](./3513-number-of-unique-xor-triplets-i/Explanation.md) |
 | 3514 | [Number of Unique XOR Triplets II](./3514-number-of-unique-xor-triplets-ii/) | Medium | [Binary Search](../../patterns/binary-search.md) | C++ | [Explanation](./3514-number-of-unique-xor-triplets-ii/Explanation.md) |
 | 3515 | [Shortest Path in a Weighted Tree](./3515-shortest-path-in-a-weighted-tree/) | Hard | [Hash Map](../../patterns/hash-map.md) | JavaScript | [Explanation](./3515-shortest-path-in-a-weighted-tree/Explanation.md) |
+| 3516 | [Find Closest Person](./3516-find-closest-person/) | Easy | [Array / General](../../patterns/array-general.md) | Python | [Explanation](./3516-find-closest-person/Explanation.md) |
 | 3517 | [Smallest Palindromic Rearrangement I](./3517-smallest-palindromic-rearrangement-i/) | Medium | [Two Pointers](../../patterns/two-pointers.md) | C++ | [Explanation](./3517-smallest-palindromic-rearrangement-i/Explanation.md) |
 | 3518 | [Smallest Palindromic Rearrangement II](./3518-smallest-palindromic-rearrangement-ii/) | Hard | [Two Pointers](../../patterns/two-pointers.md) | PHP | [Explanation](./3518-smallest-palindromic-rearrangement-ii/Explanation.md) |
 | 3521 | [Find Product Recommendation Pairs](./3521-find-product-recommendation-pairs/) | Medium | [Two Pointers](../../patterns/two-pointers.md) | Python | [Explanation](./3521-find-product-recommendation-pairs/Explanation.md) |

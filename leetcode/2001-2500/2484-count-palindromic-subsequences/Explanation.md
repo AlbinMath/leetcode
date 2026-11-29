@@ -129,8 +129,8 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 
 ## Related Problems
 - [730. Count Different Palindromic Subsequences](../../0501-1000/0730-count-different-palindromic-subsequences/)
-- [1955. Count Number of Special Subsequences](../../1501-2000/1955-count-number-of-special-subsequences/)
-- [2842. Count K-Subsequences of a String With Maximum Beauty](../../2501-3000/2842-count-k-subsequences-of-a-string-with-maximum-beauty/)
+- [1332. Remove Palindromic Subsequences](../../1001-1500/1332-remove-palindromic-subsequences/)
+- [1930. Unique Length-3 Palindromic Subsequences](../../1501-2000/1930-unique-length-3-palindromic-subsequences/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-palindromic-subsequences/)

@@ -112,9 +112,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2443. Sum of Number and Its Reverse](../../2001-2500/2443-sum-of-number-and-its-reverse/)
-- [3081. Replace Question Marks in String to Minimize Its Value](../../3001-3500/3081-replace-question-marks-in-string-to-minimize-its-value/)
-- [3918. Sum of Primes Between Number and Its Reverse](../../3501-4000/3918-sum-of-primes-between-number-and-its-reverse/)
+- [151. Reverse Words in a String](../../0001-0500/0151-reverse-words-in-a-string/)
+- [344. Reverse String](../../0001-0500/0344-reverse-string/)
+- [345. Reverse Vowels of a String](../../0001-0500/0345-reverse-vowels-of-a-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/existence-of-a-substring-in-a-string-and-its-reverse/)

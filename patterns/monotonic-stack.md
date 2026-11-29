@@ -13,7 +13,6 @@ A collection of LeetCode problems solved using **Monotonic Stack** pattern techn
 | 896 | [Monotonic Array](../leetcode/0501-1000/0896-monotonic-array/) | Python | O(n) | O(n) | [Explanation](../leetcode/0501-1000/0896-monotonic-array/Explanation.md) |
 | 1021 | [Remove Outermost Parentheses](../leetcode/1001-1500/1021-remove-outermost-parentheses/) | Python | O(n) | O(n) | [Explanation](../leetcode/1001-1500/1021-remove-outermost-parentheses/Explanation.md) |
 | 1475 | [Final Prices With a Special Discount in a Shop](../leetcode/1001-1500/1475-final-prices-with-a-special-discount-in-a-shop/) | TypeScript | O(n) | O(n) | [Explanation](../leetcode/1001-1500/1475-final-prices-with-a-special-discount-in-a-shop/Explanation.md) |
-| 2469 | [Convert the Temperature](../leetcode/2001-2500/2469-convert-the-temperature/) | Python | O(n) | O(n) | [Explanation](../leetcode/2001-2500/2469-convert-the-temperature/Explanation.md) |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](../leetcode/2501-3000/2913-subarrays-distinct-element-sum-of-squares-i/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/2501-3000/2913-subarrays-distinct-element-sum-of-squares-i/Explanation.md) |
 | 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](../leetcode/3001-3500/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Python | O(n) | O(n) | [Explanation](../leetcode/3001-3500/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/Explanation.md) |
 

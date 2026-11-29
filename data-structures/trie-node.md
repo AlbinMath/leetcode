@@ -13,4 +13,5 @@ LeetCode problems solved using **Trie Node** data structures.
 | 676 | [Implement Magic Dictionary](../leetcode/0501-1000/0676-implement-magic-dictionary/) | Medium | Prefix Tree Lookup | O(n) | O(n) | [Explanation](../leetcode/0501-1000/0676-implement-magic-dictionary/Explanation.md) |
 | 1018 | [Binary Prefix Divisible By 5](../leetcode/1001-1500/1018-binary-prefix-divisible-by-5/) | Easy | Prefix Tree Lookup | O(n) | O(n) | [Explanation](../leetcode/1001-1500/1018-binary-prefix-divisible-by-5/Explanation.md) |
 | 2000 | [Reverse Prefix of Word](../leetcode/1501-2000/2000-reverse-prefix-of-word/) | Easy | Prefix Tree Lookup | O(n) | O(n) | [Explanation](../leetcode/1501-2000/2000-reverse-prefix-of-word/Explanation.md) |
+| 2185 | [Counting Words With a Given Prefix](../leetcode/2001-2500/2185-counting-words-with-a-given-prefix/) | Easy | Prefix Tree Lookup | O(n) | O(n) | [Explanation](../leetcode/2001-2500/2185-counting-words-with-a-given-prefix/Explanation.md) |
 | 3508 | [Implement Router](../leetcode/3501-4000/3508-implement-router/) | Medium | Prefix Tree Lookup | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3508-implement-router/Explanation.md) |

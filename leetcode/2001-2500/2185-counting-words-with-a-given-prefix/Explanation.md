@@ -1,7 +1,7 @@
 # LeetCode 2185: Counting Words With a Given Prefix
 
 **LeetCode Problem #2185 — Counting Words With a Given Prefix**
-Solve LeetCode Counting Words With a Given Prefix using Python and Prefix Sum. This solution finds the optimal result using Prefix Sum Precomputation in O(n) time.
+Solve LeetCode Counting Words With a Given Prefix using Python and Trie. This solution finds the optimal result using Prefix Tree Lookup in O(n) time.
 
 ## Problem Information
 | Property | Value |
@@ -10,9 +10,9 @@ Solve LeetCode Counting Words With a Given Prefix using Python and Prefix Sum. T
 | LeetCode | #2185 |
 | Difficulty | Easy |
 | Language | Python |
-| Algorithm | Prefix Sum Precomputation |
-| Data Structure | Prefix Array |
-| Pattern | Prefix Sum |
+| Algorithm | Prefix Tree Lookup |
+| Data Structure | Trie Node |
+| Pattern | Trie |
 | Time Complexity | O(n) |
 | Space Complexity | O(n) |
 
@@ -40,7 +40,7 @@ A **prefix** of a string `s` is any leading contiguous substring of `s`.
 - **Explanation:** There are no strings that contain "code" as a prefix.
 
 ## Key Insight
-Leverage **Prefix Sum** with **Prefix Array** to process inputs efficiently and achieve optimal time and space complexity.
+Leverage **Trie** with **Trie Node** to process inputs efficiently and achieve optimal time and space complexity.
 
 ## Approach
 To solve **Counting Words With a Given Prefix**, we observe the problem requirements and utilize the **Prefix Sum** technique. We iterate through the inputs using **Prefix Sum Precomputation**, leveraging a **Prefix Array** to efficiently manage state and achieve optimal complexity.
@@ -52,7 +52,7 @@ To solve **Counting Words With a Given Prefix**, we observe the problem requirem
 
 ## Example Walkthrough
 1. **Input State:** We begin with `words = ["pay","`.
-2. **Processing Steps:** We apply **Prefix Sum Precomputation** using our **Prefix Array**:
+2. **Processing Steps:** We apply **Prefix Tree Lookup** using our **Trie Node**:
    - Initialize the state according to the problem setup.
    - Trace intermediate operations and invariant checks.
 3. **Result:** Arrive at the expected output `2`.
@@ -60,14 +60,15 @@ To solve **Counting Words With a Given Prefix**, we observe the problem requirem
 
 ## Complexity Analysis
 - **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
-- **Space Complexity:** O(n) — Memory footprint corresponds to auxiliary storage for Prefix Array.
+- **Space Complexity:** O(n) — Memory footprint corresponds to auxiliary storage for Trie Node.
 
 ## Pattern
-**Prefix Sum**
+**Trie**
 
 ## Topics
-- Prefix Sum
-- Array
+- Trie
+- String
+- Prefix Search
 
 ## Language
 Python
@@ -85,7 +86,7 @@ class Solution:
 ```
 
 ## Why This Works
-By utilizing **Prefix Sum**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+By utilizing **Trie**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
 
 ## Common Mistakes
 1. Missing edge cases (empty inputs, boundary limits, negative values).
@@ -97,9 +98,9 @@ By utilizing **Prefix Sum**, each element is processed efficiently, ensuring opt
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [338. Counting Bits](../../0001-0500/0338-counting-bits/)
-- [14. Longest Common Prefix](../../0001-0500/0014-longest-common-prefix/)
-- [208. Implement Trie (Prefix Tree)](../../0001-0500/0208-implement-trie-prefix-tree/)
+- [30. Substring with Concatenation of All Words](../../0001-0500/0030-substring-with-concatenation-of-all-words/)
+- [151. Reverse Words in a String](../../0001-0500/0151-reverse-words-in-a-string/)
+- [211. Design Add and Search Words Data Structure](../../0001-0500/0211-design-add-and-search-words-data-structure/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/counting-words-with-a-given-prefix/)

@@ -1,7 +1,7 @@
 # LeetCode 3351: Sum of Good Subsequences
 
 **LeetCode Problem #3351 — Sum of Good Subsequences**
-Solve LeetCode Sum of Good Subsequences using Python and Dynamic Programming. This solution finds the optimal result using Memoization & State Transition in O(n) time.
+Solve LeetCode Sum of Good Subsequences using Python and Hash Map. This solution finds the optimal result using Complement Lookup / Hash Table Frequency in O(n) time.
 
 ## Problem Information
 | Property | Value |
@@ -10,9 +10,9 @@ Solve LeetCode Sum of Good Subsequences using Python and Dynamic Programming. Th
 | LeetCode | #3351 |
 | Difficulty | Hard |
 | Language | Python |
-| Algorithm | Memoization & State Transition |
-| Data Structure | DP Table / Array |
-| Pattern | Dynamic Programming |
+| Algorithm | Complement Lookup / Hash Table Frequency |
+| Data Structure | Dictionary / Hash Map |
+| Pattern | Hash Map |
 | Time Complexity | O(n) |
 | Space Complexity | O(n) |
 
@@ -43,7 +43,7 @@ Since the answer may be very large, return it **modulo** `10^9 + 7`.
  The sum of elements in these subsequences is 40.
 
 ## Key Insight
-Break down the main problem into overlapping subproblems, storing optimal intermediate states in a DP table or memoization array to avoid re-computation.
+Store previously seen elements or their frequencies in a hash map to achieve instant $O(1)$ lookup rather than nested $O(n^2)$ iterations.
 
 ## Approach
 To solve **Sum of Good Subsequences**, we observe the problem requirements and utilize the **Dynamic Programming** technique. By maintaining a **DP Table / Array**, we can store elements and their corresponding indices or frequencies. This allows us to look up complements or past values in $O(1)$ time instead of scanning through nested iterations.
@@ -56,7 +56,7 @@ To solve **Sum of Good Subsequences**, we observe the problem requirements and u
 
 ## Example Walkthrough
 1. **Input State:** We begin with `nums = [1,2,1]`.
-2. **Processing Steps:** We apply **Memoization & State Transition** using our **DP Table / Array**:
+2. **Processing Steps:** We apply **Complement Lookup / Hash Table Frequency** using our **Dictionary / Hash Map**:
    - Initialize the state according to the problem setup.
    - Trace intermediate operations and invariant checks.
 3. **Result:** Arrive at the expected output `14`.
@@ -65,15 +65,15 @@ To solve **Sum of Good Subsequences**, we observe the problem requirements and u
 
 ## Complexity Analysis
 - **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
-- **Space Complexity:** O(n) — Memory footprint corresponds to auxiliary storage for DP Table / Array.
+- **Space Complexity:** O(n) — Memory footprint corresponds to auxiliary storage for Dictionary / Hash Map.
 
 ## Pattern
-**Dynamic Programming**
+**Hash Map**
 
 ## Topics
-- Dynamic Programming
-- Memoization
-- State Transition
+- Hash Table
+- Array
+- Complement Lookup
 
 ## Language
 Python
@@ -97,21 +97,21 @@ class Solution:
 ```
 
 ## Why This Works
-By utilizing **Dynamic Programming**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+By utilizing **Hash Map**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
 
 ## Common Mistakes
-1. Incorrect base case initialization.
-2. Flawed state transition equation.
-3. Storing unnecessary state leading to Memory Limit Exceeded (MLE).
+1. Using the same element twice.
+2. Checking the map before inserting elements in the correct order.
+3. Inefficient hash functions or unnecessary duplicate key updates.
 
 ## Interview Notes
-- **Tests:** Subproblem decomposition, state transition logic, and space optimization.
-- **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
+- **Tests:** Hash map usage, complement/frequency lookup, and $O(n)$ time optimization.
+- **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [1987. Number of Unique Good Subsequences](../../1501-2000/1987-number-of-unique-good-subsequences/)
+- [1498. Number of Subsequences That Satisfy the Given Sum Condition](../../1001-1500/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/)
 - [3026. Maximum Good Subarray Sum](../../3001-3500/3026-maximum-good-subarray-sum/)
-- [3452. Sum of Good Numbers](../../3001-3500/3452-sum-of-good-numbers/)
+- [3082. Find the Sum of the Power of All Subsequences](../../3001-3500/3082-find-the-sum-of-the-power-of-all-subsequences/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/sum-of-good-subsequences/)

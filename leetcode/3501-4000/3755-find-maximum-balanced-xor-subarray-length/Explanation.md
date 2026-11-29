@@ -109,9 +109,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3277. Maximum XOR Score Subarray Queries](../../3001-3500/3277-maximum-xor-score-subarray-queries/)
-- [3845. Maximum Subarray XOR with Bounded Range](../../3501-4000/3845-maximum-subarray-xor-with-bounded-range/)
 - [2945. Find Maximum Non-decreasing Array Length](../../2501-3000/2945-find-maximum-non-decreasing-array-length/)
+- [3176. Find the Maximum Length of a Good Subsequence I](../../3001-3500/3176-find-the-maximum-length-of-a-good-subsequence-i/)
+- [3177. Find the Maximum Length of a Good Subsequence II](../../3001-3500/3177-find-the-maximum-length-of-a-good-subsequence-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-maximum-balanced-xor-subarray-length/)

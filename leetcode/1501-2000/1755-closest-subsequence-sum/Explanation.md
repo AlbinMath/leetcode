@@ -173,8 +173,8 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
-- [1300. Sum of Mutated Array Closest to Target](../../1001-1500/1300-sum-of-mutated-array-closest-to-target/)
 - [891. Sum of Subsequence Widths](../../0501-1000/0891-sum-of-subsequence-widths/)
+- [1300. Sum of Mutated Array Closest to Target](../../1001-1500/1300-sum-of-mutated-array-closest-to-target/)
 - [1425. Constrained Subsequence Sum](../../1001-1500/1425-constrained-subsequence-sum/)
 
 ## LeetCode

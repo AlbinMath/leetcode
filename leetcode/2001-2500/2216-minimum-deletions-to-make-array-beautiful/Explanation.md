@@ -113,9 +113,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [2919. Minimum Increment Operations to Make Array Beautiful](../../2501-3000/2919-minimum-increment-operations-to-make-array-beautiful/)
 - [2344. Minimum Deletions to Make Array Divisible](../../2001-2500/2344-minimum-deletions-to-make-array-divisible/)
-- [2457. Minimum Addition to Make Integer Beautiful](../../2001-2500/2457-minimum-addition-to-make-integer-beautiful/)
+- [2919. Minimum Increment Operations to Make Array Beautiful](../../2501-3000/2919-minimum-increment-operations-to-make-array-beautiful/)
+- [945. Minimum Increment to Make Array Unique](../../0501-1000/0945-minimum-increment-to-make-array-unique/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-deletions-to-make-array-beautiful/)

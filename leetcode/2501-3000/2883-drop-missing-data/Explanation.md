@@ -122,8 +122,8 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 
 ## Related Problems
 - [2887. Fill Missing Data](../../2501-3000/2887-fill-missing-data/)
-- [211. Design Add and Search Words Data Structure](../../0001-0500/0211-design-add-and-search-words-data-structure/)
-- [295. Find Median from Data Stream](../../0001-0500/0295-find-median-from-data-stream/)
+- [887. Super Egg Drop](../../0501-1000/0887-super-egg-drop/)
+- [1884. Egg Drop With 2 Eggs and N Floors](../../1501-2000/1884-egg-drop-with-2-eggs-and-n-floors/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/drop-missing-data/)

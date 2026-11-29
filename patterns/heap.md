@@ -27,6 +27,7 @@ A collection of LeetCode problems solved using **Heap** pattern techniques, expl
 | 2121 | [Intervals Between Identical Elements](../leetcode/2001-2500/2121-intervals-between-identical-elements/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/2001-2500/2121-intervals-between-identical-elements/Explanation.md) |
 | 2406 | [Divide Intervals Into Minimum Number of Groups](../leetcode/2001-2500/2406-divide-intervals-into-minimum-number-of-groups/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/2001-2500/2406-divide-intervals-into-minimum-number-of-groups/Explanation.md) |
 | 3147 | [Taking Maximum Energy From the Mystic Dungeon](../leetcode/3001-3500/3147-taking-maximum-energy-from-the-mystic-dungeon/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3001-3500/3147-taking-maximum-energy-from-the-mystic-dungeon/Explanation.md) |
+| 3259 | [Maximum Energy Boost From Two Drinks](../leetcode/3001-3500/3259-maximum-energy-boost-from-two-drinks/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3001-3500/3259-maximum-energy-boost-from-two-drinks/Explanation.md) |
 | 3951 | [Minimum Energy to Maintain Brightness](../leetcode/3501-4000/3951-minimum-energy-to-maintain-brightness/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3951-minimum-energy-to-maintain-brightness/Explanation.md) |
 | 3975 | [Filter Occupied Intervals](../leetcode/3501-4000/3975-filter-occupied-intervals/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3975-filter-occupied-intervals/Explanation.md) |
 

@@ -13,7 +13,7 @@ This directory contains solved LeetCode problems partitioned into standardized r
 | **2001-2500** | 394 problems | [Explore 2001-2500](./2001-2500/) |
 | **2501-3000** | 386 problems | [Explore 2501-3000](./2501-3000/) |
 | **3001-3500** | 389 problems | [Explore 3001-3500](./3001-3500/) |
-| **3501-4000** | 352 problems | [Explore 3501-4000](./3501-4000/) |
+| **3501-4000** | 357 problems | [Explore 3501-4000](./3501-4000/) |
 | **4001-4500** | 59 problems | [Explore 4001-4500](./4001-4500/) |
 
 ---

@@ -88,8 +88,8 @@ By utilizing **Heap**, each element is processed efficiently, ensuring optimal p
 
 ## Related Problems
 - [2801. Count Stepping Numbers in Range](../../2501-3000/2801-count-stepping-numbers-in-range/)
+- [201. Bitwise AND of Numbers Range](../../0001-0500/0201-bitwise-and-of-numbers-range/)
 - [315. Count of Smaller Numbers After Self](../../0001-0500/0315-count-of-smaller-numbers-after-self/)
-- [327. Count of Range Sum](../../0001-0500/0327-count-of-range-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/)

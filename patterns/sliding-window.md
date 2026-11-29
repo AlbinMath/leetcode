@@ -10,6 +10,7 @@ A collection of LeetCode problems solved using **Sliding Window** pattern techni
 |---|---|---|---|---|---|
 | 643 | [Maximum Average Subarray I](../leetcode/0501-1000/0643-maximum-average-subarray-i/) | JavaScript, Python | O(n) | O(1) | [Explanation](../leetcode/0501-1000/0643-maximum-average-subarray-i/Explanation.md) |
 | 2144 | [Minimum Cost of Buying Candies With Discount](../leetcode/2001-2500/2144-minimum-cost-of-buying-candies-with-discount/) | Kotlin | O(n) | O(1) | [Explanation](../leetcode/2001-2500/2144-minimum-cost-of-buying-candies-with-discount/Explanation.md) |
+| 2383 | [Minimum Hours of Training to Win a Competition](../leetcode/2001-2500/2383-minimum-hours-of-training-to-win-a-competition/) | Python | O(n) | O(1) | [Explanation](../leetcode/2001-2500/2383-minimum-hours-of-training-to-win-a-competition/Explanation.md) |
 | 2481 | [Minimum Cuts to Divide a Circle](../leetcode/2001-2500/2481-minimum-cuts-to-divide-a-circle/) | Python | O(n) | O(1) | [Explanation](../leetcode/2001-2500/2481-minimum-cuts-to-divide-a-circle/Explanation.md) |
 | 2540 | [Minimum Common Value](../leetcode/2501-3000/2540-minimum-common-value/) | C++ | O(n) | O(1) | [Explanation](../leetcode/2501-3000/2540-minimum-common-value/Explanation.md) |
 
@@ -58,6 +59,7 @@ A collection of LeetCode problems solved using **Sliding Window** pattern techni
 | 1825 | [Finding MK Average](../leetcode/1501-2000/1825-finding-mk-average/) | Python | O(n) | O(1) | [Explanation](../leetcode/1501-2000/1825-finding-mk-average/Explanation.md) |
 | 2156 | [Find Substring With Given Hash Value](../leetcode/2001-2500/2156-find-substring-with-given-hash-value/) | Python | O(n) | O(1) | [Explanation](../leetcode/2001-2500/2156-find-substring-with-given-hash-value/Explanation.md) |
 | 2302 | [Count Subarrays With Score Less Than K](../leetcode/2001-2500/2302-count-subarrays-with-score-less-than-k/) | Python | O(n) | O(1) | [Explanation](../leetcode/2001-2500/2302-count-subarrays-with-score-less-than-k/Explanation.md) |
+| 3193 | [Count the Number of Inversions](../leetcode/3001-3500/3193-count-the-number-of-inversions/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3193-count-the-number-of-inversions/Explanation.md) |
 | 3261 | [Count Substrings That Satisfy K-Constraint II](../leetcode/3001-3500/3261-count-substrings-that-satisfy-k-constraint-ii/) | Python | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3261-count-substrings-that-satisfy-k-constraint-ii/Explanation.md) |
 | 3298 | [Count Substrings That Can Be Rearranged to Contain a String II](../leetcode/3001-3500/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii/) | Python | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii/Explanation.md) |
 | 3333 | [Find the Original Typed String II](../leetcode/3001-3500/3333-find-the-original-typed-string-ii/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3333-find-the-original-typed-string-ii/Explanation.md) |

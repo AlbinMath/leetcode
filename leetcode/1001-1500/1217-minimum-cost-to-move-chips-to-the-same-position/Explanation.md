@@ -113,9 +113,9 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [3502. Minimum Cost to Reach Every Position](../../3501-4000/3502-minimum-cost-to-reach-every-position/)
 - [3919. Minimum Cost to Move Between Indices](../../3501-4000/3919-minimum-cost-to-move-between-indices/)
 - [857. Minimum Cost to Hire K Workers](../../0501-1000/0857-minimum-cost-to-hire-k-workers/)
-- [983. Minimum Cost For Tickets](../../0501-1000/0983-minimum-cost-for-tickets/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/)

@@ -1,7 +1,7 @@
 # LeetCode 2469: Convert the Temperature
 
 **LeetCode Problem #2469 — Convert the Temperature**
-Solve LeetCode Convert the Temperature using Python and Monotonic Stack. This solution finds the optimal result using Monotonic Stack Filtering in O(n) time.
+Solve LeetCode Convert the Temperature using Python and Binary Search. This solution finds the optimal result using Modified Binary Search in O(n) time.
 
 ## Problem Information
 | Property | Value |
@@ -10,11 +10,11 @@ Solve LeetCode Convert the Temperature using Python and Monotonic Stack. This so
 | LeetCode | #2469 |
 | Difficulty | Easy |
 | Language | Python |
-| Algorithm | Monotonic Stack Filtering |
-| Data Structure | Stack |
-| Pattern | Monotonic Stack |
+| Algorithm | Modified Binary Search |
+| Data Structure | Sorted Array |
+| Pattern | Binary Search |
 | Time Complexity | O(n) |
-| Space Complexity | O(n) |
+| Space Complexity | O(1) |
 
 ## Problem Statement
 You are given a non-negative floating point number rounded to two decimal places `celsius`, that denotes the **temperature in Celsius**.
@@ -43,7 +43,7 @@ Return *the array `ans`. *Answers within `10^-5` of the actual answer will be ac
 - **Explanation:** Temperature at 122.11 Celsius converted in Kelvin is 395.26 and converted in Fahrenheit is 251.798.
 
 ## Key Insight
-Maintain a stack whose elements are strictly increasing or decreasing to answer 'next greater' or 'previous smaller' query problems in $O(n)$ total operations.
+Exploit sorted ordering or monotonic properties to eliminate half of the search space at each step in $O(\log n)$ time.
 
 ## Approach
 To solve **Convert the Temperature**, we observe the problem requirements and utilize the **Monotonic Stack** technique. We maintain a **Stack** with elements in strictly monotonic order. Whenever an incoming element violates monotonicity, we pop previous elements and compute answer intervals in amortized linear time.
@@ -56,7 +56,7 @@ To solve **Convert the Temperature**, we observe the problem requirements and ut
 
 ## Example Walkthrough
 1. **Input State:** We begin with `celsius = 36.50`.
-2. **Processing Steps:** We apply **Monotonic Stack Filtering** using our **Stack**:
+2. **Processing Steps:** We apply **Modified Binary Search** using our **Sorted Array**:
    - Initialize the state according to the problem setup.
    - Trace intermediate operations and invariant checks.
 3. **Result:** Arrive at the expected output `[309.65000,97.70000]`.
@@ -64,15 +64,15 @@ To solve **Convert the Temperature**, we observe the problem requirements and ut
 
 ## Complexity Analysis
 - **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
-- **Space Complexity:** O(n) — Memory footprint corresponds to auxiliary storage for Stack.
+- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Sorted Array.
 
 ## Pattern
-**Monotonic Stack**
+**Binary Search**
 
 ## Topics
-- Stack
-- Monotonic Stack
-- Array
+- Binary Search
+- Divide and Conquer
+- Search Space
 
 ## Language
 Python
@@ -88,21 +88,21 @@ class Solution:
 ```
 
 ## Why This Works
-By utilizing **Monotonic Stack**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+By utilizing **Binary Search**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
 
 ## Common Mistakes
-1. Pushing elements instead of indices when index distance is required.
-2. Using strict inequality (`<`) when non-strict (`<=`) is necessary.
-3. Forgetting to flush remaining elements from stack at the end.
+1. Applying standard binary search without accounting for array rotation or duplicates.
+2. Off-by-one errors when updating boundary pointers (`left = mid + 1` vs `right = mid - 1`).
+3. Integer overflow during midpoint calculation (use `mid = left + (right - left) // 2`).
 
 ## Interview Notes
-- **Tests:** Linear stack processing, nearest element relationship analysis.
-- **Follow-up:** How do you handle circular array boundaries?
+- **Tests:** Logarithmic search space reduction, boundary handling, and invariant preservation.
+- **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
-- [197. Rising Temperature](../../0001-0500/0197-rising-temperature/)
 - [108. Convert Sorted Array to Binary Search Tree](../../0001-0500/0108-convert-sorted-array-to-binary-search-tree/)
 - [109. Convert Sorted List to Binary Search Tree](../../0001-0500/0109-convert-sorted-list-to-binary-search-tree/)
+- [405. Convert a Number to Hexadecimal](../../0001-0500/0405-convert-a-number-to-hexadecimal/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/convert-the-temperature/)
