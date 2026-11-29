@@ -15,3 +15,4 @@ LeetCode problems solved using **Trie Node** data structures.
 | 2000 | [Reverse Prefix of Word](../leetcode/1501-2000/2000-reverse-prefix-of-word/) | Easy | Prefix Tree Lookup | O(n) | O(n) | [Explanation](../leetcode/1501-2000/2000-reverse-prefix-of-word/Explanation.md) |
 | 2185 | [Counting Words With a Given Prefix](../leetcode/2001-2500/2185-counting-words-with-a-given-prefix/) | Easy | Prefix Tree Lookup | O(n) | O(n) | [Explanation](../leetcode/2001-2500/2185-counting-words-with-a-given-prefix/Explanation.md) |
 | 3508 | [Implement Router](../leetcode/3501-4000/3508-implement-router/) | Medium | Prefix Tree Lookup | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3508-implement-router/Explanation.md) |
+| 4077 | [Minimize Inversions in a Prefix Tree](../leetcode/4001-4500/4077-minimize-inversions-in-a-prefix-tree/) | Hard | Prefix Tree Lookup | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4077-minimize-inversions-in-a-prefix-tree/Explanation.md) |

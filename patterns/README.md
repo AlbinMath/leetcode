@@ -6,24 +6,24 @@ A comprehensive index of LeetCode problems organized by algorithmic pattern and 
 
 | Pattern | Solved Count | Hub Link |
 |---|---|---|
-| **Array / General** | 701 problems | [Browse Array / General](./array-general.md) |
+| **Array / General** | 779 problems | [Browse Array / General](./array-general.md) |
 | **Backtracking** | 57 problems | [Browse Backtracking](./backtracking.md) |
 | **Binary Search** | 179 problems | [Browse Binary Search](./binary-search.md) |
-| **Bit Manipulation** | 153 problems | [Browse Bit Manipulation](./bit-manipulation.md) |
+| **Bit Manipulation** | 160 problems | [Browse Bit Manipulation](./bit-manipulation.md) |
 | **Database / SQL** | 88 problems | [Browse Database / SQL](./sql-database.md) |
-| **Dynamic Programming** | 229 problems | [Browse Dynamic Programming](./dynamic-programming.md) |
+| **Dynamic Programming** | 233 problems | [Browse Dynamic Programming](./dynamic-programming.md) |
 | **Fast & Slow Pointers** | 17 problems | [Browse Fast & Slow Pointers](./fast-slow-pointers.md) |
-| **Greedy** | 0 problems | [Browse Greedy](./greedy.md) |
-| **Hash Map** | 469 problems | [Browse Hash Map](./hash-map.md) |
+| **Greedy** | 1 problems | [Browse Greedy](./greedy.md) |
+| **Hash Map** | 471 problems | [Browse Hash Map](./hash-map.md) |
 | **Heap** | 24 problems | [Browse Heap](./heap.md) |
-| **Linked List** | 0 problems | [Browse Linked List](./linked-list.md) |
-| **Math & Logic** | 159 problems | [Browse Math & Logic](./math-logic.md) |
+| **Linked List** | 1 problems | [Browse Linked List](./linked-list.md) |
+| **Math & Logic** | 166 problems | [Browse Math & Logic](./math-logic.md) |
 | **Monotonic Stack** | 19 problems | [Browse Monotonic Stack](./monotonic-stack.md) |
-| **Prefix Sum** | 50 problems | [Browse Prefix Sum](./prefix-sum.md) |
-| **Sliding Window** | 50 problems | [Browse Sliding Window](./sliding-window.md) |
+| **Prefix Sum** | 54 problems | [Browse Prefix Sum](./prefix-sum.md) |
+| **Sliding Window** | 51 problems | [Browse Sliding Window](./sliding-window.md) |
 | **Stack & Queue** | 207 problems | [Browse Stack & Queue](./stack-queue.md) |
-| **Tree & Graph** | 136 problems | [Browse Tree & Graph](./tree-graph.md) |
-| **Trie** | 9 problems | [Browse Trie](./trie.md) |
+| **Tree & Graph** | 150 problems | [Browse Tree & Graph](./tree-graph.md) |
+| **Trie** | 10 problems | [Browse Trie](./trie.md) |
 | **Two Pointers** | 655 problems | [Browse Two Pointers](./two-pointers.md) |
 
 ---

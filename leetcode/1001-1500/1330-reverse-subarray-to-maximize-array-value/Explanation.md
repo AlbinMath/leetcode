@@ -110,9 +110,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [3925. Concatenate Array With Reverse](../../3501-4000/3925-concatenate-array-with-reverse/)
 - [1802. Maximum Value at a Given Index in a Bounded Array](../../1501-2000/1802-maximum-value-at-a-given-index-in-a-bounded-array/)
 - [2496. Maximum Value of a String in an Array](../../2001-2500/2496-maximum-value-of-a-string-in-an-array/)
-- [2562. Find the Array Concatenation Value](../../2501-3000/2562-find-the-array-concatenation-value/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/reverse-subarray-to-maximize-array-value/)

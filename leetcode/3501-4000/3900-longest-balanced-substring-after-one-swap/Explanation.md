@@ -123,9 +123,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [2609. Find the Longest Balanced Substring of a Binary String](../../2501-3000/2609-find-the-longest-balanced-substring-of-a-binary-string/)
-- [3713. Longest Balanced Substring I](../../3501-4000/3713-longest-balanced-substring-i/)
-- [3714. Longest Balanced Substring II](../../3501-4000/3714-longest-balanced-substring-ii/)
+- [1493. Longest Subarray of 1's After Deleting One Element](../../1001-1500/1493-longest-subarray-of-1s-after-deleting-one-element/)
+- [2213. Longest Substring of One Repeating Character](../../2001-2500/2213-longest-substring-of-one-repeating-character/)
+- [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](../../3501-4000/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/longest-balanced-substring-after-one-swap/)

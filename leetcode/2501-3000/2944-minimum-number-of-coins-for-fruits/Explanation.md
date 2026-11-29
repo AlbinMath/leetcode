@@ -147,8 +147,8 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 
 ## Related Problems
 - [2952. Minimum Number of Coins to be Added](../../2501-3000/2952-minimum-number-of-coins-to-be-added/)
-- [3363. Find the Maximum Number of Fruits Collected](../../3001-3500/3363-find-the-maximum-number-of-fruits-collected/)
 - [1561. Maximum Number of Coins You Can Get](../../1501-2000/1561-maximum-number-of-coins-you-can-get/)
+- [2973. Find Number of Coins to Place in Tree Nodes](../../2501-3000/2973-find-number-of-coins-to-place-in-tree-nodes/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-number-of-coins-for-fruits/)

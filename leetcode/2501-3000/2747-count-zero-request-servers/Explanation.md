@@ -140,8 +140,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2169. Count Operations to Obtain Zero](../../2001-2500/2169-count-operations-to-obtain-zero/)
+- [3704. Count No-Zero Pairs That Sum to N](../../3501-4000/3704-count-no-zero-pairs-that-sum-to-n/)
 - [1267. Count Servers that Communicate](../../1001-1500/1267-count-servers-that-communicate/)
-- [3067. Count Pairs of Connectable Servers in a Weighted Tree Network](../../3001-3500/3067-count-pairs-of-connectable-servers-in-a-weighted-tree-network/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-zero-request-servers/)

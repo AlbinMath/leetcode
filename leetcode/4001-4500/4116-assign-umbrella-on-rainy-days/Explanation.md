@@ -1,0 +1,143 @@
+# LeetCode 4116: Assign Umbrella on Rainy Days
+
+**LeetCode Problem #4116 — Assign Umbrella on Rainy Days**
+Solve LeetCode Assign Umbrella on Rainy Days using Python and Array / General. This solution finds the optimal result using In-Place Array Traversal & Index Mapping in O(n) time.
+
+## Problem Information
+| Property | Value |
+|---|---|
+| Problem | Assign Umbrella on Rainy Days |
+| LeetCode | #4116 |
+| Difficulty | Easy |
+| Language | Python |
+| Algorithm | In-Place Array Traversal & Index Mapping |
+| Data Structure | Array |
+| Pattern | Array / General |
+| Time Complexity | O(n) |
+| Space Complexity | O(1) |
+
+## Problem Statement
+You are given a **binary array** `rain` of length `n`, where `rain[i] == 1` means it rains on day `i`, and `rain[i] == 0` means it does not.
+
+Alice and Bob share a **single umbrella** over these `n` days. On each day `i`:
+
+Alice needs the umbrella on day `i` if `rain[i] == rain[i + 1] == 1` for `0 <= i < n - 1`. 
+ Bob needs the umbrella if `rain[i] == 1`. 
+ **At most one** of them can receive the umbrella. 
+ If only one person needs it, that person receives it. 
+ If **both** need it, it goes to whoever has received it **fewer** times so far. If they are **tied**, it goes to Alice. 
+ If neither needs it, no one receives it.
+
+A person's count **increases** only on a day they receive the umbrella. Initially, both counts are 0.
+
+Return a string array `answer` of length `n`, where `answer[i]` is `"Alice"`, `"Bob"`, or `"None"`, denoting who receives the umbrella on day `i`.
+
+A **binary array** is an array that contains only 0 and 1.
+
+## Constraints
+- `1 <= n == rain.length <= 100`
+- `rain[i]` is either 0 or 1.
+
+## Examples
+### Example 1
+- **Input:** `rain = [1,1,0,1,1]`
+- **Output:** `["Alice","Bob","None","Alice","Bob"]`
+- **Explanation:** Day 0: `rain[0] == 1` and `rain[1] == 1`, so both need it. Counts are tied, so Alice receives it. 
+ Day 1: `rain[1] == 1`, so Bob needs it, but `rain[2] == 0`, so Alice does not need it. Therefore Bob receives it. 
+ Day 2: No rain, so no one receives it. 
+ Day 3: `rain[3] == 1` and `rain[4] == 1`, so both need it. Counts are tied at 1, so Alice receives it. 
+ Day 4: Last day, so only Bob needs it, and he receives it. 
+ Therefore, `answer = ["Alice", "Bob", "None", "Alice", "Bob"]`.
+
+### Example 2
+- **Input:** `rain = [0,1,0,1]`
+- **Output:** `["None","Bob","None","Bob"]`
+- **Explanation:** It never rains on two consecutive days, so Alice never needs the umbrella. 
+ Bob receives it on days 1 and 3, and no one receives it on days 0 and 2. 
+ Therefore, `answer = ["None", "Bob", "None", "Bob"]`.
+
+## Key Insight
+Leverage **Array / General** with **Array** to process inputs efficiently and achieve optimal time and space complexity.
+
+## Approach
+To solve **Assign Umbrella on Rainy Days**, we observe the problem requirements and utilize the **Array / General** technique. We place two pointers at key reference points (typically start and end) and advance them inward based on condition evaluations. This linear convergence avoids quadratic comparisons.
+
+## Algorithm
+1. Initialize two pointers at opposite ends of the input.
+2. Evaluate pointer elements and update running calculations.
+3. Advance or retreat pointers conditionally until they meet.
+4. Validate boundary conditions and return the final computed result.
+
+## Example Walkthrough
+1. **Input State:** We begin with `rain = [1,1,0,1,1]`.
+2. **Processing Steps:** We apply **In-Place Array Traversal & Index Mapping** using our **Array**:
+   - Initialize the state according to the problem setup.
+   - Trace intermediate operations and invariant checks.
+3. **Result:** Arrive at the expected output `["Alice","Bob","None","Alice","Bob"]`.
+4. **Verification:** Day 0: `rain[0] == 1` and `rain[1] == 1`, so both need it. Counts are tied, so Alice receives it. 
+ Day 1: `rain[1] == 1`, so Bob needs it, but `rain[2] == 0`, so Alice does not need it. Therefore Bob receives it. 
+ Day 2: No rain, so no one receives it. 
+ Day 3: `rain[3] == 1` and `rain[4] == 1`, so both need it. Counts are tied at 1, so Alice receives it. 
+ Day 4: Last day, so only Bob needs it, and he receives it. 
+ Therefore, `answer = ["Alice", "Bob", "None", "Alice", "Bob"]`.
+
+## Complexity Analysis
+- **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
+- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Array.
+
+## Pattern
+**Array / General**
+
+## Topics
+- Array
+
+## Language
+Python
+
+## Source Code
+- [solution.py](./solution.py)
+
+
+```python
+class Solution:
+    def assignUmbrella(self, rain):
+        n = len(rain)
+        a = b = 0
+        ans = []
+        for i in range(n):
+            if rain[i] == 0:
+                ans.append("None")
+                continue
+            alice = i < n - 1 and rain[i + 1] == 1
+            if alice:
+                if a <= b:
+                    ans.append("Alice")
+                    a += 1
+                else:
+                    ans.append("Bob")
+                    b += 1
+            else:
+                ans.append("Bob")
+                b += 1
+        return ans
+```
+
+## Why This Works
+By utilizing **Array / General**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+
+## Common Mistakes
+1. Missing edge cases (empty inputs, boundary limits, negative values).
+2. Off-by-one errors in loop conditions.
+3. TLE due to suboptimal data structure choices.
+
+## Interview Notes
+- **Tests:** Fundamental DSA concepts, problem analysis, and edge-case handling.
+- **Follow-up:** How would you scale this solution for large input streams?
+
+## Related Problems
+- [455. Assign Cookies](../../0001-0500/0455-assign-cookies/)
+- [2071. Maximum Number of Tasks You Can Assign](../../2001-2500/2071-maximum-number-of-tasks-you-can-assign/)
+- [3447. Assign Elements to Groups with Constraints](../../3001-3500/3447-assign-elements-to-groups-with-constraints/)
+
+## LeetCode
+[View problem on LeetCode](https://leetcode.com/problems/assign-umbrella-on-rainy-days/)

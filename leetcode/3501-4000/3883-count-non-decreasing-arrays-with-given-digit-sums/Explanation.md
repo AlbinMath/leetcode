@@ -141,8 +141,8 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 
 ## Related Problems
 - [3420. Count Non-Decreasing Subarrays After K Operations](../../3001-3500/3420-count-non-decreasing-subarrays-after-k-operations/)
+- [3519. Count Numbers with Non-Decreasing Digits ](../../3501-4000/3519-count-numbers-with-non-decreasing-digits/)
 - [2771. Longest Non-decreasing Subarray From Two Arrays](../../2501-3000/2771-longest-non-decreasing-subarray-from-two-arrays/)
-- [828. Count Unique Characters of All Substrings of a Given String](../../0501-1000/0828-count-unique-characters-of-all-substrings-of-a-given-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-non-decreasing-arrays-with-given-digit-sums/)

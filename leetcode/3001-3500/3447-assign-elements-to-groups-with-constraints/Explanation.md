@@ -124,9 +124,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [455. Assign Cookies](../../0001-0500/0455-assign-cookies/)
-- [2071. Maximum Number of Tasks You Can Assign](../../2001-2500/2071-maximum-number-of-tasks-you-can-assign/)
-- [3558. Number of Ways to Assign Edge Weights I](../../3501-4000/3558-number-of-ways-to-assign-edge-weights-i/)
+- [830. Positions of Large Groups](../../0501-1000/0830-positions-of-large-groups/)
+- [839. Similar String Groups](../../0501-1000/0839-similar-string-groups/)
+- [893. Groups of Special-Equivalent Strings](../../0501-1000/0893-groups-of-special-equivalent-strings/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/assign-elements-to-groups-with-constraints/)

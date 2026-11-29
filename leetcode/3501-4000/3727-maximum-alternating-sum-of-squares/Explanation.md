@@ -126,7 +126,7 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 ## Related Problems
 - [1911. Maximum Alternating Subsequence Sum](../../1501-2000/1911-maximum-alternating-subsequence-sum/)
 - [3509. Maximum Product of Subsequences With an Alternating Sum Equal to K](../../3501-4000/3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k/)
-- [2544. Alternating Digit Sum](../../2501-3000/2544-alternating-digit-sum/)
+- [3915. Maximum Sum of Alternating Subsequence With Distance at Least K](../../3501-4000/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-alternating-sum-of-squares/)

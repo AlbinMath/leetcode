@@ -136,7 +136,7 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 ## Related Problems
 - [165. Compare Version Numbers](../../0001-0500/0165-compare-version-numbers/)
 - [1170. Compare Strings by Frequency of the Smallest Character](../../1001-1500/1170-compare-strings-by-frequency-of-the-smallest-character/)
-- [8. String to Integer (atoi)](../../0001-0500/0008-string-to-integer-atoi/)
+- [3909. Compare Sums of Bitonic Parts](../../3501-4000/3909-compare-sums-of-bitonic-parts/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/backspace-string-compare/)

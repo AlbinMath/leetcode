@@ -22,6 +22,8 @@ A collection of LeetCode problems solved using **Prefix Sum** pattern techniques
 | 3471 | [Find the Largest Almost Missing Integer](../leetcode/3001-3500/3471-find-the-largest-almost-missing-integer/) | Kotlin | O(n) | O(n) | [Explanation](../leetcode/3001-3500/3471-find-the-largest-almost-missing-integer/Explanation.md) |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](../leetcode/3501-4000/3550-smallest-index-with-digit-sum-equal-to-index/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3550-smallest-index-with-digit-sum-equal-to-index/Explanation.md) |
 | 3718 | [Smallest Missing Multiple of K](../leetcode/3501-4000/3718-smallest-missing-multiple-of-k/) | C# | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3718-smallest-missing-multiple-of-k/Explanation.md) |
+| 3794 | [Reverse String Prefix](../leetcode/3501-4000/3794-reverse-string-prefix/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3794-reverse-string-prefix/Explanation.md) |
+| 3803 | [Count Residue Prefixes](../leetcode/3501-4000/3803-count-residue-prefixes/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3803-count-residue-prefixes/Explanation.md) |
 | 4006 | [Count Valid Prefixes](../leetcode/4001-4500/4006-count-valid-prefixes/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4006-count-valid-prefixes/Explanation.md) |
 
 ### Medium
@@ -44,7 +46,9 @@ A collection of LeetCode problems solved using **Prefix Sum** pattern techniques
 | 2657 | [Find the Prefix Common Array of Two Arrays](../leetcode/2501-3000/2657-find-the-prefix-common-array-of-two-arrays/) | C++ | O(n) | O(n) | [Explanation](../leetcode/2501-3000/2657-find-the-prefix-common-array-of-two-arrays/Explanation.md) |
 | 2787 | [Ways to Express an Integer as Sum of Powers](../leetcode/2501-3000/2787-ways-to-express-an-integer-as-sum-of-powers/) | Python | O(n) | O(n) | [Explanation](../leetcode/2501-3000/2787-ways-to-express-an-integer-as-sum-of-powers/Explanation.md) |
 | 3043 | [Find the Length of the Longest Common Prefix](../leetcode/3001-3500/3043-find-the-length-of-the-longest-common-prefix/) | C++ | O(n) | O(n) | [Explanation](../leetcode/3001-3500/3043-find-the-length-of-the-longest-common-prefix/Explanation.md) |
+| 3598 | [Longest Common Prefix Between Adjacent Strings After Removals](../leetcode/3501-4000/3598-longest-common-prefix-between-adjacent-strings-after-removals/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3598-longest-common-prefix-between-adjacent-strings-after-removals/Explanation.md) |
 | 3652 | [Best Time to Buy and Sell Stock using Strategy](../leetcode/3501-4000/3652-best-time-to-buy-and-sell-stock-using-strategy/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3652-best-time-to-buy-and-sell-stock-using-strategy/Explanation.md) |
+| 3818 | [Minimum Prefix Removal to Make Array Strictly Increasing](../leetcode/3501-4000/3818-minimum-prefix-removal-to-make-array-strictly-increasing/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3818-minimum-prefix-removal-to-make-array-strictly-increasing/Explanation.md) |
 | 3839 | [Number of Prefix Connected Groups](../leetcode/3501-4000/3839-number-of-prefix-connected-groups/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3839-number-of-prefix-connected-groups/Explanation.md) |
 | 3933 | [Largest Local Values in a Matrix II](../leetcode/3501-4000/3933-largest-local-values-in-a-matrix-ii/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3933-largest-local-values-in-a-matrix-ii/Explanation.md) |
 | 3984 | [Divisible Game](../leetcode/3501-4000/3984-divisible-game/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3984-divisible-game/Explanation.md) |

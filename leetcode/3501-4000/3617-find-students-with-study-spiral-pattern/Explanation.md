@@ -249,8 +249,8 @@ By utilizing **Database / SQL**, each element is processed efficiently, ensuring
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [890. Find and Replace Pattern](../../0501-1000/0890-find-and-replace-pattern/)
 - [3421. Find Students Who Improved](../../3001-3500/3421-find-students-who-improved/)
+- [890. Find and Replace Pattern](../../0501-1000/0890-find-and-replace-pattern/)
 - [54. Spiral Matrix](../../0001-0500/0054-spiral-matrix/)
 
 ## LeetCode

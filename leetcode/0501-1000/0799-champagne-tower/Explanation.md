@@ -111,9 +111,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [3809. Best Reachable Tower](../../3501-4000/3809-best-reachable-tower/)
 - [20. Valid Parentheses](../../0001-0500/0020-valid-parentheses/)
 - [32. Longest Valid Parentheses](../../0001-0500/0032-longest-valid-parentheses/)
-- [38. Count and Say](../../0001-0500/0038-count-and-say/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/champagne-tower/)

@@ -109,8 +109,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [1562. Find Latest Group of Size M](../../1501-2000/1562-find-latest-group-of-size-m/)
-- [209. Minimum Size Subarray Sum](../../0001-0500/0209-minimum-size-subarray-sum/)
-- [757. Set Intersection Size At Least Two](../../0501-1000/0757-set-intersection-size-at-least-two/)
+- [881. Boats to Save People](../../0501-1000/0881-boats-to-save-people/)
+- [1103. Distribute Candies to People](../../1001-1500/1103-distribute-candies-to-people/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/group-the-people-given-the-group-size-they-belong-to/)

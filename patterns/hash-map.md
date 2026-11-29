@@ -347,6 +347,7 @@ A collection of LeetCode problems solved using **Hash Map** pattern techniques, 
 | 4058 | [Maximum Pulse Value After One Subarray Rotation](../leetcode/4001-4500/4058-maximum-pulse-value-after-one-subarray-rotation/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4058-maximum-pulse-value-after-one-subarray-rotation/Explanation.md) |
 | 4063 | [Longest Subarray Divisible by K with At Most One Negation I](../leetcode/4001-4500/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/Explanation.md) |
 | 4066 | [Maximum Equal Adjacent Pairs After at Most One Replacement](../leetcode/4001-4500/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/Explanation.md) |
+| 4094 | [Count Frequency Staircase Subarrays I](../leetcode/4001-4500/4094-count-frequency-staircase-subarrays-i/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4094-count-frequency-staircase-subarrays-i/Explanation.md) |
 | 4107 | [Count Valid Suffix Sorts I](../leetcode/4001-4500/4107-count-valid-suffix-sorts-i/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4107-count-valid-suffix-sorts-i/Explanation.md) |
 
 ### Hard
@@ -486,5 +487,6 @@ A collection of LeetCode problems solved using **Hash Map** pattern techniques, 
 | 4007 | [Widest Possible Fence](../leetcode/4001-4500/4007-widest-possible-fence/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4007-widest-possible-fence/Explanation.md) |
 | 4009 | [Minimum Possible Maximum Waiting Time](../leetcode/4001-4500/4009-minimum-possible-maximum-waiting-time/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4009-minimum-possible-maximum-waiting-time/Explanation.md) |
 | 4033 | [Valid K-Unique Subarrays I](../leetcode/4001-4500/4033-valid-k-unique-subarrays-i/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4033-valid-k-unique-subarrays-i/Explanation.md) |
+| 4095 | [Count Frequency Staircase Subarrays II](../leetcode/4001-4500/4095-count-frequency-staircase-subarrays-ii/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4095-count-frequency-staircase-subarrays-ii/Explanation.md) |
 | 4109 | [Count Valid Suffix Sorts II](../leetcode/4001-4500/4109-count-valid-suffix-sorts-ii/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4109-count-valid-suffix-sorts-ii/Explanation.md) |
 

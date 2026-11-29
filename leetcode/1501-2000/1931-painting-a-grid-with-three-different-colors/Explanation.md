@@ -133,7 +133,7 @@ By utilizing **Backtracking**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [2078. Two Furthest Houses With Different Colors](../../2001-2500/2078-two-furthest-houses-with-different-colors/)
 - [1878. Get Biggest Three Rhombus Sums in a Grid](../../1501-2000/1878-get-biggest-three-rhombus-sums-in-a-grid/)
-- [241. Different Ways to Add Parentheses](../../0001-0500/0241-different-ways-to-add-parentheses/)
+- [75. Sort Colors](../../0001-0500/0075-sort-colors/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/painting-a-grid-with-three-different-colors/)

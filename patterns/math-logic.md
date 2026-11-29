@@ -66,6 +66,10 @@ A collection of LeetCode problems solved using **Math & Logic** pattern techniqu
 | 3536 | [Maximum Product of Two Digits](../leetcode/3501-4000/3536-maximum-product-of-two-digits/) | Erlang | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3536-maximum-product-of-two-digits/Explanation.md) |
 | 3622 | [Check Divisibility by Digit Sum and Product](../leetcode/3501-4000/3622-check-divisibility-by-digit-sum-and-product/) | C, Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3622-check-divisibility-by-digit-sum-and-product/Explanation.md) |
 | 3774 | [Absolute Difference Between Maximum and Minimum K Elements](../leetcode/3501-4000/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3774-absolute-difference-between-maximum-and-minimum-k-elements/Explanation.md) |
+| 3908 | [Valid Digit Number](../leetcode/3501-4000/3908-valid-digit-number/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3908-valid-digit-number/Explanation.md) |
+| 3931 | [Check Adjacent Digit Differences](../leetcode/3501-4000/3931-check-adjacent-digit-differences/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3931-check-adjacent-digit-differences/Explanation.md) |
+| 3945 | [Digit Frequency Score](../leetcode/3501-4000/3945-digit-frequency-score/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3945-digit-frequency-score/Explanation.md) |
+| 3982 | [Sum of Integers with Maximum Digit Range](../leetcode/3501-4000/3982-sum-of-integers-with-maximum-digit-range/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3982-sum-of-integers-with-maximum-digit-range/Explanation.md) |
 | 4000 | [Largest Integer With Given Digit Sum](../leetcode/3501-4000/4000-largest-integer-with-given-digit-sum/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/4000-largest-integer-with-given-digit-sum/Explanation.md) |
 
 ### Medium
@@ -144,6 +148,7 @@ A collection of LeetCode problems solved using **Math & Logic** pattern techniqu
 | 3732 | [Maximum Product of Three Elements After One Replacement](../leetcode/3501-4000/3732-maximum-product-of-three-elements-after-one-replacement/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3732-maximum-product-of-three-elements-after-one-replacement/Explanation.md) |
 | 3780 | [Maximum Sum of Three Numbers Divisible by Three](../leetcode/3501-4000/3780-maximum-sum-of-three-numbers-divisible-by-three/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3780-maximum-sum-of-three-numbers-divisible-by-three/Explanation.md) |
 | 3819 | [Rotate Non Negative Elements](../leetcode/3501-4000/3819-rotate-non-negative-elements/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3819-rotate-non-negative-elements/Explanation.md) |
+| 3895 | [Count Digit Appearances](../leetcode/3501-4000/3895-count-digit-appearances/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3895-count-digit-appearances/Explanation.md) |
 | 3899 | [Angles of a Triangle](../leetcode/3501-4000/3899-angles-of-a-triangle/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3899-angles-of-a-triangle/Explanation.md) |
 | 3968 | [Maximum Manhattan Distance After All Moves](../leetcode/3501-4000/3968-maximum-manhattan-distance-after-all-moves/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3968-maximum-manhattan-distance-after-all-moves/Explanation.md) |
 | 3969 | [Valid Subarrays With Matching Sum Digits I](../leetcode/3501-4000/3969-valid-subarrays-with-matching-sum-digits-i/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3969-valid-subarrays-with-matching-sum-digits-i/Explanation.md) |
@@ -153,6 +158,7 @@ A collection of LeetCode problems solved using **Math & Logic** pattern techniqu
 | 4022 | [K-th Digit in Infinite String](../leetcode/4001-4500/4022-k-th-digit-in-infinite-string/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4022-k-th-digit-in-infinite-string/Explanation.md) |
 | 4025 | [Minimize the Maximum Waiting Time at Synchronized Traffic Lights](../leetcode/4001-4500/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/Explanation.md) |
 | 4026 | [Maximum Gap Between Stations](../leetcode/4001-4500/4026-maximum-gap-between-stations/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4026-maximum-gap-between-stations/Explanation.md) |
+| 4093 | [Maximize Sum After At Most K Digit Rearrangements](../leetcode/4001-4500/4093-maximize-sum-after-at-most-k-digit-rearrangements/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4093-maximize-sum-after-at-most-k-digit-rearrangements/Explanation.md) |
 
 ### Hard
 
@@ -177,4 +183,5 @@ A collection of LeetCode problems solved using **Math & Logic** pattern techniqu
 | 3378 | [Count Connected Components in LCM Graph](../leetcode/3001-3500/3378-count-connected-components-in-lcm-graph/) | Python | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3378-count-connected-components-in-lcm-graph/Explanation.md) |
 | 3448 | [Count Substrings Divisible By Last Digit](../leetcode/3001-3500/3448-count-substrings-divisible-by-last-digit/) | Python | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3448-count-substrings-divisible-by-last-digit/Explanation.md) |
 | 3463 | [Check If Digits Are Equal in String After Operations II](../leetcode/3001-3500/3463-check-if-digits-are-equal-in-string-after-operations-ii/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3463-check-if-digits-are-equal-in-string-after-operations-ii/Explanation.md) |
+| 3519 | [Count Numbers with Non-Decreasing Digits ](../leetcode/3501-4000/3519-count-numbers-with-non-decreasing-digits/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3519-count-numbers-with-non-decreasing-digits/Explanation.md) |
 

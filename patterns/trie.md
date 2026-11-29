@@ -25,5 +25,7 @@ A collection of LeetCode problems solved using **Trie** pattern techniques, expl
 
 ### Hard
 
-*No problems logged yet under this difficulty level.*
+| # | Problem | Language | Time | Space | Explanation |
+|---|---|---|---|---|---|
+| 4077 | [Minimize Inversions in a Prefix Tree](../leetcode/4001-4500/4077-minimize-inversions-in-a-prefix-tree/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4077-minimize-inversions-in-a-prefix-tree/Explanation.md) |
 

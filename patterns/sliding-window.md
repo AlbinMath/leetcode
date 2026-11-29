@@ -42,6 +42,7 @@ A collection of LeetCode problems solved using **Sliding Window** pattern techni
 | 3568 | [Minimum Moves to Clean the Classroom](../leetcode/3501-4000/3568-minimum-moves-to-clean-the-classroom/) | C++ | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3568-minimum-moves-to-clean-the-classroom/Explanation.md) |
 | 3964 | [Minimum Lights to Illuminate a Road](../leetcode/3501-4000/3964-minimum-lights-to-illuminate-a-road/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3964-minimum-lights-to-illuminate-a-road/Explanation.md) |
 | 4032 | [Longest Subarray With at Most K Distinct Prime Factors](../leetcode/4001-4500/4032-longest-subarray-with-at-most-k-distinct-prime-factors/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4032-longest-subarray-with-at-most-k-distinct-prime-factors/Explanation.md) |
+| 4080 | [Design Bus Seat Booking System](../leetcode/4001-4500/4080-design-bus-seat-booking-system/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4080-design-bus-seat-booking-system/Explanation.md) |
 | 4102 | [Count Valid Substrings I](../leetcode/4001-4500/4102-count-valid-substrings-i/) | C++ | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4102-count-valid-substrings-i/Explanation.md) |
 
 ### Hard

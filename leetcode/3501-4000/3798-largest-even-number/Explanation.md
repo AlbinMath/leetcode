@@ -1,0 +1,107 @@
+# LeetCode 3798: Largest Even Number
+
+**LeetCode Problem #3798 — Largest Even Number**
+Solve LeetCode Largest Even Number using Python and Array / General. This solution finds the optimal result using In-Place Array Traversal & Index Mapping in O(n) time.
+
+## Problem Information
+| Property | Value |
+|---|---|
+| Problem | Largest Even Number |
+| LeetCode | #3798 |
+| Difficulty | Easy |
+| Language | Python |
+| Algorithm | In-Place Array Traversal & Index Mapping |
+| Data Structure | Array |
+| Pattern | Array / General |
+| Time Complexity | O(n) |
+| Space Complexity | O(1) |
+
+## Problem Statement
+You are given a string `s` consisting only of the characters `'1'` and `'2'`.
+
+You may delete any number of characters from `s` without changing the order of the remaining characters.
+
+Return the **largest possible resultant string** that represents an **even** integer. If there is no such string, return the empty string `""`.
+
+## Constraints
+- `1 <= s.length <= 100`
+- `s` consists only of the characters `'1'` and `'2'`.
+
+## Examples
+### Example 1
+- **Input:** `s = "1112"`
+- **Output:** `"1112"`
+- **Explanation:** The string already represents the largest possible even number, so no deletions are needed.
+
+### Example 2
+- **Input:** `s = "221"`
+- **Output:** `"22"`
+- **Explanation:** Deleting `'1'` results in the largest possible even number which is equal to 22.
+
+### Example 3
+- **Input:** `s = "1"`
+- **Output:** `""`
+- **Explanation:** There is no way to get an even number.
+
+## Key Insight
+Leverage **Array / General** with **Array** to process inputs efficiently and achieve optimal time and space complexity.
+
+## Approach
+To solve **Largest Even Number**, we observe the problem requirements and utilize the **Array / General** technique. We iterate through the inputs using **In-Place Array Traversal & Index Mapping**, leveraging a **Array** to efficiently manage state and achieve optimal complexity.
+
+## Algorithm
+1. Initialize state variables and the **Array**.
+2. Iterate through elements, applying the transformation or evaluation logic.
+3. Validate boundary conditions and return the final computed result.
+
+## Example Walkthrough
+1. **Input State:** We begin with `s = "1112"`.
+2. **Processing Steps:** We apply **In-Place Array Traversal & Index Mapping** using our **Array**:
+   - Initialize the state according to the problem setup.
+   - Trace intermediate operations and invariant checks.
+3. **Result:** Arrive at the expected output `"1112"`.
+4. **Verification:** The string already represents the largest possible even number, so no deletions are needed.
+
+## Complexity Analysis
+- **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
+- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Array.
+
+## Pattern
+**Array / General**
+
+## Topics
+- Array
+
+## Language
+Python
+
+## Source Code
+- [solution.py](./solution.py)
+
+
+```python
+class Solution:
+    def largestEven(self, s: str) -> str:
+        i = s.rfind('2')
+        return s[:i + 1] if i != -1 else ""
+```
+
+## Why This Works
+By utilizing **Array / General**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+
+## Common Mistakes
+1. Missing edge cases (empty inputs, boundary limits, negative values).
+2. Off-by-one errors in loop conditions.
+3. TLE due to suboptimal data structure choices.
+
+## Interview Notes
+- **Tests:** Fundamental DSA concepts, problem analysis, and edge-case handling.
+- **Follow-up:** How would you scale this solution for large input streams?
+
+## Related Problems
+- [1295. Find Numbers with Even Number of Digits](../../1001-1500/1295-find-numbers-with-even-number-of-digits/)
+- [2595. Number of Even and Odd Bits](../../2501-3000/2595-number-of-even-and-odd-bits/)
+- [3996. Even Number of Knight Moves](../../3501-4000/3996-even-number-of-knight-moves/)
+
+## LeetCode
+[View problem on LeetCode](https://leetcode.com/problems/largest-even-number/)

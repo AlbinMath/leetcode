@@ -100,9 +100,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1922. Count Good Numbers](../../1501-2000/1922-count-good-numbers/)
-- [3026. Maximum Good Subarray Sum](../../3001-3500/3026-maximum-good-subarray-sum/)
-- [3351. Sum of Good Subsequences](../../3001-3500/3351-sum-of-good-subsequences/)
+- [129. Sum Root to Leaf Numbers](../../0001-0500/0129-sum-root-to-leaf-numbers/)
+- [633. Sum of Square Numbers](../../0501-1000/0633-sum-of-square-numbers/)
+- [829. Consecutive Numbers Sum](../../0501-1000/0829-consecutive-numbers-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/sum-of-good-numbers/)

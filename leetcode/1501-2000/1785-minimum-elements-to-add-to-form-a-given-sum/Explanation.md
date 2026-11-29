@@ -100,8 +100,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [2835. Minimum Operations to Form Subsequence With Target Sum](../../2501-3000/2835-minimum-operations-to-form-subsequence-with-target-sum/)
-- [989. Add to Array-Form of Integer](../../0501-1000/0989-add-to-array-form-of-integer/)
-- [1449. Form Largest Integer With Digits That Add up to Target](../../1001-1500/1449-form-largest-integer-with-digits-that-add-up-to-target/)
+- [4040. Minimum Operations to Form Subset Sum I](../../4001-4500/4040-minimum-operations-to-form-subset-sum-i/)
+- [4041. Minimum Operations to Form Subset Sum II](../../4001-4500/4041-minimum-operations-to-form-subset-sum-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-elements-to-add-to-form-a-given-sum/)

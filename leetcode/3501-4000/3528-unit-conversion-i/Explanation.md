@@ -129,7 +129,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [6. Zigzag Conversion](../../0001-0500/0006-zigzag-conversion/)
 - [3497. Analyze Subscription Conversion ](../../3001-3500/3497-analyze-subscription-conversion/)
-- [5. Longest Palindromic Substring](../../0001-0500/0005-longest-palindromic-substring/)
+- [3602. Hexadecimal and Hexatrigesimal Conversion](../../3501-4000/3602-hexadecimal-and-hexatrigesimal-conversion/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/unit-conversion-i/)

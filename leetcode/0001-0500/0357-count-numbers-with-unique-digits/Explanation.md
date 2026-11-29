@@ -97,9 +97,9 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [3519. Count Numbers with Non-Decreasing Digits ](../../3501-4000/3519-count-numbers-with-non-decreasing-digits/)
 - [315. Count of Smaller Numbers After Self](../../0001-0500/0315-count-of-smaller-numbers-after-self/)
-- [828. Count Unique Characters of All Substrings of a Given String](../../0501-1000/0828-count-unique-characters-of-all-substrings-of-a-given-string/)
-- [1351. Count Negative Numbers in a Sorted Matrix](../../1001-1500/1351-count-negative-numbers-in-a-sorted-matrix/)
+- [1012. Numbers With Repeated Digits](../../1001-1500/1012-numbers-with-repeated-digits/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-numbers-with-unique-digits/)

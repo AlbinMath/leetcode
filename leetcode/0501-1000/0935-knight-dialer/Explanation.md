@@ -130,7 +130,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [688. Knight Probability in Chessboard](../../0501-1000/0688-knight-probability-in-chessboard/)
 - [2596. Check Knight Tour Configuration](../../2501-3000/2596-check-knight-tour-configuration/)
-- [10. Regular Expression Matching](../../0001-0500/0010-regular-expression-matching/)
+- [3996. Even Number of Knight Moves](../../3501-4000/3996-even-number-of-knight-moves/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/knight-dialer/)

@@ -6,9 +6,9 @@ LeetCode problems indexed by difficulty tier (Easy, Medium, Hard).
 
 | Difficulty | Solved Count | Percentage | Hub Link |
 |---|---|---|---|
-| **Easy** | 808 problems | 25.2% | [Browse Easy](./easy.md) |
-| **Medium** | 1632 problems | 51.0% | [Browse Medium](./medium.md) |
-| **Hard** | 762 problems | 23.8% | [Browse Hard](./hard.md) |
+| **Easy** | 844 problems | 25.4% | [Browse Easy](./easy.md) |
+| **Medium** | 1684 problems | 50.7% | [Browse Medium](./medium.md) |
+| **Hard** | 794 problems | 23.9% | [Browse Hard](./hard.md) |
 
 ---
 

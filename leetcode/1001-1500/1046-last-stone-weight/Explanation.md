@@ -138,8 +138,8 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 
 ## Related Problems
 - [1049. Last Stone Weight II](../../1001-1500/1049-last-stone-weight-ii/)
-- [528. Random Pick with Weight](../../0501-1000/0528-random-pick-with-weight/)
-- [2846. Minimum Edge Weight Equilibrium Queries in a Tree](../../2501-3000/2846-minimum-edge-weight-equilibrium-queries-in-a-tree/)
+- [34. Find First and Last Position of Element in Sorted Array](../../0001-0500/0034-find-first-and-last-position-of-element-in-sorted-array/)
+- [58. Length of Last Word](../../0001-0500/0058-length-of-last-word/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/last-stone-weight/)

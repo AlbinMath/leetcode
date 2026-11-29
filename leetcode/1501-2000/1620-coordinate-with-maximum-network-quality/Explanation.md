@@ -144,7 +144,7 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 ## Related Problems
 - [2065. Maximum Path Quality of a Graph](../../2001-2500/2065-maximum-path-quality-of-a-graph/)
 - [1211. Queries Quality and Percentage](../../1001-1500/1211-queries-quality-and-percentage/)
-- [53. Maximum Subarray](../../0001-0500/0053-maximum-subarray/)
+- [743. Network Delay Time](../../0501-1000/0743-network-delay-time/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/coordinate-with-maximum-network-quality/)

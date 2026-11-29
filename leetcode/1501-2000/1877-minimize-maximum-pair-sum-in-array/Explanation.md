@@ -107,9 +107,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1043. Partition Array for Maximum Sum](../../1001-1500/1043-partition-array-for-maximum-sum/)
-- [2172. Maximum AND Sum of Array](../../2001-2500/2172-maximum-and-sum-of-array/)
-- [2439. Minimize Maximum of Array](../../2001-2500/2439-minimize-maximum-of-array/)
+- [2815. Max Pair Sum in an Array](../../2501-3000/2815-max-pair-sum-in-an-array/)
+- [3979. Maximum Valid Pair Sum](../../3501-4000/3979-maximum-valid-pair-sum/)
+- [4074. Maximum Product Pair With Target Sum](../../4001-4500/4074-maximum-product-pair-with-target-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimize-maximum-pair-sum-in-array/)

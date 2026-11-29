@@ -99,8 +99,8 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 
 ## Related Problems
 - [2710. Remove Trailing Zeros From a String](../../2501-3000/2710-remove-trailing-zeros-from-a-string/)
-- [166. Fraction to Recurring Decimal](../../0001-0500/0166-fraction-to-recurring-decimal/)
-- [762. Prime Number of Set Bits in Binary Representation](../../0501-1000/0762-prime-number-of-set-bits-in-binary-representation/)
+- [3697. Compute Decimal Representation](../../3501-4000/3697-compute-decimal-representation/)
+- [1089. Duplicate Zeros](../../1001-1500/1089-duplicate-zeros/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/remove-zeros-in-decimal-representation/)

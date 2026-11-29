@@ -133,7 +133,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [1013. Partition Array Into Three Parts With Equal Sum](../../1001-1500/1013-partition-array-into-three-parts-with-equal-sum/)
 - [2937. Make Three Strings Equal](../../2501-3000/2937-make-three-strings-equal/)
-- [185. Department Top Three Salaries](../../0001-0500/0185-department-top-three-salaries/)
+- [3740. Minimum Distance Between Three Equal Elements I](../../3501-4000/3740-minimum-distance-between-three-equal-elements-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/three-equal-parts/)

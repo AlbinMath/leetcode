@@ -111,8 +111,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3169. Count Days Without Meetings](../../3001-3500/3169-count-days-without-meetings/)
+- [1741. Find Total Time Spent by Each Employee](../../1501-2000/1741-find-total-time-spent-by-each-employee/)
 - [2134. Minimum Swaps to Group All 1's Together II](../../2001-2500/2134-minimum-swaps-to-group-all-1s-together-ii/)
-- [38. Count and Say](../../0001-0500/0038-count-and-say/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-days-spent-together/)

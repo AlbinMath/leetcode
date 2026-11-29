@@ -127,8 +127,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [937. Reorder Data in Log Files](../../0501-1000/0937-reorder-data-in-log-files/)
+- [3560. Find Minimum Log Transportation Cost](../../3501-4000/3560-find-minimum-log-transportation-cost/)
 - [5. Longest Palindromic Substring](../../0001-0500/0005-longest-palindromic-substring/)
-- [26. Remove Duplicates from Sorted Array](../../0001-0500/0026-remove-duplicates-from-sorted-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/crawler-log-folder/)

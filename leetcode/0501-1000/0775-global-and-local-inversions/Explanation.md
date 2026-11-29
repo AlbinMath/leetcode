@@ -107,9 +107,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2373. Largest Local Values in a Matrix](../../2001-2500/2373-largest-local-values-in-a-matrix/)
-- [3933. Largest Local Values in a Matrix II](../../3501-4000/3933-largest-local-values-in-a-matrix-ii/)
 - [3193. Count the Number of Inversions](../../3001-3500/3193-count-the-number-of-inversions/)
+- [4077. Minimize Inversions in a Prefix Tree](../../4001-4500/4077-minimize-inversions-in-a-prefix-tree/)
+- [2373. Largest Local Values in a Matrix](../../2001-2500/2373-largest-local-values-in-a-matrix/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/global-and-local-inversions/)

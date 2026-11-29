@@ -122,9 +122,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [1177. Can Make Palindrome from Substring](../../1001-1500/1177-can-make-palindrome-from-substring/)
-- [2217. Find Palindrome With Fixed Length](../../2001-2500/2217-find-palindrome-with-fixed-length/)
 - [1930. Unique Length-3 Palindromic Subsequences](../../1501-2000/1930-unique-length-3-palindromic-subsequences/)
+- [2002. Maximum Product of the Length of Two Palindromic Subsequences](../../2001-2500/2002-maximum-product-of-the-length-of-two-palindromic-subsequences/)
+- [2207. Maximize Number of Subsequences in a String](../../2001-2500/2207-maximize-number-of-subsequences-in-a-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximize-palindrome-length-from-subsequences/)

@@ -159,9 +159,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
+- [3966. Count Good Integers in a Range](../../3501-4000/3966-count-good-integers-in-a-range/)
 - [1304. Find N Unique Integers Sum up to Zero](../../1001-1500/1304-find-n-unique-integers-sum-up-to-zero/)
 - [1397. Find All Good Strings](../../1001-1500/1397-find-all-good-strings/)
-- [1729. Find Followers Count](../../1501-2000/1729-find-followers-count/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-count-of-good-integers/)

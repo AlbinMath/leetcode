@@ -139,7 +139,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [3814. Maximum Capacity Within Budget](../../3501-4000/3814-maximum-capacity-within-budget/)
 - [2279. Maximum Bags With Full Capacity of Rocks](../../2001-2500/2279-maximum-bags-with-full-capacity-of-rocks/)
-- [957. Prison Cells After N Days](../../0501-1000/0957-prison-cells-after-n-days/)
+- [3861. Minimum Capacity Box](../../3501-4000/3861-minimum-capacity-box/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/)

@@ -108,9 +108,9 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
-- [1587. Bank Account Summary II](../../1501-2000/1587-bank-account-summary-ii/)
 - [1382. Balance a Binary Search Tree](../../1001-1500/1382-balance-a-binary-search-tree/)
 - [1541. Minimum Insertions to Balance a Parentheses String](../../1501-2000/1541-minimum-insertions-to-balance-a-parentheses-string/)
+- [3634. Minimum Removals to Balance Array](../../3501-4000/3634-minimum-removals-to-balance-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/account-balance-after-rounded-purchase/)

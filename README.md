@@ -17,10 +17,10 @@ This repository contains solved LeetCode problems with explanations, complexity 
 
 | Category | Count |
 |---|---|
-| **Total Solved** | 3202+ |
-| **Easy** | 808+ |
-| **Medium** | 1632+ |
-| **Hard** | 762+ |
+| **Total Solved** | 3322+ |
+| **Easy** | 844+ |
+| **Medium** | 1684+ |
+| **Hard** | 794+ |
 
 > **Repository Structure:** To prevent GitHub directory truncation (which limits folder listings to 1,000 files), all 2,360+ problems are cleanly partitioned into 500-problem range buckets under [`leetcode/`](leetcode/) (`0001-0500/`, `0501-1000/`, etc.). You can browse problems directly through their range buckets or search the full directory in [**All_Problems.md**](All_Problems.md).
 
@@ -30,21 +30,21 @@ This repository contains solved LeetCode problems with explanations, complexity 
 
 | # | Problem | Difficulty | Pattern | Language | Solution |
 |---|---|---|---|---|---|
+| 4121 | [Minimum Cost to Make All Array Elements Equal](leetcode/4001-4500/4121-minimum-cost-to-make-all-array-elements-equal/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4121-minimum-cost-to-make-all-array-elements-equal/Explanation.md) |
+| 4120 | [Count Dominant Elements](leetcode/4001-4500/4120-count-dominant-elements/) | Easy | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4120-count-dominant-elements/Explanation.md) |
+| 4119 | [Minimum Set Bits in a Valid Integer](leetcode/4001-4500/4119-minimum-set-bits-in-a-valid-integer/) | Hard | [Bit Manipulation](patterns/bit-manipulation.md) | Python | [Explanation](leetcode/4001-4500/4119-minimum-set-bits-in-a-valid-integer/Explanation.md) |
+| 4118 | [Minimum Operations to Make Mountain Array I](leetcode/4001-4500/4118-minimum-operations-to-make-mountain-array-i/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4118-minimum-operations-to-make-mountain-array-i/Explanation.md) |
+| 4117 | [Minimum Range After Sum Operations](leetcode/4001-4500/4117-minimum-range-after-sum-operations/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4117-minimum-range-after-sum-operations/Explanation.md) |
+| 4116 | [Assign Umbrella on Rainy Days](leetcode/4001-4500/4116-assign-umbrella-on-rainy-days/) | Easy | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4116-assign-umbrella-on-rainy-days/Explanation.md) |
+| 4114 | [Count Consistent Subarrays II](leetcode/4001-4500/4114-count-consistent-subarrays-ii/) | Hard | [Bit Manipulation](patterns/bit-manipulation.md) | Python | [Explanation](leetcode/4001-4500/4114-count-consistent-subarrays-ii/Explanation.md) |
+| 4113 | [Game of Divisible Sums](leetcode/4001-4500/4113-game-of-divisible-sums/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4113-game-of-divisible-sums/Explanation.md) |
+| 4112 | [Maximize Score After Zeroing Subtrees](leetcode/4001-4500/4112-maximize-score-after-zeroing-subtrees/) | Medium | [Tree & Graph](patterns/tree-graph.md) | Python | [Explanation](leetcode/4001-4500/4112-maximize-score-after-zeroing-subtrees/Explanation.md) |
+| 4111 | [Count Consistent Subarrays I](leetcode/4001-4500/4111-count-consistent-subarrays-i/) | Easy | [Bit Manipulation](patterns/bit-manipulation.md) | Python | [Explanation](leetcode/4001-4500/4111-count-consistent-subarrays-i/Explanation.md) |
 | 4109 | [Count Valid Suffix Sorts II](leetcode/4001-4500/4109-count-valid-suffix-sorts-ii/) | Hard | [Hash Map](patterns/hash-map.md) | Python | [Explanation](leetcode/4001-4500/4109-count-valid-suffix-sorts-ii/Explanation.md) |
+| 4108 | [Minimum Cost to Make Red Nodes Connected](leetcode/4001-4500/4108-minimum-cost-to-make-red-nodes-connected/) | Medium | [Linked List](patterns/linked-list.md) | Python | [Explanation](leetcode/4001-4500/4108-minimum-cost-to-make-red-nodes-connected/Explanation.md) |
 | 4107 | [Count Valid Suffix Sorts I](leetcode/4001-4500/4107-count-valid-suffix-sorts-i/) | Medium | [Hash Map](patterns/hash-map.md) | JavaScript | [Explanation](leetcode/4001-4500/4107-count-valid-suffix-sorts-i/Explanation.md) |
+| 4106 | [Find Mismatched Segments Between Two Strings](leetcode/4001-4500/4106-find-mismatched-segments-between-two-strings/) | Medium | [Array / General](patterns/array-general.md) | JavaScript | [Explanation](leetcode/4001-4500/4106-find-mismatched-segments-between-two-strings/Explanation.md) |
 | 4105 | [Repeated String Match II](leetcode/4001-4500/4105-repeated-string-match-ii/) | Hard | [Tree & Graph](patterns/tree-graph.md) | JavaScript | [Explanation](leetcode/4001-4500/4105-repeated-string-match-ii/Explanation.md) |
-| 4104 | [Count Valid Substrings II](leetcode/4001-4500/4104-count-valid-substrings-ii/) | Medium | [Two Pointers](patterns/two-pointers.md) | C++ | [Explanation](leetcode/4001-4500/4104-count-valid-substrings-ii/Explanation.md) |
-| 4103 | [Remove Elements by Type and Color](leetcode/4001-4500/4103-remove-elements-by-type-and-color/) | Medium | [Two Pointers](patterns/two-pointers.md) | Python | [Explanation](leetcode/4001-4500/4103-remove-elements-by-type-and-color/Explanation.md) |
-| 4102 | [Count Valid Substrings I](leetcode/4001-4500/4102-count-valid-substrings-i/) | Medium | [Sliding Window](patterns/sliding-window.md) | C++ | [Explanation](leetcode/4001-4500/4102-count-valid-substrings-i/Explanation.md) |
-| 4100 | [Minimum Cost Path With Even XOR Parity](leetcode/4001-4500/4100-minimum-cost-path-with-even-xor-parity/) | Hard | [Two Pointers](patterns/two-pointers.md) | Python | [Explanation](leetcode/4001-4500/4100-minimum-cost-path-with-even-xor-parity/Explanation.md) |
-| 4099 | [Minimum Operations to Sort With Locked Indices](leetcode/4001-4500/4099-minimum-operations-to-sort-with-locked-indices/) | Medium | [Binary Search](patterns/binary-search.md) | JavaScript | [Explanation](leetcode/4001-4500/4099-minimum-operations-to-sort-with-locked-indices/Explanation.md) |
-| 4098 | [Minimize the Maximum Value of GCD-Connected Array](leetcode/4001-4500/4098-minimize-the-maximum-value-of-gcd-connected-array/) | Medium | [Two Pointers](patterns/two-pointers.md) | JavaScript | [Explanation](leetcode/4001-4500/4098-minimize-the-maximum-value-of-gcd-connected-array/Explanation.md) |
-| 4068 | [Maximize Meeting Earnings with Idle Gaps](leetcode/4001-4500/4068-maximize-meeting-earnings-with-idle-gaps/) | Hard | [Dynamic Programming](patterns/dynamic-programming.md) | Python | [Explanation](leetcode/4001-4500/4068-maximize-meeting-earnings-with-idle-gaps/Explanation.md) |
-| 4067 | [Longest Subarray With Restricted Pair Sums](leetcode/4001-4500/4067-longest-subarray-with-restricted-pair-sums/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4067-longest-subarray-with-restricted-pair-sums/Explanation.md) |
-| 4066 | [Maximum Equal Adjacent Pairs After at Most One Replacement](leetcode/4001-4500/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium | [Hash Map](patterns/hash-map.md) | JavaScript | [Explanation](leetcode/4001-4500/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/Explanation.md) |
-| 4065 | [Rearrange Array by Removing Distinct Values](leetcode/4001-4500/4065-rearrange-array-by-removing-distinct-values/) | Easy | [Hash Map](patterns/hash-map.md) | Python | [Explanation](leetcode/4001-4500/4065-rearrange-array-by-removing-distinct-values/Explanation.md) |
-| 4064 | [Longest Subarray Divisible by K with At Most One Negation II](leetcode/4001-4500/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii/) | Hard | [Two Pointers](patterns/two-pointers.md) | Python | [Explanation](leetcode/4001-4500/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii/Explanation.md) |
-| 4063 | [Longest Subarray Divisible by K with At Most One Negation I](leetcode/4001-4500/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | Medium | [Hash Map](patterns/hash-map.md) | Python | [Explanation](leetcode/4001-4500/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/Explanation.md) |
 
 ---
 
