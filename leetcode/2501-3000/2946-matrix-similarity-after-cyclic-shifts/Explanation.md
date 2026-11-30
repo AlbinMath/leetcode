@@ -119,7 +119,7 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 ## Related Problems
 - [861. Score After Flipping Matrix](../../0501-1000/0861-score-after-flipping-matrix/)
 - [2718. Sum of Matrix After Queries](../../2501-3000/2718-sum-of-matrix-after-queries/)
-- [315. Count of Smaller Numbers After Self](../../0001-0500/0315-count-of-smaller-numbers-after-self/)
+- [2855. Minimum Right Shifts to Sort the Array](../../2501-3000/2855-minimum-right-shifts-to-sort-the-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/matrix-similarity-after-cyclic-shifts/)

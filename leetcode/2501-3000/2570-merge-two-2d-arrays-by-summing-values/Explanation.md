@@ -135,9 +135,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [2154. Keep Multiplying Found Values by Two](../../2001-2500/2154-keep-multiplying-found-values-by-two/)
-- [3880. Minimum Absolute Difference Between Two Values](../../3501-4000/3880-minimum-absolute-difference-between-two-values/)
 - [21. Merge Two Sorted Lists](../../0001-0500/0021-merge-two-sorted-lists/)
+- [617. Merge Two Binary Trees](../../0501-1000/0617-merge-two-binary-trees/)
+- [1754. Largest Merge Of Two Strings](../../1501-2000/1754-largest-merge-of-two-strings/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/merge-two-2d-arrays-by-summing-values/)

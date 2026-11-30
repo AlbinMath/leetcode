@@ -128,6 +128,8 @@ A collection of LeetCode problems solved using **Tree & Graph** pattern techniqu
 | 3863 | [Minimum Operations to Sort a String](../leetcode/3501-4000/3863-minimum-operations-to-sort-a-string/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3863-minimum-operations-to-sort-a-string/Explanation.md) |
 | 3938 | [Maximum Path Intersection Sum in a Grid](../leetcode/3501-4000/3938-maximum-path-intersection-sum-in-a-grid/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3938-maximum-path-intersection-sum-in-a-grid/Explanation.md) |
 | 4008 | [Minimum Initial Strength to Defeat All Monsters](../leetcode/4001-4500/4008-minimum-initial-strength-to-defeat-all-monsters/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4008-minimum-initial-strength-to-defeat-all-monsters/Explanation.md) |
+| 4126 | [Count Valid K-Distance Strings](../leetcode/4001-4500/4126-count-valid-k-distance-strings/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4126-count-valid-k-distance-strings/Explanation.md) |
+| 4127 | [Maximum Billboard Revenue](../leetcode/4001-4500/4127-maximum-billboard-revenue/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4127-maximum-billboard-revenue/Explanation.md) |
 
 ### Hard
 

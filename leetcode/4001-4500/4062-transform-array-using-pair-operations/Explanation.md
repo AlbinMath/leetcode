@@ -131,9 +131,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [3012. Minimize Length of Array Using Operations](../../3001-3500/3012-minimize-length-of-array-using-operations/)
 - [3724. Minimum Operations to Transform Array](../../3501-4000/3724-minimum-operations-to-transform-array/)
 - [3896. Minimum Operations to Transform Array into Alternating Prime](../../3501-4000/3896-minimum-operations-to-transform-array-into-alternating-prime/)
-- [3012. Minimize Length of Array Using Operations](../../3001-3500/3012-minimize-length-of-array-using-operations/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/transform-array-using-pair-operations/)

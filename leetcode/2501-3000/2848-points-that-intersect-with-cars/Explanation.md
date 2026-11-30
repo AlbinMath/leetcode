@@ -109,9 +109,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [2167. Minimum Time to Remove All Cars Containing Illegal Goods](../../2001-2500/2167-minimum-time-to-remove-all-cars-containing-illegal-goods/)
-- [2594. Minimum Time to Repair Cars](../../2501-3000/2594-minimum-time-to-repair-cars/)
 - [149. Max Points on a Line](../../0001-0500/0149-max-points-on-a-line/)
+- [780. Reaching Points](../../0501-1000/0780-reaching-points/)
+- [973. K Closest Points to Origin](../../0501-1000/0973-k-closest-points-to-origin/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/points-that-intersect-with-cars/)

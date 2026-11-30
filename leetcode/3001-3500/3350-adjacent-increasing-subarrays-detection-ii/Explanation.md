@@ -118,8 +118,8 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 
 ## Related Problems
 - [3349. Adjacent Increasing Subarrays Detection I](../../3001-3500/3349-adjacent-increasing-subarrays-detection-i/)
-- [300. Longest Increasing Subsequence](../../0001-0500/0300-longest-increasing-subsequence/)
-- [329. Longest Increasing Path in a Matrix](../../0001-0500/0329-longest-increasing-path-in-a-matrix/)
+- [777. Swap Adjacent in LR String](../../0501-1000/0777-swap-adjacent-in-lr-string/)
+- [1042. Flower Planting With No Adjacent](../../1001-1500/1042-flower-planting-with-no-adjacent/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/adjacent-increasing-subarrays-detection-ii/)

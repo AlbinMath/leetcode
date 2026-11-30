@@ -273,7 +273,6 @@ A collection of LeetCode problems solved using **Array / General** pattern techn
 | 3637 | [Trionic Array I](../leetcode/3501-4000/3637-trionic-array-i/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3637-trionic-array-i/Explanation.md) |
 | 3683 | [Earliest Time to Finish One Task](../leetcode/3501-4000/3683-earliest-time-to-finish-one-task/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3683-earliest-time-to-finish-one-task/Explanation.md) |
 | 3684 | [Maximize Sum of At Most K Distinct Elements](../leetcode/3501-4000/3684-maximize-sum-of-at-most-k-distinct-elements/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3684-maximize-sum-of-at-most-k-distinct-elements/Explanation.md) |
-| 3697 | [Compute Decimal Representation](../leetcode/3501-4000/3697-compute-decimal-representation/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3697-compute-decimal-representation/Explanation.md) |
 | 3707 | [Equal Score Substrings](../leetcode/3501-4000/3707-equal-score-substrings/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3707-equal-score-substrings/Explanation.md) |
 | 3736 | [Minimum Moves to Equal Array Elements III](../leetcode/3501-4000/3736-minimum-moves-to-equal-array-elements-iii/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3736-minimum-moves-to-equal-array-elements-iii/Explanation.md) |
 | 3813 | [Vowel-Consonant Score](../leetcode/3501-4000/3813-vowel-consonant-score/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3813-vowel-consonant-score/Explanation.md) |
@@ -658,8 +657,6 @@ A collection of LeetCode problems solved using **Array / General** pattern techn
 | 4117 | [Minimum Range After Sum Operations](../leetcode/4001-4500/4117-minimum-range-after-sum-operations/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4117-minimum-range-after-sum-operations/Explanation.md) |
 | 4121 | [Minimum Cost to Make All Array Elements Equal](../leetcode/4001-4500/4121-minimum-cost-to-make-all-array-elements-equal/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4121-minimum-cost-to-make-all-array-elements-equal/Explanation.md) |
 | 4122 | [Earliest Signal Activation Times](../leetcode/4001-4500/4122-earliest-signal-activation-times/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4122-earliest-signal-activation-times/Explanation.md) |
-| 4126 | [Count Valid K-Distance Strings](../leetcode/4001-4500/4126-count-valid-k-distance-strings/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4126-count-valid-k-distance-strings/Explanation.md) |
-| 4127 | [Maximum Billboard Revenue](../leetcode/4001-4500/4127-maximum-billboard-revenue/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4127-maximum-billboard-revenue/Explanation.md) |
 
 ### Hard
 
@@ -762,5 +759,4 @@ A collection of LeetCode problems solved using **Array / General** pattern techn
 | 4073 | [Count Good Strings](../leetcode/4001-4500/4073-count-good-strings/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4073-count-good-strings/Explanation.md) |
 | 4091 | [Count Magical Substring Pairs II](../leetcode/4001-4500/4091-count-magical-substring-pairs-ii/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4091-count-magical-substring-pairs-ii/Explanation.md) |
 | 4123 | [Minimum Cost to Delete Array](../leetcode/4001-4500/4123-minimum-cost-to-delete-array/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4123-minimum-cost-to-delete-array/Explanation.md) |
-| 4128 | [Weighted Range Sum Queries](../leetcode/4001-4500/4128-weighted-range-sum-queries/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4128-weighted-range-sum-queries/Explanation.md) |
 

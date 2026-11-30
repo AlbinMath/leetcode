@@ -110,8 +110,8 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 
 ## Related Problems
 - [2827. Number of Beautiful Integers in the Range](../../2501-3000/2827-number-of-beautiful-integers-in-the-range/)
+- [3725. Count Ways to Choose Coprime Integers from Rows](../../3501-4000/3725-count-ways-to-choose-coprime-integers-from-rows/)
 - [3791. Number of Balanced Integers in a Range](../../3501-4000/3791-number-of-balanced-integers-in-a-range/)
-- [3982. Sum of Integers with Maximum Digit Range](../../3501-4000/3982-sum-of-integers-with-maximum-digit-range/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/)

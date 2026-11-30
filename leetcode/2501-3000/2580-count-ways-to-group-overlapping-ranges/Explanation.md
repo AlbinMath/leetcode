@@ -138,8 +138,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [1399. Count Largest Group](../../1001-1500/1399-count-largest-group/)
-- [3529. Count Cells in Overlapping Horizontal and Vertical Substrings](../../3501-4000/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings/)
-- [2559. Count Vowel Strings in Ranges](../../2501-3000/2559-count-vowel-strings-in-ranges/)
+- [1735. Count Ways to Make Array With Product](../../1501-2000/1735-count-ways-to-make-array-with-product/)
+- [1916. Count Ways to Build Rooms in an Ant Colony](../../1501-2000/1916-count-ways-to-build-rooms-in-an-ant-colony/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-ways-to-group-overlapping-ranges/)

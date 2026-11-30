@@ -148,9 +148,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [807. Max Increase to Keep City Skyline](../../0501-1000/0807-max-increase-to-keep-city-skyline/)
-- [1029. Two City Scheduling](../../1001-1500/1029-two-city-scheduling/)
-- [1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance](../../1001-1500/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/)
+- [1576. Replace All ?'s to Avoid Consecutive Repeating Characters](../../1501-2000/1576-replace-all-s-to-avoid-consecutive-repeating-characters/)
+- [3785. Minimum Swaps to Avoid Forbidden Values](../../3501-4000/3785-minimum-swaps-to-avoid-forbidden-values/)
+- [3992. Rearrange String to Avoid Character Pair](../../3501-4000/3992-rearrange-string-to-avoid-character-pair/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/avoid-flood-in-the-city/)

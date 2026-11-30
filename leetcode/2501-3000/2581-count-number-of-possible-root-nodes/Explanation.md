@@ -159,8 +159,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3249. Count the Number of Good Nodes](../../3001-3500/3249-count-the-number-of-good-nodes/)
-- [1575. Count All Possible Routes](../../1501-2000/1575-count-all-possible-routes/)
-- [2959. Number of Possible Sets of Closing Branches](../../2501-3000/2959-number-of-possible-sets-of-closing-branches/)
+- [1080. Insufficient Nodes in Root to Leaf Paths](../../1001-1500/1080-insufficient-nodes-in-root-to-leaf-paths/)
+- [222. Count Complete Tree Nodes](../../0001-0500/0222-count-complete-tree-nodes/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-number-of-possible-root-nodes/)

@@ -107,9 +107,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1731. The Number of Employees Which Report to Each Employee](../../1501-2000/1731-the-number-of-employees-which-report-to-each-employee/)
-- [2477. Minimum Fuel Cost to Report to the Capital](../../2001-2500/2477-minimum-fuel-cost-to-report-to-the-capital/)
 - [2325. Decode the Message](../../2001-2500/2325-decode-the-message/)
+- [2468. Split Message Based on Limit](../../2001-2500/2468-split-message-based-on-limit/)
+- [1731. The Number of Employees Which Report to Each Employee](../../1501-2000/1731-the-number-of-employees-which-report-to-each-employee/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/report-spam-message/)

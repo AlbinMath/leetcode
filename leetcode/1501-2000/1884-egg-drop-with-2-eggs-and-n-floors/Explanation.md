@@ -1,7 +1,7 @@
 # LeetCode 1884: Egg Drop With 2 Eggs and N Floors
 
 **LeetCode Problem #1884 — Egg Drop With 2 Eggs and N Floors**
-Solve LeetCode Egg Drop With 2 Eggs and N Floors using Python and Math & Logic. This solution finds the optimal result using Mathematical Simulation & Modular Arithmetic in O(n) time.
+Solve LeetCode Egg Drop With 2 Eggs and N Floors using Python and Bit Manipulation. This solution finds the optimal result using Bitwise Masking & Bit Shift in O(n) time.
 
 ## Problem Information
 | Property | Value |
@@ -10,9 +10,9 @@ Solve LeetCode Egg Drop With 2 Eggs and N Floors using Python and Math & Logic. 
 | LeetCode | #1884 |
 | Difficulty | Medium |
 | Language | Python |
-| Algorithm | Mathematical Simulation & Modular Arithmetic |
-| Data Structure | Primitive Types |
-| Pattern | Math & Logic |
+| Algorithm | Bitwise Masking & Bit Shift |
+| Data Structure | Integer Bitmask |
+| Pattern | Bit Manipulation |
 | Time Complexity | O(n) |
 | Space Complexity | O(1) |
 
@@ -47,7 +47,7 @@ Otherwise, if both eggs survive, we know that f = 2.
 Regardless of the outcome, it takes at most 14 drops to determine f.
 
 ## Key Insight
-Leverage **Math & Logic** with **Primitive Types** to process inputs efficiently and achieve optimal time and space complexity.
+Leverage **Bit Manipulation** with **Integer Bitmask** to process inputs efficiently and achieve optimal time and space complexity.
 
 ## Approach
 To solve **Egg Drop With 2 Eggs and N Floors**, we observe the problem requirements and utilize the **Array / General** technique. We iterate through the inputs using **In-Place Array Traversal & Index Mapping**, leveraging a **Array** to efficiently manage state and achieve optimal complexity.
@@ -59,7 +59,7 @@ To solve **Egg Drop With 2 Eggs and N Floors**, we observe the problem requireme
 
 ## Example Walkthrough
 1. **Input State:** We begin with `n = 2`.
-2. **Processing Steps:** We apply **Mathematical Simulation & Modular Arithmetic** using our **Primitive Types**:
+2. **Processing Steps:** We apply **Bitwise Masking & Bit Shift** using our **Integer Bitmask**:
    - Initialize the state according to the problem setup.
    - Trace intermediate operations and invariant checks.
 3. **Result:** Arrive at the expected output `2`.
@@ -70,14 +70,14 @@ Otherwise, if both eggs survive, we know that f = 2.
 
 ## Complexity Analysis
 - **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
-- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Primitive Types.
+- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Integer Bitmask.
 
 ## Pattern
-**Math & Logic**
+**Bit Manipulation**
 
 ## Topics
-- Math
-- Simulation
+- Bit Manipulation
+- Bitwise Math
 
 ## Language
 Python
@@ -95,7 +95,7 @@ class Solution:
 ```
 
 ## Why This Works
-By utilizing **Math & Logic**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+By utilizing **Bit Manipulation**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
 
 ## Common Mistakes
 1. Missing edge cases (empty inputs, boundary limits, negative values).
@@ -108,8 +108,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [887. Super Egg Drop](../../0501-1000/0887-super-egg-drop/)
+- [2274. Maximum Consecutive Floors Without Special Floors](../../2001-2500/2274-maximum-consecutive-floors-without-special-floors/)
 - [650. 2 Keys Keyboard](../../0501-1000/0650-2-keys-keyboard/)
-- [717. 1-bit and 2-bit Characters](../../0501-1000/0717-1-bit-and-2-bit-characters/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/egg-drop-with-2-eggs-and-n-floors/)

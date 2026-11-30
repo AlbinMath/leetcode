@@ -98,9 +98,9 @@ By utilizing **Trie**, each element is processed efficiently, ensuring optimal p
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [338. Counting Bits](../../0001-0500/0338-counting-bits/)
-- [30. Substring with Concatenation of All Words](../../0001-0500/0030-substring-with-concatenation-of-all-words/)
-- [151. Reverse Words in a String](../../0001-0500/0151-reverse-words-in-a-string/)
+- [828. Count Unique Characters of All Substrings of a Given String](../../0501-1000/0828-count-unique-characters-of-all-substrings-of-a-given-string/)
+- [902. Numbers At Most N Given Digit Set](../../0501-1000/0902-numbers-at-most-n-given-digit-set/)
+- [949. Largest Time for Given Digits](../../0501-1000/0949-largest-time-for-given-digits/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/counting-words-with-a-given-prefix/)

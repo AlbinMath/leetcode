@@ -202,9 +202,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2896. Apply Operations to Make Two Strings Equal](../../2501-3000/2896-apply-operations-to-make-two-strings-equal/)
 - [3226. Number of Bit Changes to Make Two Integers Equal](../../3001-3500/3226-number-of-bit-changes-to-make-two-integers-equal/)
-- [1460. Make Two Arrays Equal by Reversing Subarrays](../../1001-1500/1460-make-two-arrays-equal-by-reversing-subarrays/)
+- [2896. Apply Operations to Make Two Strings Equal](../../2501-3000/2896-apply-operations-to-make-two-strings-equal/)
+- [1611. Minimum One Bit Operations to Make Integers Zero](../../1501-2000/1611-minimum-one-bit-operations-to-make-integers-zero/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/digit-operations-to-make-two-integers-equal/)

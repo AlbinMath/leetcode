@@ -105,8 +105,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [1301. Number of Paths with Max Score](../../1001-1500/1301-number-of-paths-with-max-score/)
-- [2139. Minimum Moves to Reach Target Score](../../2001-2500/2139-minimum-moves-to-reach-target-score/)
-- [2155. All Divisions With the Highest Score of a Binary Array](../../2001-2500/2155-all-divisions-with-the-highest-score-of-a-binary-array/)
+- [2815. Max Pair Sum in an Array](../../2501-3000/2815-max-pair-sum-in-an-array/)
+- [2966. Divide Array Into Arrays With Max Difference](../../2501-3000/2966-divide-array-into-arrays-with-max-difference/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/reach-end-of-array-with-max-score/)

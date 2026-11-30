@@ -166,7 +166,7 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 ## Related Problems
 - [1489. Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree](../../1001-1500/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree/)
 - [943. Find the Shortest Superstring](../../0501-1000/0943-find-the-shortest-superstring/)
-- [62. Unique Paths](../../0001-0500/0062-unique-paths/)
+- [1579. Remove Max Number of Edges to Keep Graph Fully Traversable](../../1501-2000/1579-remove-max-number-of-edges-to-keep-graph-fully-traversable/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-edges-in-shortest-paths/)

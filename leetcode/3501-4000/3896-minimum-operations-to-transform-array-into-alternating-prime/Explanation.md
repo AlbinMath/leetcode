@@ -170,8 +170,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3724. Minimum Operations to Transform Array](../../3501-4000/3724-minimum-operations-to-transform-array/)
 - [2170. Minimum Operations to Make the Array Alternating](../../2001-2500/2170-minimum-operations-to-make-the-array-alternating/)
+- [3724. Minimum Operations to Transform Array](../../3501-4000/3724-minimum-operations-to-transform-array/)
 - [3854. Minimum Operations to Make Array Parity Alternating](../../3501-4000/3854-minimum-operations-to-make-array-parity-alternating/)
 
 ## LeetCode

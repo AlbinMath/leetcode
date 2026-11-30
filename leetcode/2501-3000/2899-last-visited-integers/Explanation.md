@@ -141,8 +141,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [4084. Last Visited Cell in a Directional Grid](../../4001-4500/4084-last-visited-cell-in-a-directional-grid/)
-- [34. Find First and Last Position of Element in Sorted Array](../../0001-0500/0034-find-first-and-last-position-of-element-in-sorted-array/)
-- [58. Length of Last Word](../../0001-0500/0058-length-of-last-word/)
+- [29. Divide Two Integers](../../0001-0500/0029-divide-two-integers/)
+- [371. Sum of Two Integers](../../0001-0500/0371-sum-of-two-integers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/last-visited-integers/)

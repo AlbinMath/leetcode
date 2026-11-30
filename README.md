@@ -30,9 +30,9 @@ This repository contains solved LeetCode problems with explanations, complexity 
 
 | # | Problem | Difficulty | Pattern | Language | Solution |
 |---|---|---|---|---|---|
-| 4128 | [Weighted Range Sum Queries](leetcode/4001-4500/4128-weighted-range-sum-queries/) | Hard | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4128-weighted-range-sum-queries/Explanation.md) |
-| 4127 | [Maximum Billboard Revenue](leetcode/4001-4500/4127-maximum-billboard-revenue/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4127-maximum-billboard-revenue/Explanation.md) |
-| 4126 | [Count Valid K-Distance Strings](leetcode/4001-4500/4126-count-valid-k-distance-strings/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4126-count-valid-k-distance-strings/Explanation.md) |
+| 4128 | [Weighted Range Sum Queries](leetcode/4001-4500/4128-weighted-range-sum-queries/) | Hard | [Two Pointers](patterns/two-pointers.md) | Python | [Explanation](leetcode/4001-4500/4128-weighted-range-sum-queries/Explanation.md) |
+| 4127 | [Maximum Billboard Revenue](leetcode/4001-4500/4127-maximum-billboard-revenue/) | Medium | [Tree & Graph](patterns/tree-graph.md) | Python | [Explanation](leetcode/4001-4500/4127-maximum-billboard-revenue/Explanation.md) |
+| 4126 | [Count Valid K-Distance Strings](leetcode/4001-4500/4126-count-valid-k-distance-strings/) | Medium | [Tree & Graph](patterns/tree-graph.md) | Python | [Explanation](leetcode/4001-4500/4126-count-valid-k-distance-strings/Explanation.md) |
 | 4125 | [Find the Mirror Exception](leetcode/4001-4500/4125-find-the-mirror-exception/) | Easy | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4125-find-the-mirror-exception/Explanation.md) |
 | 4123 | [Minimum Cost to Delete Array](leetcode/4001-4500/4123-minimum-cost-to-delete-array/) | Hard | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4123-minimum-cost-to-delete-array/Explanation.md) |
 | 4122 | [Earliest Signal Activation Times](leetcode/4001-4500/4122-earliest-signal-activation-times/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4122-earliest-signal-activation-times/Explanation.md) |

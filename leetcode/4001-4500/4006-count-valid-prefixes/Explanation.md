@@ -128,9 +128,9 @@ By utilizing **Prefix Sum**, each element is processed efficiently, ensuring opt
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2255. Count Prefixes of a Given String](../../2001-2500/2255-count-prefixes-of-a-given-string/)
-- [3803. Count Residue Prefixes](../../3501-4000/3803-count-residue-prefixes/)
 - [1359. Count All Valid Pickup and Delivery Options](../../1001-1500/1359-count-all-valid-pickup-and-delivery-options/)
+- [2255. Count Prefixes of a Given String](../../2001-2500/2255-count-prefixes-of-a-given-string/)
+- [2867. Count Valid Paths in a Tree](../../2501-3000/2867-count-valid-paths-in-a-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-valid-prefixes/)

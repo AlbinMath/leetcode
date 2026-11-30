@@ -144,7 +144,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [1267. Count Servers that Communicate](../../1001-1500/1267-count-servers-that-communicate/)
 - [2747. Count Zero Request Servers](../../2501-3000/2747-count-zero-request-servers/)
-- [1782. Count Pairs Of Nodes](../../1501-2000/1782-count-pairs-of-nodes/)
+- [222. Count Complete Tree Nodes](../../0001-0500/0222-count-complete-tree-nodes/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network/)

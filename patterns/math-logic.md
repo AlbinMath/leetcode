@@ -105,7 +105,6 @@ A collection of LeetCode problems solved using **Math & Logic** pattern techniqu
 | 1447 | [Simplified Fractions](../leetcode/1001-1500/1447-simplified-fractions/) | Python | O(n) | O(1) | [Explanation](../leetcode/1001-1500/1447-simplified-fractions/Explanation.md) |
 | 1476 | [Subrectangle Queries](../leetcode/1001-1500/1476-subrectangle-queries/) | Python | O(n) | O(1) | [Explanation](../leetcode/1001-1500/1476-subrectangle-queries/Explanation.md) |
 | 1615 | [Maximal Network Rank](../leetcode/1501-2000/1615-maximal-network-rank/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/1501-2000/1615-maximal-network-rank/Explanation.md) |
-| 1884 | [Egg Drop With 2 Eggs and N Floors](../leetcode/1501-2000/1884-egg-drop-with-2-eggs-and-n-floors/) | Python | O(n) | O(1) | [Explanation](../leetcode/1501-2000/1884-egg-drop-with-2-eggs-and-n-floors/Explanation.md) |
 | 1921 | [Eliminate Maximum Number of Monsters](../leetcode/1501-2000/1921-eliminate-maximum-number-of-monsters/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/1501-2000/1921-eliminate-maximum-number-of-monsters/Explanation.md) |
 | 2145 | [Count the Hidden Sequences](../leetcode/2001-2500/2145-count-the-hidden-sequences/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/2001-2500/2145-count-the-hidden-sequences/Explanation.md) |
 | 2241 | [Design an ATM Machine](../leetcode/2001-2500/2241-design-an-atm-machine/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/2001-2500/2241-design-an-atm-machine/Explanation.md) |

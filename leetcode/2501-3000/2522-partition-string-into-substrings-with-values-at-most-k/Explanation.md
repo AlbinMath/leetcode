@@ -116,8 +116,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [2767. Partition String Into Minimum Beautiful Substrings](../../2501-3000/2767-partition-string-into-minimum-beautiful-substrings/)
-- [1849. Splitting a String Into Descending Consecutive Values](../../1501-2000/1849-splitting-a-string-into-descending-consecutive-values/)
 - [1593. Split a String Into the Max Number of Unique Substrings](../../1501-2000/1593-split-a-string-into-the-max-number-of-unique-substrings/)
+- [1849. Splitting a String Into Descending Consecutive Values](../../1501-2000/1849-splitting-a-string-into-descending-consecutive-values/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/partition-string-into-substrings-with-values-at-most-k/)
