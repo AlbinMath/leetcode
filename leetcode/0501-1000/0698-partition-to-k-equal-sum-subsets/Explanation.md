@@ -119,7 +119,7 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 ## Related Problems
 - [416. Partition Equal Subset Sum](../../0001-0500/0416-partition-equal-subset-sum/)
 - [1013. Partition Array Into Three Parts With Equal Sum](../../1001-1500/1013-partition-array-into-three-parts-with-equal-sum/)
-- [3546. Equal Sum Grid Partition I](../../3501-4000/3546-equal-sum-grid-partition-i/)
+- [3007. Maximum Number That Sum of the Prices Is Less Than or Equal to K](../../3001-3500/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/partition-to-k-equal-sum-subsets/)

@@ -175,9 +175,9 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
-- [21. Merge Two Sorted Lists](../../0001-0500/0021-merge-two-sorted-lists/)
-- [23. Merge k Sorted Lists](../../0001-0500/0023-merge-k-sorted-lists/)
-- [56. Merge Intervals](../../0001-0500/0056-merge-intervals/)
+- [230. Kth Smallest Element in a BST](../../0001-0500/0230-kth-smallest-element-in-a-bst/)
+- [449. Serialize and Deserialize BST](../../0001-0500/0449-serialize-and-deserialize-bst/)
+- [450. Delete Node in a BST](../../0001-0500/0450-delete-node-in-a-bst/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/merge-bsts-to-create-single-bst/)

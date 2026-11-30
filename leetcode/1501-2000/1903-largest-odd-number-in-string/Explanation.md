@@ -107,8 +107,8 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 
 ## Related Problems
 - [2264. Largest 3-Same-Digit Number in String](../../2001-2500/2264-largest-3-same-digit-number-in-string/)
-- [179. Largest Number](../../0001-0500/0179-largest-number/)
 - [434. Number of Segments in a String](../../0001-0500/0434-number-of-segments-in-a-string/)
+- [806. Number of Lines To Write String](../../0501-1000/0806-number-of-lines-to-write-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/largest-odd-number-in-string/)

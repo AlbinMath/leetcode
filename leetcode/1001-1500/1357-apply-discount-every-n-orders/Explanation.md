@@ -158,8 +158,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [2288. Apply Discount to Prices](../../2001-2500/2288-apply-discount-to-prices/)
-- [2133. Check if Every Row and Column Contains All Numbers](../../2001-2500/2133-check-if-every-row-and-column-contains-all-numbers/)
-- [2858. Minimum Edge Reversals So Every Node Is Reachable](../../2501-3000/2858-minimum-edge-reversals-so-every-node-is-reachable/)
+- [50. Pow(x, n)](../../0001-0500/0050-powx-n/)
+- [51. N-Queens](../../0001-0500/0051-n-queens/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/)

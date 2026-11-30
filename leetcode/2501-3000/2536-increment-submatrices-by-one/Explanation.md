@@ -123,9 +123,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [945. Minimum Increment to Make Array Unique](../../0501-1000/0945-minimum-increment-to-make-array-unique/)
-- [1381. Design a Stack With Increment Operation](../../1001-1500/1381-design-a-stack-with-increment-operation/)
-- [2919. Minimum Increment Operations to Make Array Beautiful](../../2501-3000/2919-minimum-increment-operations-to-make-array-beautiful/)
+- [66. Plus One](../../0001-0500/0066-plus-one/)
+- [233. Number of Digit One](../../0001-0500/0233-number-of-digit-one/)
+- [623. Add One Row to Tree](../../0501-1000/0623-add-one-row-to-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/increment-submatrices-by-one/)

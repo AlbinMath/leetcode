@@ -138,7 +138,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [1003. Check If Word Is Valid After Substitutions](../../1001-1500/1003-check-if-word-is-valid-after-substitutions/)
 - [3926. Count Valid Word Occurrences](../../3501-4000/3926-count-valid-word-occurrences/)
-- [20. Valid Parentheses](../../0001-0500/0020-valid-parentheses/)
+- [58. Length of Last Word](../../0001-0500/0058-length-of-last-word/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/valid-word/)

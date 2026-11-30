@@ -124,8 +124,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [4026. Maximum Gap Between Stations](../../4001-4500/4026-maximum-gap-between-stations/)
-- [868. Binary Gap](../../0501-1000/0868-binary-gap/)
-- [3589. Count Prime-Gap Balanced Subarrays](../../3501-4000/3589-count-prime-gap-balanced-subarrays/)
+- [53. Maximum Subarray](../../0001-0500/0053-maximum-subarray/)
+- [104. Maximum Depth of Binary Tree](../../0001-0500/0104-maximum-depth-of-binary-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-gap/)

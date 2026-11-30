@@ -121,7 +121,7 @@ By utilizing **Prefix Sum**, each element is processed efficiently, ensuring opt
 ## Related Problems
 - [2255. Count Prefixes of a Given String](../../2001-2500/2255-count-prefixes-of-a-given-string/)
 - [4006. Count Valid Prefixes](../../4001-4500/4006-count-valid-prefixes/)
-- [38. Count and Say](../../0001-0500/0038-count-and-say/)
+- [2640. Find the Score of All Prefixes of an Array](../../2501-3000/2640-find-the-score-of-all-prefixes-of-an-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-residue-prefixes/)

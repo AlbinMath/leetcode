@@ -176,7 +176,7 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 ## Related Problems
 - [3102. Minimize Manhattan Distances](../../3001-3500/3102-minimize-manhattan-distances/)
 - [3968. Maximum Manhattan Distance After All Moves](../../3501-4000/3968-maximum-manhattan-distance-after-all-moves/)
-- [834. Sum of Distances in Tree](../../0501-1000/0834-sum-of-distances-in-tree/)
+- [1175. Prime Arrangements](../../1001-1500/1175-prime-arrangements/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/manhattan-distances-of-all-arrangements-of-pieces/)

@@ -137,7 +137,7 @@ By utilizing **Sliding Window**, each element is processed efficiently, ensuring
 ## Related Problems
 - [2212. Maximum Points in an Archery Competition](../../2001-2500/2212-maximum-points-in-an-archery-competition/)
 - [2358. Maximum Number of Groups Entering a Competition](../../2001-2500/2358-maximum-number-of-groups-entering-a-competition/)
-- [64. Minimum Path Sum](../../0001-0500/0064-minimum-path-sum/)
+- [464. Can I Win](../../0001-0500/0464-can-i-win/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-hours-of-training-to-win-a-competition/)

@@ -157,8 +157,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2398. Maximum Number of Robots Within Budget](../../2001-2500/2398-maximum-number-of-robots-within-budget/)
-- [2742. Painting the Walls](../../2501-3000/2742-painting-the-walls/)
 - [2731. Movement of Robots](../../2501-3000/2731-movement-of-robots/)
+- [2742. Painting the Walls](../../2501-3000/2742-painting-the-walls/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-walls-destroyed-by-robots/)

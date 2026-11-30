@@ -135,9 +135,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [165. Compare Version Numbers](../../0001-0500/0165-compare-version-numbers/)
-- [844. Backspace String Compare](../../0501-1000/0844-backspace-string-compare/)
-- [1170. Compare Strings by Frequency of the Smallest Character](../../1001-1500/1170-compare-strings-by-frequency-of-the-smallest-character/)
+- [725. Split Linked List in Parts](../../0501-1000/0725-split-linked-list-in-parts/)
+- [927. Three Equal Parts](../../0501-1000/0927-three-equal-parts/)
+- [1013. Partition Array Into Three Parts With Equal Sum](../../1001-1500/1013-partition-array-into-three-parts-with-equal-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/compare-sums-of-bitonic-parts/)

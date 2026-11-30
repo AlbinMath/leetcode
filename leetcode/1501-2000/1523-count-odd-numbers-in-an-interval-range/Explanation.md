@@ -89,7 +89,7 @@ By utilizing **Heap**, each element is processed efficiently, ensuring optimal p
 ## Related Problems
 - [2801. Count Stepping Numbers in Range](../../2501-3000/2801-count-stepping-numbers-in-range/)
 - [3869. Count Fancy Numbers in a Range](../../3501-4000/3869-count-fancy-numbers-in-a-range/)
-- [315. Count of Smaller Numbers After Self](../../0001-0500/0315-count-of-smaller-numbers-after-self/)
+- [4011. Count Subarrays With Even Odd Ratio I](../../4001-4500/4011-count-subarrays-with-even-odd-ratio-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/)

@@ -756,7 +756,6 @@ A collection of LeetCode problems solved using **Array / General** pattern techn
 | 3948 | [Lexicographically Maximum MEX Array](../leetcode/3501-4000/3948-lexicographically-maximum-mex-array/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3948-lexicographically-maximum-mex-array/Explanation.md) |
 | 3971 | [Maximum Total Value](../leetcode/3501-4000/3971-maximum-total-value/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3971-maximum-total-value/Explanation.md) |
 | 3985 | [Palindromic Subarray Sum](../leetcode/3501-4000/3985-palindromic-subarray-sum/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3985-palindromic-subarray-sum/Explanation.md) |
-| 4073 | [Count Good Strings](../leetcode/4001-4500/4073-count-good-strings/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4073-count-good-strings/Explanation.md) |
 | 4091 | [Count Magical Substring Pairs II](../leetcode/4001-4500/4091-count-magical-substring-pairs-ii/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4091-count-magical-substring-pairs-ii/Explanation.md) |
 | 4123 | [Minimum Cost to Delete Array](../leetcode/4001-4500/4123-minimum-cost-to-delete-array/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4123-minimum-cost-to-delete-array/Explanation.md) |
 

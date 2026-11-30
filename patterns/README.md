@@ -6,7 +6,7 @@ A comprehensive index of LeetCode problems organized by algorithmic pattern and 
 
 | Pattern | Solved Count | Hub Link |
 |---|---|---|
-| **Array / General** | 741 problems | [Browse Array / General](./array-general.md) |
+| **Array / General** | 740 problems | [Browse Array / General](./array-general.md) |
 | **Backtracking** | 57 problems | [Browse Backtracking](./backtracking.md) |
 | **Binary Search** | 183 problems | [Browse Binary Search](./binary-search.md) |
 | **Bit Manipulation** | 163 problems | [Browse Bit Manipulation](./bit-manipulation.md) |
@@ -22,7 +22,7 @@ A comprehensive index of LeetCode problems organized by algorithmic pattern and 
 | **Prefix Sum** | 55 problems | [Browse Prefix Sum](./prefix-sum.md) |
 | **Sliding Window** | 51 problems | [Browse Sliding Window](./sliding-window.md) |
 | **Stack & Queue** | 213 problems | [Browse Stack & Queue](./stack-queue.md) |
-| **Tree & Graph** | 143 problems | [Browse Tree & Graph](./tree-graph.md) |
+| **Tree & Graph** | 144 problems | [Browse Tree & Graph](./tree-graph.md) |
 | **Trie** | 11 problems | [Browse Trie](./trie.md) |
 | **Two Pointers** | 672 problems | [Browse Two Pointers](./two-pointers.md) |
 

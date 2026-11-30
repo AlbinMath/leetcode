@@ -160,5 +160,6 @@ A collection of LeetCode problems solved using **Tree & Graph** pattern techniqu
 | 3864 | [Minimum Cost to Partition a Binary String](../leetcode/3501-4000/3864-minimum-cost-to-partition-a-binary-string/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3864-minimum-cost-to-partition-a-binary-string/Explanation.md) |
 | 3897 | [Maximum Value of Concatenated Binary Segments](../leetcode/3501-4000/3897-maximum-value-of-concatenated-binary-segments/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3897-maximum-value-of-concatenated-binary-segments/Explanation.md) |
 | 3939 | [Count Non Adjacent Subsets in a Rooted Tree](../leetcode/3501-4000/3939-count-non-adjacent-subsets-in-a-rooted-tree/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3939-count-non-adjacent-subsets-in-a-rooted-tree/Explanation.md) |
+| 4073 | [Count Good Strings](../leetcode/4001-4500/4073-count-good-strings/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4073-count-good-strings/Explanation.md) |
 | 4105 | [Repeated String Match II](../leetcode/4001-4500/4105-repeated-string-match-ii/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4105-repeated-string-match-ii/Explanation.md) |
 

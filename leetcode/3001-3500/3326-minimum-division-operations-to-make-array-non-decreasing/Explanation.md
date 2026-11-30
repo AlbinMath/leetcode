@@ -132,8 +132,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3914. Minimum Operations to Make Array Non Decreasing](../../3501-4000/3914-minimum-operations-to-make-array-non-decreasing/)
-- [2289. Steps to Make Array Non-decreasing](../../2001-2500/2289-steps-to-make-array-non-decreasing/)
-- [3523. Make Array Non-decreasing](../../3501-4000/3523-make-array-non-decreasing/)
+- [1551. Minimum Operations to Make Array Equal](../../1501-2000/1551-minimum-operations-to-make-array-equal/)
+- [1827. Minimum Operations to Make the Array Increasing](../../1501-2000/1827-minimum-operations-to-make-the-array-increasing/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-division-operations-to-make-array-non-decreasing/)

@@ -103,7 +103,7 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [2463. Minimum Total Distance Traveled](../../2001-2500/2463-minimum-total-distance-traveled/)
 - [477. Total Hamming Distance](../../0001-0500/0477-total-hamming-distance/)
-- [1010. Pairs of Songs With Total Durations Divisible by 60](../../1001-1500/1010-pairs-of-songs-with-total-durations-divisible-by-60/)
+- [72. Edit Distance](../../0001-0500/0072-edit-distance/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/total-distance-traveled/)
