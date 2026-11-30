@@ -108,8 +108,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [887. Super Egg Drop](../../0501-1000/0887-super-egg-drop/)
-- [2882. Drop Duplicate Rows](../../2501-3000/2882-drop-duplicate-rows/)
-- [2883. Drop Missing Data](../../2501-3000/2883-drop-missing-data/)
+- [650. 2 Keys Keyboard](../../0501-1000/0650-2-keys-keyboard/)
+- [717. 1-bit and 2-bit Characters](../../0501-1000/0717-1-bit-and-2-bit-characters/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/egg-drop-with-2-eggs-and-n-floors/)

@@ -188,9 +188,9 @@ By utilizing **Heap**, each element is processed efficiently, ensuring optimal p
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2715. Timeout Cancellation](../../2501-3000/2715-timeout-cancellation/)
 - [57. Insert Interval](../../0001-0500/0057-insert-interval/)
 - [436. Find Right Interval](../../0001-0500/0436-find-right-interval/)
-- [986. Interval List Intersections](../../0501-1000/0986-interval-list-intersections/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/interval-cancellation/)

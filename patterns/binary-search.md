@@ -57,6 +57,7 @@ A collection of LeetCode problems solved using **Binary Search** pattern techniq
 | 3074 | [Apple Redistribution into Boxes](../leetcode/3001-3500/3074-apple-redistribution-into-boxes/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3074-apple-redistribution-into-boxes/Explanation.md) |
 | 3280 | [Convert Date to Binary](../leetcode/3001-3500/3280-convert-date-to-binary/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3280-convert-date-to-binary/Explanation.md) |
 | 3477 | [Fruits Into Baskets II](../leetcode/3001-3500/3477-fruits-into-baskets-ii/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3477-fruits-into-baskets-ii/Explanation.md) |
+| 3856 | [Trim Trailing Vowels](../leetcode/3501-4000/3856-trim-trailing-vowels/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3856-trim-trailing-vowels/Explanation.md) |
 | 3875 | [Construct Uniform Parity Array I](../leetcode/3501-4000/3875-construct-uniform-parity-array-i/) | C++ | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3875-construct-uniform-parity-array-i/Explanation.md) |
 
 ### Medium
@@ -157,7 +158,9 @@ A collection of LeetCode problems solved using **Binary Search** pattern techniq
 | 3689 | [Maximum Total Subarray Value I](../leetcode/3501-4000/3689-maximum-total-subarray-value-i/) | Java | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3689-maximum-total-subarray-value-i/Explanation.md) |
 | 3947 | [Maximum Number of Items From Sale II](../leetcode/3501-4000/3947-maximum-number-of-items-from-sale-ii/) | JavaScript, Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3947-maximum-number-of-items-from-sale-ii/Explanation.md) |
 | 3960 | [Frequency Balance Subarray](../leetcode/3501-4000/3960-frequency-balance-subarray/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3960-frequency-balance-subarray/Explanation.md) |
+| 4015 | [Weighted Sum of a Tree](../leetcode/4001-4500/4015-weighted-sum-of-a-tree/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4015-weighted-sum-of-a-tree/Explanation.md) |
 | 4021 | [Minimum Operations to Make a Rotated Palindrome I](../leetcode/4001-4500/4021-minimum-operations-to-make-a-rotated-palindrome-i/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4021-minimum-operations-to-make-a-rotated-palindrome-i/Explanation.md) |
+| 4085 | [Find Root of a Colored Tree](../leetcode/4001-4500/4085-find-root-of-a-colored-tree/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4085-find-root-of-a-colored-tree/Explanation.md) |
 | 4099 | [Minimum Operations to Sort With Locked Indices](../leetcode/4001-4500/4099-minimum-operations-to-sort-with-locked-indices/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4099-minimum-operations-to-sort-with-locked-indices/Explanation.md) |
 
 ### Hard
@@ -195,6 +198,7 @@ A collection of LeetCode problems solved using **Binary Search** pattern techniq
 | 3600 | [Maximize Spanning Tree Stability with Upgrades](../leetcode/3501-4000/3600-maximize-spanning-tree-stability-with-upgrades/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3600-maximize-spanning-tree-stability-with-upgrades/Explanation.md) |
 | 3605 | [Minimum Stability Factor of Array](../leetcode/3501-4000/3605-minimum-stability-factor-of-array/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3605-minimum-stability-factor-of-array/Explanation.md) |
 | 3620 | [Network Recovery Pathways](../leetcode/3501-4000/3620-network-recovery-pathways/) | PHP | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3620-network-recovery-pathways/Explanation.md) |
+| 3786 | [Total Sum of Interaction Cost in Tree Groups](../leetcode/3501-4000/3786-total-sum-of-interaction-cost-in-tree-groups/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3786-total-sum-of-interaction-cost-in-tree-groups/Explanation.md) |
 | 3841 | [Palindromic Path Queries in a Tree](../leetcode/3501-4000/3841-palindromic-path-queries-in-a-tree/) | JavaScript, Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3841-palindromic-path-queries-in-a-tree/Explanation.md) |
 | 3924 | [Minimum Threshold Path With Limited Heavy Edges](../leetcode/3501-4000/3924-minimum-threshold-path-with-limited-heavy-edges/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3924-minimum-threshold-path-with-limited-heavy-edges/Explanation.md) |
 

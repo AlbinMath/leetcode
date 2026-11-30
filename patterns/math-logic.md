@@ -68,9 +68,10 @@ A collection of LeetCode problems solved using **Math & Logic** pattern techniqu
 | 3774 | [Absolute Difference Between Maximum and Minimum K Elements](../leetcode/3501-4000/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3774-absolute-difference-between-maximum-and-minimum-k-elements/Explanation.md) |
 | 3908 | [Valid Digit Number](../leetcode/3501-4000/3908-valid-digit-number/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3908-valid-digit-number/Explanation.md) |
 | 3931 | [Check Adjacent Digit Differences](../leetcode/3501-4000/3931-check-adjacent-digit-differences/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3931-check-adjacent-digit-differences/Explanation.md) |
-| 3945 | [Digit Frequency Score](../leetcode/3501-4000/3945-digit-frequency-score/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3945-digit-frequency-score/Explanation.md) |
 | 3982 | [Sum of Integers with Maximum Digit Range](../leetcode/3501-4000/3982-sum-of-integers-with-maximum-digit-range/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3982-sum-of-integers-with-maximum-digit-range/Explanation.md) |
 | 4000 | [Largest Integer With Given Digit Sum](../leetcode/3501-4000/4000-largest-integer-with-given-digit-sum/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/4000-largest-integer-with-given-digit-sum/Explanation.md) |
+| 4061 | [Minimum Queen Moves to Reach Target](../leetcode/4001-4500/4061-minimum-queen-moves-to-reach-target/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4061-minimum-queen-moves-to-reach-target/Explanation.md) |
+| 4070 | [Minimum Rotations to Dial a Number I](../leetcode/4001-4500/4070-minimum-rotations-to-dial-a-number-i/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4070-minimum-rotations-to-dial-a-number-i/Explanation.md) |
 
 ### Medium
 
@@ -158,6 +159,11 @@ A collection of LeetCode problems solved using **Math & Logic** pattern techniqu
 | 4022 | [K-th Digit in Infinite String](../leetcode/4001-4500/4022-k-th-digit-in-infinite-string/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4022-k-th-digit-in-infinite-string/Explanation.md) |
 | 4025 | [Minimize the Maximum Waiting Time at Synchronized Traffic Lights](../leetcode/4001-4500/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights/Explanation.md) |
 | 4026 | [Maximum Gap Between Stations](../leetcode/4001-4500/4026-maximum-gap-between-stations/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4026-maximum-gap-between-stations/Explanation.md) |
+| 4034 | [Minimum Bishop Moves to Reach Target](../leetcode/4001-4500/4034-minimum-bishop-moves-to-reach-target/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4034-minimum-bishop-moves-to-reach-target/Explanation.md) |
+| 4071 | [Minimum Rotations to Dial a Number II](../leetcode/4001-4500/4071-minimum-rotations-to-dial-a-number-ii/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4071-minimum-rotations-to-dial-a-number-ii/Explanation.md) |
+| 4072 | [Maximum Alternating Subarray Sum With One Deletion](../leetcode/4001-4500/4072-maximum-alternating-subarray-sum-with-one-deletion/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4072-maximum-alternating-subarray-sum-with-one-deletion/Explanation.md) |
+| 4075 | [Longest Resilient Subarray I](../leetcode/4001-4500/4075-longest-resilient-subarray-i/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4075-longest-resilient-subarray-i/Explanation.md) |
+| 4076 | [Longest Resilient Subarray II](../leetcode/4001-4500/4076-longest-resilient-subarray-ii/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4076-longest-resilient-subarray-ii/Explanation.md) |
 | 4093 | [Maximize Sum After At Most K Digit Rearrangements](../leetcode/4001-4500/4093-maximize-sum-after-at-most-k-digit-rearrangements/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4093-maximize-sum-after-at-most-k-digit-rearrangements/Explanation.md) |
 
 ### Hard
@@ -183,5 +189,4 @@ A collection of LeetCode problems solved using **Math & Logic** pattern techniqu
 | 3378 | [Count Connected Components in LCM Graph](../leetcode/3001-3500/3378-count-connected-components-in-lcm-graph/) | Python | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3378-count-connected-components-in-lcm-graph/Explanation.md) |
 | 3448 | [Count Substrings Divisible By Last Digit](../leetcode/3001-3500/3448-count-substrings-divisible-by-last-digit/) | Python | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3448-count-substrings-divisible-by-last-digit/Explanation.md) |
 | 3463 | [Check If Digits Are Equal in String After Operations II](../leetcode/3001-3500/3463-check-if-digits-are-equal-in-string-after-operations-ii/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3463-check-if-digits-are-equal-in-string-after-operations-ii/Explanation.md) |
-| 3519 | [Count Numbers with Non-Decreasing Digits ](../leetcode/3501-4000/3519-count-numbers-with-non-decreasing-digits/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3519-count-numbers-with-non-decreasing-digits/Explanation.md) |
 

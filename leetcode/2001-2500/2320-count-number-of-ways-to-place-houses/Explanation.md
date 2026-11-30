@@ -105,9 +105,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [1269. Number of Ways to Stay in the Same Place After Some Steps](../../1001-1500/1269-number-of-ways-to-stay-in-the-same-place-after-some-steps/)
 - [3015. Count the Number of Houses at a Certain Distance I](../../3001-3500/3015-count-the-number-of-houses-at-a-certain-distance-i/)
 - [3017. Count the Number of Houses at a Certain Distance II](../../3001-3500/3017-count-the-number-of-houses-at-a-certain-distance-ii/)
-- [1269. Number of Ways to Stay in the Same Place After Some Steps](../../1001-1500/1269-number-of-ways-to-stay-in-the-same-place-after-some-steps/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-number-of-ways-to-place-houses/)

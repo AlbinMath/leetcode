@@ -17,10 +17,10 @@ This repository contains solved LeetCode problems with explanations, complexity 
 
 | Category | Count |
 |---|---|
-| **Total Solved** | 3322+ |
-| **Easy** | 844+ |
-| **Medium** | 1684+ |
-| **Hard** | 794+ |
+| **Total Solved** | 3328+ |
+| **Easy** | 845+ |
+| **Medium** | 1687+ |
+| **Hard** | 796+ |
 
 > **Repository Structure:** To prevent GitHub directory truncation (which limits folder listings to 1,000 files), all 2,360+ problems are cleanly partitioned into 500-problem range buckets under [`leetcode/`](leetcode/) (`0001-0500/`, `0501-1000/`, etc.). You can browse problems directly through their range buckets or search the full directory in [**All_Problems.md**](All_Problems.md).
 
@@ -30,21 +30,21 @@ This repository contains solved LeetCode problems with explanations, complexity 
 
 | # | Problem | Difficulty | Pattern | Language | Solution |
 |---|---|---|---|---|---|
+| 4128 | [Weighted Range Sum Queries](leetcode/4001-4500/4128-weighted-range-sum-queries/) | Hard | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4128-weighted-range-sum-queries/Explanation.md) |
+| 4127 | [Maximum Billboard Revenue](leetcode/4001-4500/4127-maximum-billboard-revenue/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4127-maximum-billboard-revenue/Explanation.md) |
+| 4126 | [Count Valid K-Distance Strings](leetcode/4001-4500/4126-count-valid-k-distance-strings/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4126-count-valid-k-distance-strings/Explanation.md) |
+| 4125 | [Find the Mirror Exception](leetcode/4001-4500/4125-find-the-mirror-exception/) | Easy | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4125-find-the-mirror-exception/Explanation.md) |
+| 4123 | [Minimum Cost to Delete Array](leetcode/4001-4500/4123-minimum-cost-to-delete-array/) | Hard | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4123-minimum-cost-to-delete-array/Explanation.md) |
+| 4122 | [Earliest Signal Activation Times](leetcode/4001-4500/4122-earliest-signal-activation-times/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4122-earliest-signal-activation-times/Explanation.md) |
 | 4121 | [Minimum Cost to Make All Array Elements Equal](leetcode/4001-4500/4121-minimum-cost-to-make-all-array-elements-equal/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4121-minimum-cost-to-make-all-array-elements-equal/Explanation.md) |
-| 4120 | [Count Dominant Elements](leetcode/4001-4500/4120-count-dominant-elements/) | Easy | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4120-count-dominant-elements/Explanation.md) |
+| 4120 | [Count Dominant Elements](leetcode/4001-4500/4120-count-dominant-elements/) | Easy | [Two Pointers](patterns/two-pointers.md) | Python | [Explanation](leetcode/4001-4500/4120-count-dominant-elements/Explanation.md) |
 | 4119 | [Minimum Set Bits in a Valid Integer](leetcode/4001-4500/4119-minimum-set-bits-in-a-valid-integer/) | Hard | [Bit Manipulation](patterns/bit-manipulation.md) | Python | [Explanation](leetcode/4001-4500/4119-minimum-set-bits-in-a-valid-integer/Explanation.md) |
-| 4118 | [Minimum Operations to Make Mountain Array I](leetcode/4001-4500/4118-minimum-operations-to-make-mountain-array-i/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4118-minimum-operations-to-make-mountain-array-i/Explanation.md) |
+| 4118 | [Minimum Operations to Make Mountain Array I](leetcode/4001-4500/4118-minimum-operations-to-make-mountain-array-i/) | Medium | [Two Pointers](patterns/two-pointers.md) | Python | [Explanation](leetcode/4001-4500/4118-minimum-operations-to-make-mountain-array-i/Explanation.md) |
 | 4117 | [Minimum Range After Sum Operations](leetcode/4001-4500/4117-minimum-range-after-sum-operations/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4117-minimum-range-after-sum-operations/Explanation.md) |
-| 4116 | [Assign Umbrella on Rainy Days](leetcode/4001-4500/4116-assign-umbrella-on-rainy-days/) | Easy | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4116-assign-umbrella-on-rainy-days/Explanation.md) |
-| 4114 | [Count Consistent Subarrays II](leetcode/4001-4500/4114-count-consistent-subarrays-ii/) | Hard | [Bit Manipulation](patterns/bit-manipulation.md) | Python | [Explanation](leetcode/4001-4500/4114-count-consistent-subarrays-ii/Explanation.md) |
-| 4113 | [Game of Divisible Sums](leetcode/4001-4500/4113-game-of-divisible-sums/) | Medium | [Array / General](patterns/array-general.md) | Python | [Explanation](leetcode/4001-4500/4113-game-of-divisible-sums/Explanation.md) |
-| 4112 | [Maximize Score After Zeroing Subtrees](leetcode/4001-4500/4112-maximize-score-after-zeroing-subtrees/) | Medium | [Tree & Graph](patterns/tree-graph.md) | Python | [Explanation](leetcode/4001-4500/4112-maximize-score-after-zeroing-subtrees/Explanation.md) |
-| 4111 | [Count Consistent Subarrays I](leetcode/4001-4500/4111-count-consistent-subarrays-i/) | Easy | [Bit Manipulation](patterns/bit-manipulation.md) | Python | [Explanation](leetcode/4001-4500/4111-count-consistent-subarrays-i/Explanation.md) |
-| 4109 | [Count Valid Suffix Sorts II](leetcode/4001-4500/4109-count-valid-suffix-sorts-ii/) | Hard | [Hash Map](patterns/hash-map.md) | Python | [Explanation](leetcode/4001-4500/4109-count-valid-suffix-sorts-ii/Explanation.md) |
-| 4108 | [Minimum Cost to Make Red Nodes Connected](leetcode/4001-4500/4108-minimum-cost-to-make-red-nodes-connected/) | Medium | [Linked List](patterns/linked-list.md) | Python | [Explanation](leetcode/4001-4500/4108-minimum-cost-to-make-red-nodes-connected/Explanation.md) |
-| 4107 | [Count Valid Suffix Sorts I](leetcode/4001-4500/4107-count-valid-suffix-sorts-i/) | Medium | [Hash Map](patterns/hash-map.md) | JavaScript | [Explanation](leetcode/4001-4500/4107-count-valid-suffix-sorts-i/Explanation.md) |
-| 4106 | [Find Mismatched Segments Between Two Strings](leetcode/4001-4500/4106-find-mismatched-segments-between-two-strings/) | Medium | [Array / General](patterns/array-general.md) | JavaScript | [Explanation](leetcode/4001-4500/4106-find-mismatched-segments-between-two-strings/Explanation.md) |
-| 4105 | [Repeated String Match II](leetcode/4001-4500/4105-repeated-string-match-ii/) | Hard | [Tree & Graph](patterns/tree-graph.md) | JavaScript | [Explanation](leetcode/4001-4500/4105-repeated-string-match-ii/Explanation.md) |
+| 4116 | [Assign Umbrella on Rainy Days](leetcode/4001-4500/4116-assign-umbrella-on-rainy-days/) | Easy | [Two Pointers](patterns/two-pointers.md) | Python | [Explanation](leetcode/4001-4500/4116-assign-umbrella-on-rainy-days/Explanation.md) |
+| 4114 | [Count Consistent Subarrays II](leetcode/4001-4500/4114-count-consistent-subarrays-ii/) | Hard | [Two Pointers](patterns/two-pointers.md) | Python | [Explanation](leetcode/4001-4500/4114-count-consistent-subarrays-ii/Explanation.md) |
+| 4113 | [Game of Divisible Sums](leetcode/4001-4500/4113-game-of-divisible-sums/) | Medium | [Dynamic Programming](patterns/dynamic-programming.md) | Python | [Explanation](leetcode/4001-4500/4113-game-of-divisible-sums/Explanation.md) |
+| 4112 | [Maximize Score After Zeroing Subtrees](leetcode/4001-4500/4112-maximize-score-after-zeroing-subtrees/) | Medium | [Two Pointers](patterns/two-pointers.md) | Python | [Explanation](leetcode/4001-4500/4112-maximize-score-after-zeroing-subtrees/Explanation.md) |
 
 ---
 

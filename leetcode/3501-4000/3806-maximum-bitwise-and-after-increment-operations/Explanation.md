@@ -130,9 +130,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
+- [3849. Maximum Bitwise XOR After Rearrangement](../../3501-4000/3849-maximum-bitwise-xor-after-rearrangement/)
 - [2317. Maximum XOR After Operations ](../../2001-2500/2317-maximum-xor-after-operations/)
 - [2925. Maximum Score After Applying Operations on a Tree](../../2501-3000/2925-maximum-score-after-applying-operations-on-a-tree/)
-- [3035. Maximum Palindromes After Operations](../../3001-3500/3035-maximum-palindromes-after-operations/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-bitwise-and-after-increment-operations/)

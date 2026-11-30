@@ -114,9 +114,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
+- [4127. Maximum Billboard Revenue](../../4001-4500/4127-maximum-billboard-revenue/)
 - [10. Regular Expression Matching](../../0001-0500/0010-regular-expression-matching/)
 - [72. Edit Distance](../../0001-0500/0072-edit-distance/)
-- [91. Decode Ways](../../0001-0500/0091-decode-ways/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/tallest-billboard/)

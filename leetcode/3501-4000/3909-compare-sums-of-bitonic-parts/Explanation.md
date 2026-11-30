@@ -1,7 +1,7 @@
 # LeetCode 3909: Compare Sums of Bitonic Parts
 
 **LeetCode Problem #3909 — Compare Sums of Bitonic Parts**
-Solve LeetCode Compare Sums of Bitonic Parts using Python and Bit Manipulation. This solution finds the optimal result using Bitwise Masking & Bit Shift in O(n) time.
+Solve LeetCode Compare Sums of Bitonic Parts using Python and Linked List. This solution finds the optimal result using Pointer Traversal & Node Manipulation in O(n) time.
 
 ## Problem Information
 | Property | Value |
@@ -10,9 +10,9 @@ Solve LeetCode Compare Sums of Bitonic Parts using Python and Bit Manipulation. 
 | LeetCode | #3909 |
 | Difficulty | Medium |
 | Language | Python |
-| Algorithm | Bitwise Masking & Bit Shift |
-| Data Structure | Integer Bitmask |
-| Pattern | Bit Manipulation |
+| Algorithm | Pointer Traversal & Node Manipulation |
+| Data Structure | Linked List |
+| Pattern | Linked List |
 | Time Complexity | O(n) |
 | Space Complexity | O(1) |
 
@@ -69,7 +69,7 @@ A **bitonic** array is an array that is **strictly increasing** up to a **single
  Since both parts have equal sums, return -1.
 
 ## Key Insight
-Leverage **Bit Manipulation** with **Integer Bitmask** to process inputs efficiently and achieve optimal time and space complexity.
+Leverage **Linked List** with **Linked List** to process inputs efficiently and achieve optimal time and space complexity.
 
 ## Approach
 To solve **Compare Sums of Bitonic Parts**, we observe the problem requirements and utilize the **Bit Manipulation** technique. We employ bitwise operations (`&`, `|`, `^`, `~`, `<<`, `>>`) to directly manipulate bits in constant time without allocating dynamic auxiliary structures.
@@ -81,7 +81,7 @@ To solve **Compare Sums of Bitonic Parts**, we observe the problem requirements 
 
 ## Example Walkthrough
 1. **Input State:** We begin with `nums = [1,3,2,1]`.
-2. **Processing Steps:** We apply **Bitwise Masking & Bit Shift** using our **Integer Bitmask**:
+2. **Processing Steps:** We apply **Pointer Traversal & Node Manipulation** using our **Linked List**:
    - Initialize the state according to the problem setup.
    - Trace intermediate operations and invariant checks.
 3. **Result:** Arrive at the expected output `1`.
@@ -92,14 +92,14 @@ To solve **Compare Sums of Bitonic Parts**, we observe the problem requirements 
 
 ## Complexity Analysis
 - **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
-- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Integer Bitmask.
+- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Linked List.
 
 ## Pattern
-**Bit Manipulation**
+**Linked List**
 
 ## Topics
-- Bit Manipulation
-- Bitwise Math
+- Linked List
+- Two Pointers
 
 ## Language
 Python
@@ -122,7 +122,7 @@ class Solution:
 ```
 
 ## Why This Works
-By utilizing **Bit Manipulation**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+By utilizing **Linked List**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
 
 ## Common Mistakes
 1. Missing edge cases (empty inputs, boundary limits, negative values).
@@ -134,9 +134,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [725. Split Linked List in Parts](../../0501-1000/0725-split-linked-list-in-parts/)
-- [927. Three Equal Parts](../../0501-1000/0927-three-equal-parts/)
-- [1013. Partition Array Into Three Parts With Equal Sum](../../1001-1500/1013-partition-array-into-three-parts-with-equal-sum/)
+- [373. Find K Pairs with Smallest Sums](../../0001-0500/0373-find-k-pairs-with-smallest-sums/)
+- [974. Subarray Sums Divisible by K](../../0501-1000/0974-subarray-sums-divisible-by-k/)
+- [1354. Construct Target Array With Multiple Sums](../../1001-1500/1354-construct-target-array-with-multiple-sums/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/compare-sums-of-bitonic-parts/)

@@ -140,9 +140,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [797. All Paths From Source to Target](../../0501-1000/0797-all-paths-from-source-to-target/)
-- [1301. Number of Paths with Max Score](../../1001-1500/1301-number-of-paths-with-max-score/)
-- [2328. Number of Increasing Paths in a Grid](../../2001-2500/2328-number-of-increasing-paths-in-a-grid/)
+- [34. Find First and Last Position of Element in Sorted Array](../../0001-0500/0034-find-first-and-last-position-of-element-in-sorted-array/)
+- [3584. Maximum Product of First and Last Elements of a Subsequence](../../3501-4000/3584-maximum-product-of-first-and-last-elements-of-a-subsequence/)
+- [3884. First Matching Character From Both Ends](../../3501-4000/3884-first-matching-character-from-both-ends/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/number-of-restricted-paths-from-first-to-last-node/)

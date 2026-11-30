@@ -14,7 +14,7 @@ This directory contains solved LeetCode problems partitioned into standardized r
 | **2501-3000** | 386 problems | [Explore 2501-3000](./2501-3000/) |
 | **3001-3500** | 389 problems | [Explore 3001-3500](./3001-3500/) |
 | **3501-4000** | 431 problems | [Explore 3501-4000](./3501-4000/) |
-| **4001-4500** | 105 problems | [Explore 4001-4500](./4001-4500/) |
+| **4001-4500** | 111 problems | [Explore 4001-4500](./4001-4500/) |
 
 ---
 

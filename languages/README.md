@@ -17,7 +17,7 @@ Solutions implemented across multiple programming languages.
 | **JavaScript** | 974 solutions | [Browse JavaScript](./javascript.md) |
 | **Kotlin** | 15 solutions | [Browse Kotlin](./kotlin.md) |
 | **PHP** | 59 solutions | [Browse PHP](./php.md) |
-| **Python** | 2072 solutions | [Browse Python](./python.md) |
+| **Python** | 2078 solutions | [Browse Python](./python.md) |
 | **Racket** | 1 solutions | [Browse Racket](./racket.md) |
 | **Ruby** | 1 solutions | [Browse Ruby](./ruby.md) |
 | **Rust** | 1 solutions | [Browse Rust](./rust.md) |

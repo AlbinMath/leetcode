@@ -116,8 +116,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [4032. Longest Subarray With at Most K Distinct Prime Factors](../../4001-4500/4032-longest-subarray-with-at-most-k-distinct-prime-factors/)
-- [2053. Kth Distinct String in an Array](../../2001-2500/2053-kth-distinct-string-in-an-array/)
-- [2670. Find the Distinct Difference Array](../../2501-3000/2670-find-the-distinct-difference-array/)
+- [2507. Smallest Value After Replacing With Sum of Prime Factors](../../2501-3000/2507-smallest-value-after-replacing-with-sum-of-prime-factors/)
+- [3618. Split Array by Prime Indices](../../3501-4000/3618-split-array-by-prime-indices/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/distinct-prime-factors-of-product-of-array/)

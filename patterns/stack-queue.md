@@ -167,20 +167,25 @@ A collection of LeetCode problems solved using **Stack & Queue** pattern techniq
 | 3551 | [Minimum Swaps to Sort by Digit Sum](../leetcode/3501-4000/3551-minimum-swaps-to-sort-by-digit-sum/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3551-minimum-swaps-to-sort-by-digit-sum/Explanation.md) |
 | 3558 | [Number of Ways to Assign Edge Weights I](../leetcode/3501-4000/3558-number-of-ways-to-assign-edge-weights-i/) | Java | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3558-number-of-ways-to-assign-edge-weights-i/Explanation.md) |
 | 3561 | [Resulting String After Adjacent Removals](../leetcode/3501-4000/3561-resulting-string-after-adjacent-removals/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3561-resulting-string-after-adjacent-removals/Explanation.md) |
+| 3593 | [Minimum Increments to Equalize Leaf Paths](../leetcode/3501-4000/3593-minimum-increments-to-equalize-leaf-paths/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3593-minimum-increments-to-equalize-leaf-paths/Explanation.md) |
 | 3634 | [Minimum Removals to Balance Array](../leetcode/3501-4000/3634-minimum-removals-to-balance-array/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3634-minimum-removals-to-balance-array/Explanation.md) |
 | 3638 | [Maximum Balanced Shipments](../leetcode/3501-4000/3638-maximum-balanced-shipments/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3638-maximum-balanced-shipments/Explanation.md) |
+| 3648 | [Minimum Sensors to Cover Grid](../leetcode/3501-4000/3648-minimum-sensors-to-cover-grid/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3648-minimum-sensors-to-cover-grid/Explanation.md) |
 | 3650 | [Minimum Cost Path with Edge Reversals](../leetcode/3501-4000/3650-minimum-cost-path-with-edge-reversals/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3650-minimum-cost-path-with-edge-reversals/Explanation.md) |
 | 3665 | [Twisted Mirror Path Count](../leetcode/3501-4000/3665-twisted-mirror-path-count/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3665-twisted-mirror-path-count/Explanation.md) |
 | 3694 | [Distinct Points Reachable After Substring Removal](../leetcode/3501-4000/3694-distinct-points-reachable-after-substring-removal/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3694-distinct-points-reachable-after-substring-removal/Explanation.md) |
 | 3727 | [Maximum Alternating Sum of Squares](../leetcode/3501-4000/3727-maximum-alternating-sum-of-squares/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3727-maximum-alternating-sum-of-squares/Explanation.md) |
 | 3746 | [Minimum String Length After Balanced Removals](../leetcode/3501-4000/3746-minimum-string-length-after-balanced-removals/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3746-minimum-string-length-after-balanced-removals/Explanation.md) |
 | 3765 | [Complete Prime Number](../leetcode/3501-4000/3765-complete-prime-number/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3765-complete-prime-number/Explanation.md) |
+| 3840 | [House Robber V](../leetcode/3501-4000/3840-house-robber-v/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3840-house-robber-v/Explanation.md) |
 | 3858 | [Minimum Bitwise OR From Grid](../leetcode/3501-4000/3858-minimum-bitwise-or-from-grid/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3858-minimum-bitwise-or-from-grid/Explanation.md) |
+| 3965 | [Finish Time of Tasks I](../leetcode/3501-4000/3965-finish-time-of-tasks-i/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3965-finish-time-of-tasks-i/Explanation.md) |
 | 3988 | [Create Grid With Exactly K Paths I](../leetcode/3501-4000/3988-create-grid-with-exactly-k-paths-i/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3988-create-grid-with-exactly-k-paths-i/Explanation.md) |
 | 4002 | [Count Valid Sequences](../leetcode/4001-4500/4002-count-valid-sequences/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4002-count-valid-sequences/Explanation.md) |
 | 4044 | [Count Good Cyclic Rotations](../leetcode/4001-4500/4044-count-good-cyclic-rotations/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4044-count-good-cyclic-rotations/Explanation.md) |
 | 4054 | [Count Shadow Pairs I](../leetcode/4001-4500/4054-count-shadow-pairs-i/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4054-count-shadow-pairs-i/Explanation.md) |
 | 4062 | [Transform Array Using Pair Operations](../leetcode/4001-4500/4062-transform-array-using-pair-operations/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4062-transform-array-using-pair-operations/Explanation.md) |
+| 4084 | [Last Visited Cell in a Directional Grid](../leetcode/4001-4500/4084-last-visited-cell-in-a-directional-grid/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4084-last-visited-cell-in-a-directional-grid/Explanation.md) |
 
 ### Hard
 
@@ -224,5 +229,6 @@ A collection of LeetCode problems solved using **Stack & Queue** pattern techniq
 | 3367 | [Maximize Sum of Weights after Edge Removals](../leetcode/3001-3500/3367-maximize-sum-of-weights-after-edge-removals/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3001-3500/3367-maximize-sum-of-weights-after-edge-removals/Explanation.md) |
 | 3425 | [Longest Special Path](../leetcode/3001-3500/3425-longest-special-path/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3001-3500/3425-longest-special-path/Explanation.md) |
 | 3426 | [Manhattan Distances of All Arrangements of Pieces](../leetcode/3001-3500/3426-manhattan-distances-of-all-arrangements-of-pieces/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3001-3500/3426-manhattan-distances-of-all-arrangements-of-pieces/Explanation.md) |
+| 3544 | [Subtree Inversion Sum](../leetcode/3501-4000/3544-subtree-inversion-sum/) | Python | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3544-subtree-inversion-sum/Explanation.md) |
 | 3700 | [Number of ZigZag Arrays II](../leetcode/3501-4000/3700-number-of-zigzag-arrays-ii/) | PHP | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3700-number-of-zigzag-arrays-ii/Explanation.md) |
 

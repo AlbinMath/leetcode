@@ -135,8 +135,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [2654. Minimum Number of Operations to Make All Array Elements Equal to 1](../../2501-3000/2654-minimum-number-of-operations-to-make-all-array-elements-equal-to-1/)
-- [3191. Minimum Operations to Make Binary Array Elements Equal to One I](../../3001-3500/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/)
-- [3192. Minimum Operations to Make Binary Array Elements Equal to One II](../../3001-3500/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii/)
+- [2772. Apply Operations to Make All Array Elements Equal to Zero](../../2501-3000/2772-apply-operations-to-make-all-array-elements-equal-to-zero/)
+- [4121. Minimum Cost to Make All Array Elements Equal](../../4001-4500/4121-minimum-cost-to-make-all-array-elements-equal/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-operations-to-make-all-array-elements-equal/)

@@ -55,11 +55,13 @@ A collection of LeetCode problems solved using **Bit Manipulation** pattern tech
 | 3701 | [Compute Alternating Sum](../leetcode/3501-4000/3701-compute-alternating-sum/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3701-compute-alternating-sum/Explanation.md) |
 | 3726 | [Remove Zeros in Decimal Representation](../leetcode/3501-4000/3726-remove-zeros-in-decimal-representation/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3726-remove-zeros-in-decimal-representation/Explanation.md) |
 | 3750 | [Minimum Number of Flips to Reverse Binary String](../leetcode/3501-4000/3750-minimum-number-of-flips-to-reverse-binary-string/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3750-minimum-number-of-flips-to-reverse-binary-string/Explanation.md) |
+| 3798 | [Largest Even Number](../leetcode/3501-4000/3798-largest-even-number/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3798-largest-even-number/Explanation.md) |
 | 3827 | [Count Monobit Integers](../leetcode/3501-4000/3827-count-monobit-integers/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3827-count-monobit-integers/Explanation.md) |
 | 3950 | [Exactly One Consecutive Set Bits Pair](../leetcode/3501-4000/3950-exactly-one-consecutive-set-bits-pair/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3950-exactly-one-consecutive-set-bits-pair/Explanation.md) |
 | 3954 | [Sum of Compatible Numbers in Range I](../leetcode/3501-4000/3954-sum-of-compatible-numbers-in-range-i/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3954-sum-of-compatible-numbers-in-range-i/Explanation.md) |
+| 3996 | [Even Number of Knight Moves](../leetcode/3501-4000/3996-even-number-of-knight-moves/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3996-even-number-of-knight-moves/Explanation.md) |
 | 4083 | [Minimum Deletions to Make Array Sharp](../leetcode/4001-4500/4083-minimum-deletions-to-make-array-sharp/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4083-minimum-deletions-to-make-array-sharp/Explanation.md) |
-| 4092 | [Binary Digit Score](../leetcode/4001-4500/4092-binary-digit-score/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4092-binary-digit-score/Explanation.md) |
+| 4097 | [Minimum Value of Merged Integers](../leetcode/4001-4500/4097-minimum-value-of-merged-integers/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4097-minimum-value-of-merged-integers/Explanation.md) |
 | 4111 | [Count Consistent Subarrays I](../leetcode/4001-4500/4111-count-consistent-subarrays-i/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4111-count-consistent-subarrays-i/Explanation.md) |
 
 ### Medium
@@ -150,9 +152,9 @@ A collection of LeetCode problems solved using **Bit Manipulation** pattern tech
 | 3800 | [Minimum Cost to Make Two Binary Strings Equal](../leetcode/3501-4000/3800-minimum-cost-to-make-two-binary-strings-equal/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3800-minimum-cost-to-make-two-binary-strings-equal/Explanation.md) |
 | 3849 | [Maximum Bitwise XOR After Rearrangement](../leetcode/3501-4000/3849-maximum-bitwise-xor-after-rearrangement/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3849-maximum-bitwise-xor-after-rearrangement/Explanation.md) |
 | 3876 | [Construct Uniform Parity Array II](../leetcode/3501-4000/3876-construct-uniform-parity-array-ii/) | C++ | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3876-construct-uniform-parity-array-ii/Explanation.md) |
-| 3909 | [Compare Sums of Bitonic Parts](../leetcode/3501-4000/3909-compare-sums-of-bitonic-parts/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3909-compare-sums-of-bitonic-parts/Explanation.md) |
 | 3922 | [Minimum Flips to Make Binary String Coherent](../leetcode/3501-4000/3922-minimum-flips-to-make-binary-string-coherent/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3922-minimum-flips-to-make-binary-string-coherent/Explanation.md) |
 | 3980 | [Minimum Operations to Transform Binary String](../leetcode/3501-4000/3980-minimum-operations-to-transform-binary-string/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3980-minimum-operations-to-transform-binary-string/Explanation.md) |
+| 4079 | [Prime Subset Selection I](../leetcode/4001-4500/4079-prime-subset-selection-i/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4079-prime-subset-selection-i/Explanation.md) |
 
 ### Hard
 
@@ -176,6 +178,5 @@ A collection of LeetCode problems solved using **Bit Manipulation** pattern tech
 | 3495 | [Minimum Operations to Make Array Elements Zero](../leetcode/3001-3500/3495-minimum-operations-to-make-array-elements-zero/) | Python | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3495-minimum-operations-to-make-array-elements-zero/Explanation.md) |
 | 3821 | [Find Nth Smallest Integer With K One Bits](../leetcode/3501-4000/3821-find-nth-smallest-integer-with-k-one-bits/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3821-find-nth-smallest-integer-with-k-one-bits/Explanation.md) |
 | 3855 | [Sum of K-Digit Numbers in a Range](../leetcode/3501-4000/3855-sum-of-k-digit-numbers-in-a-range/) | Python | O(n) | O(1) | [Explanation](../leetcode/3501-4000/3855-sum-of-k-digit-numbers-in-a-range/Explanation.md) |
-| 4114 | [Count Consistent Subarrays II](../leetcode/4001-4500/4114-count-consistent-subarrays-ii/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4114-count-consistent-subarrays-ii/Explanation.md) |
 | 4119 | [Minimum Set Bits in a Valid Integer](../leetcode/4001-4500/4119-minimum-set-bits-in-a-valid-integer/) | Python | O(n) | O(1) | [Explanation](../leetcode/4001-4500/4119-minimum-set-bits-in-a-valid-integer/Explanation.md) |
 

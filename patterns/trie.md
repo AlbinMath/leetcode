@@ -21,6 +21,7 @@ A collection of LeetCode problems solved using **Trie** pattern techniques, expl
 | 208 | [Implement Trie (Prefix Tree)](../leetcode/0001-0500/0208-implement-trie-prefix-tree/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/0001-0500/0208-implement-trie-prefix-tree/Explanation.md) |
 | 470 | [Implement Rand10() Using Rand7()](../leetcode/0001-0500/0470-implement-rand10-using-rand7/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/0001-0500/0470-implement-rand10-using-rand7/Explanation.md) |
 | 676 | [Implement Magic Dictionary](../leetcode/0501-1000/0676-implement-magic-dictionary/) | Python | O(n) | O(n) | [Explanation](../leetcode/0501-1000/0676-implement-magic-dictionary/Explanation.md) |
+| 775 | [Global and Local Inversions](../leetcode/0501-1000/0775-global-and-local-inversions/) | Python | O(n) | O(n) | [Explanation](../leetcode/0501-1000/0775-global-and-local-inversions/Explanation.md) |
 | 3508 | [Implement Router](../leetcode/3501-4000/3508-implement-router/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3501-4000/3508-implement-router/Explanation.md) |
 
 ### Hard

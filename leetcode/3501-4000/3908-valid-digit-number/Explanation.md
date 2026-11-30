@@ -105,8 +105,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [65. Valid Number](../../0001-0500/0065-valid-number/)
-- [233. Number of Digit One](../../0001-0500/0233-number-of-digit-one/)
 - [611. Valid Triangle Number](../../0501-1000/0611-valid-triangle-number/)
+- [1178. Number of Valid Words for Each Puzzle](../../1001-1500/1178-number-of-valid-words-for-each-puzzle/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/valid-digit-number/)

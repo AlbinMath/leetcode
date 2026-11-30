@@ -88,9 +88,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [29. Divide Two Integers](../../0001-0500/0029-divide-two-integers/)
-- [371. Sum of Two Integers](../../0001-0500/0371-sum-of-two-integers/)
-- [1317. Convert Integer to the Sum of Two No-Zero Integers](../../1001-1500/1317-convert-integer-to-the-sum-of-two-no-zero-integers/)
+- [2. Add Two Numbers](../../0001-0500/0002-add-two-numbers/)
+- [445. Add Two Numbers II](../../0001-0500/0445-add-two-numbers-ii/)
+- [2723. Add Two Promises](../../2501-3000/2723-add-two-promises/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/add-two-integers/)

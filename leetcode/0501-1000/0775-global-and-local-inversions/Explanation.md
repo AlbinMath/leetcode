@@ -1,7 +1,7 @@
 # LeetCode 775: Global and Local Inversions
 
 **LeetCode Problem #775 — Global and Local Inversions**
-Solve LeetCode Global and Local Inversions using Python and Array / General. This solution finds the optimal result using In-Place Array Traversal & Index Mapping in O(n) time.
+Solve LeetCode Global and Local Inversions using Python and Trie. This solution finds the optimal result using Prefix Tree Lookup in O(n) time.
 
 ## Problem Information
 | Property | Value |
@@ -10,11 +10,11 @@ Solve LeetCode Global and Local Inversions using Python and Array / General. Thi
 | LeetCode | #775 |
 | Difficulty | Medium |
 | Language | Python |
-| Algorithm | In-Place Array Traversal & Index Mapping |
-| Data Structure | Array |
-| Pattern | Array / General |
+| Algorithm | Prefix Tree Lookup |
+| Data Structure | Trie Node |
+| Pattern | Trie |
 | Time Complexity | O(n) |
-| Space Complexity | O(1) |
+| Space Complexity | O(n) |
 
 ## Problem Statement
 You are given an integer array `nums` of length `n` which represents a permutation of all the integers in the range `[0, n - 1]`.
@@ -50,7 +50,7 @@ Return `true` *if the number of **global inversions** is equal to the number of 
 - **Explanation:** There are 2 global inversions and 1 local inversion.
 
 ## Key Insight
-Leverage **Array / General** with **Array** to process inputs efficiently and achieve optimal time and space complexity.
+Leverage **Trie** with **Trie Node** to process inputs efficiently and achieve optimal time and space complexity.
 
 ## Approach
 To solve **Global and Local Inversions**, we observe the problem requirements and utilize the **Array / General** technique. We iterate through the inputs using **In-Place Array Traversal & Index Mapping**, leveraging a **Array** to efficiently manage state and achieve optimal complexity.
@@ -62,7 +62,7 @@ To solve **Global and Local Inversions**, we observe the problem requirements an
 
 ## Example Walkthrough
 1. **Input State:** We begin with `nums = [1,0,2]`.
-2. **Processing Steps:** We apply **In-Place Array Traversal & Index Mapping** using our **Array**:
+2. **Processing Steps:** We apply **Prefix Tree Lookup** using our **Trie Node**:
    - Initialize the state according to the problem setup.
    - Trace intermediate operations and invariant checks.
 3. **Result:** Arrive at the expected output `true`.
@@ -70,13 +70,15 @@ To solve **Global and Local Inversions**, we observe the problem requirements an
 
 ## Complexity Analysis
 - **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
-- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Array.
+- **Space Complexity:** O(n) — Memory footprint corresponds to auxiliary storage for Trie Node.
 
 ## Pattern
-**Array / General**
+**Trie**
 
 ## Topics
-- Array
+- Trie
+- String
+- Prefix Search
 
 ## Language
 Python
@@ -95,7 +97,7 @@ class Solution:
 ```
 
 ## Why This Works
-By utilizing **Array / General**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+By utilizing **Trie**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
 
 ## Common Mistakes
 1. Missing edge cases (empty inputs, boundary limits, negative values).
@@ -107,9 +109,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3193. Count the Number of Inversions](../../3001-3500/3193-count-the-number-of-inversions/)
-- [4077. Minimize Inversions in a Prefix Tree](../../4001-4500/4077-minimize-inversions-in-a-prefix-tree/)
 - [2373. Largest Local Values in a Matrix](../../2001-2500/2373-largest-local-values-in-a-matrix/)
+- [3933. Largest Local Values in a Matrix II](../../3501-4000/3933-largest-local-values-in-a-matrix-ii/)
+- [3193. Count the Number of Inversions](../../3001-3500/3193-count-the-number-of-inversions/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/global-and-local-inversions/)

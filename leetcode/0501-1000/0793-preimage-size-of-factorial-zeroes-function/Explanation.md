@@ -112,8 +112,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [172. Factorial Trailing Zeroes](../../0001-0500/0172-factorial-trailing-zeroes/)
-- [73. Set Matrix Zeroes](../../0001-0500/0073-set-matrix-zeroes/)
-- [283. Move Zeroes](../../0001-0500/0283-move-zeroes/)
+- [1006. Clumsy Factorial](../../1001-1500/1006-clumsy-factorial/)
+- [396. Rotate Function](../../0001-0500/0396-rotate-function/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/preimage-size-of-factorial-zeroes-function/)

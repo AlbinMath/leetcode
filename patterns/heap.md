@@ -42,4 +42,5 @@ A collection of LeetCode problems solved using **Heap** pattern techniques, expl
 | 2276 | [Count Integers in Intervals](../leetcode/2001-2500/2276-count-integers-in-intervals/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/2001-2500/2276-count-integers-in-intervals/Explanation.md) |
 | 3414 | [Maximum Score of Non-overlapping Intervals](../leetcode/3001-3500/3414-maximum-score-of-non-overlapping-intervals/) | JavaScript | O(n) | O(n) | [Explanation](../leetcode/3001-3500/3414-maximum-score-of-non-overlapping-intervals/Explanation.md) |
 | 4003 | [Minimum Cost Path with Alternating Directions III](../leetcode/4001-4500/4003-minimum-cost-path-with-alternating-directions-iii/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4003-minimum-cost-path-with-alternating-directions-iii/Explanation.md) |
+| 4086 | [Minimum Interval Selection to Cover Target Intervals](../leetcode/4001-4500/4086-minimum-interval-selection-to-cover-target-intervals/) | Python | O(n) | O(n) | [Explanation](../leetcode/4001-4500/4086-minimum-interval-selection-to-cover-target-intervals/Explanation.md) |
 

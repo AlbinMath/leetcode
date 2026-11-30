@@ -124,9 +124,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2824. Count Pairs Whose Sum is Less than Target](../../2501-3000/2824-count-pairs-whose-sum-is-less-than-target/)
 - [3184. Count Pairs That Form a Complete Day I](../../3001-3500/3184-count-pairs-that-form-a-complete-day-i/)
 - [3185. Count Pairs That Form a Complete Day II](../../3001-3500/3185-count-pairs-that-form-a-complete-day-ii/)
+- [1304. Find N Unique Integers Sum up to Zero](../../1001-1500/1304-find-n-unique-integers-sum-up-to-zero/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-no-zero-pairs-that-sum-to-n/)

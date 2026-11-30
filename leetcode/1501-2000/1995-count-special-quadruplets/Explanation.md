@@ -116,9 +116,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2552. Count Increasing Quadruplets](../../2501-3000/2552-count-increasing-quadruplets/)
 - [1955. Count Number of Special Subsequences](../../1501-2000/1955-count-number-of-special-subsequences/)
 - [2376. Count Special Integers](../../2001-2500/2376-count-special-integers/)
-- [3120. Count the Number of Special Characters I](../../3001-3500/3120-count-the-number-of-special-characters-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-special-quadruplets/)

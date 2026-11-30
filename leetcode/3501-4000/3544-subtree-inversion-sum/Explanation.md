@@ -1,7 +1,7 @@
 # LeetCode 3544: Subtree Inversion Sum
 
 **LeetCode Problem #3544 — Subtree Inversion Sum**
-Solve LeetCode Subtree Inversion Sum using Python and Tree & Graph. This solution finds the optimal result using Depth-First Search (DFS) / Breadth-First Search (BFS) in O(n) time.
+Solve LeetCode Subtree Inversion Sum using Python and Stack & Queue. This solution finds the optimal result using Stack Push / Pop Parsing in O(n) time.
 
 ## Problem Information
 | Property | Value |
@@ -10,9 +10,9 @@ Solve LeetCode Subtree Inversion Sum using Python and Tree & Graph. This solutio
 | LeetCode | #3544 |
 | Difficulty | Hard |
 | Language | Python |
-| Algorithm | Depth-First Search (DFS) / Breadth-First Search (BFS) |
-| Data Structure | Tree / Graph / Grid |
-| Pattern | Tree & Graph |
+| Algorithm | Stack Push / Pop Parsing |
+| Data Structure | Stack |
+| Pattern | Stack & Queue |
 | Time Complexity | O(n) |
 | Space Complexity | O(n) |
 
@@ -64,7 +64,7 @@ Return the **maximum** possible **sum** of the tree's node values after applying
 - **Explanation:** Apply inversion operations at nodes 1 and 2.
 
 ## Key Insight
-Leverage **Tree & Graph** with **Tree / Graph / Grid** to process inputs efficiently and achieve optimal time and space complexity.
+Leverage **Stack & Queue** with **Stack** to process inputs efficiently and achieve optimal time and space complexity.
 
 ## Approach
 To solve **Subtree Inversion Sum**, we observe the problem requirements and utilize the **Tree & Graph** technique. We decompose the problem into overlapping subproblems using a **Tree / Graph / Grid**. Optimal intermediate states are saved so that each subproblem is solved exactly once.
@@ -77,7 +77,7 @@ To solve **Subtree Inversion Sum**, we observe the problem requirements and util
 
 ## Example Walkthrough
 1. **Input State:** We begin with `edges = [[0,1],[0,2],[1,3],[1,4],[2,5],[2,6]], nums = [4,-8,-6,3,7,-2,5], k = 2`.
-2. **Processing Steps:** We apply **Depth-First Search (DFS) / Breadth-First Search (BFS)** using our **Tree / Graph / Grid**:
+2. **Processing Steps:** We apply **Stack Push / Pop Parsing** using our **Stack**:
    - Initialize the state according to the problem setup.
    - Trace intermediate operations and invariant checks.
 3. **Result:** Arrive at the expected output `27`.
@@ -86,16 +86,14 @@ To solve **Subtree Inversion Sum**, we observe the problem requirements and util
 
 ## Complexity Analysis
 - **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
-- **Space Complexity:** O(n) — Memory footprint corresponds to auxiliary storage for Tree / Graph / Grid.
+- **Space Complexity:** O(n) — Memory footprint corresponds to auxiliary storage for Stack.
 
 ## Pattern
-**Tree & Graph**
+**Stack & Queue**
 
 ## Topics
-- Tree
-- Graph
-- DFS
-- BFS
+- Stack
+- String Parsing
 
 ## Language
 Python
@@ -162,7 +160,7 @@ class Solution:
 ```
 
 ## Why This Works
-By utilizing **Tree & Graph**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+By utilizing **Stack & Queue**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
 
 ## Common Mistakes
 1. Missing edge cases (empty inputs, boundary limits, negative values).
@@ -176,7 +174,7 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [508. Most Frequent Subtree Sum](../../0501-1000/0508-most-frequent-subtree-sum/)
 - [3768. Minimum Inversion Count in Subarrays of Fixed Length](../../3501-4000/3768-minimum-inversion-count-in-subarrays-of-fixed-length/)
-- [1. Two Sum](../../0001-0500/0001-two-sum/)
+- [572. Subtree of Another Tree](../../0501-1000/0572-subtree-of-another-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/subtree-inversion-sum/)

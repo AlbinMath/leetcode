@@ -109,9 +109,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2503. Maximum Number of Points From Grid Queries](../../2501-3000/2503-maximum-number-of-points-from-grid-queries/)
-- [3946. Maximum Number of Items From Sale I](../../3501-4000/3946-maximum-number-of-items-from-sale-i/)
-- [3947. Maximum Number of Items From Sale II](../../3501-4000/3947-maximum-number-of-items-from-sale-ii/)
+- [2827. Number of Beautiful Integers in the Range](../../2501-3000/2827-number-of-beautiful-integers-in-the-range/)
+- [3791. Number of Balanced Integers in a Range](../../3501-4000/3791-number-of-balanced-integers-in-a-range/)
+- [3982. Sum of Integers with Maximum Digit Range](../../3501-4000/3982-sum-of-integers-with-maximum-digit-range/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/)

@@ -174,7 +174,7 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 ## Related Problems
 - [526. Beautiful Arrangement](../../0501-1000/0526-beautiful-arrangement/)
 - [667. Beautiful Arrangement II](../../0501-1000/0667-beautiful-arrangement-ii/)
-- [20. Valid Parentheses](../../0001-0500/0020-valid-parentheses/)
+- [24. Swap Nodes in Pairs](../../0001-0500/0024-swap-nodes-in-pairs/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/valid-arrangement-of-pairs/)

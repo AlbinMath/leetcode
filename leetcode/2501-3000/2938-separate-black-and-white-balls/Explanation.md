@@ -120,7 +120,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [2209. Minimum White Tiles After Covering With Carpets](../../2001-2500/2209-minimum-white-tiles-after-covering-with-carpets/)
 - [2271. Maximum White Tiles Covered by a Carpet](../../2001-2500/2271-maximum-white-tiles-covered-by-a-carpet/)
-- [1467. Probability of a Two Boxes Having The Same Number of Distinct Balls](../../1001-1500/1467-probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/)
+- [1977. Number of Ways to Separate Numbers](../../1501-2000/1977-number-of-ways-to-separate-numbers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/separate-black-and-white-balls/)

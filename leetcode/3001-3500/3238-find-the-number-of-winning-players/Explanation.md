@@ -118,7 +118,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [3222. Find the Winning Player in Coin Game](../../3001-3500/3222-find-the-winning-player-in-coin-game/)
 - [3320. Count The Number of Winning Sequences](../../3001-3500/3320-count-the-number-of-winning-sequences/)
-- [287. Find the Duplicate Number](../../0001-0500/0287-find-the-duplicate-number/)
+- [2225. Find Players With Zero or One Losses](../../2001-2500/2225-find-players-with-zero-or-one-losses/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-number-of-winning-players/)

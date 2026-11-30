@@ -125,8 +125,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [821. Shortest Distance to a Character](../../0501-1000/0821-shortest-distance-to-a-character/)
-- [1574. Shortest Subarray to be Removed to Make Array Sorted](../../1501-2000/1574-shortest-subarray-to-be-removed-to-make-array-sorted/)
-- [2800. Shortest String That Contains Three Strings](../../2501-3000/2800-shortest-string-that-contains-three-strings/)
+- [1848. Minimum Distance to the Target Element](../../1501-2000/1848-minimum-distance-to-the-target-element/)
+- [3243. Shortest Distance After Road Addition Queries I](../../3001-3500/3243-shortest-distance-after-road-addition-queries-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/shortest-distance-to-target-string-in-a-circular-array/)

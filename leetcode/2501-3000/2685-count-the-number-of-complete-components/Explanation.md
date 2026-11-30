@@ -190,9 +190,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2872. Maximum Number of K-Divisible Components](../../2501-3000/2872-maximum-number-of-k-divisible-components/)
+- [3378. Count Connected Components in LCM Graph](../../3001-3500/3378-count-connected-components-in-lcm-graph/)
 - [222. Count Complete Tree Nodes](../../0001-0500/0222-count-complete-tree-nodes/)
-- [2799. Count Complete Subarrays in an Array](../../2501-3000/2799-count-complete-subarrays-in-an-array/)
-- [2953. Count Complete Substrings](../../2501-3000/2953-count-complete-substrings/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-the-number-of-complete-components/)

@@ -216,7 +216,7 @@ A collection of **434** solved LeetCode problems in the range **0501-1000**.
 | 770 | [Basic Calculator IV](./0770-basic-calculator-iv/) | Hard | [Hash Map](../../patterns/hash-map.md) | Python | [Explanation](./0770-basic-calculator-iv/Explanation.md) |
 | 771 | [Jewels and Stones](./0771-jewels-and-stones/) | Easy | [Array / General](../../patterns/array-general.md) | Python | [Explanation](./0771-jewels-and-stones/Explanation.md) |
 | 773 | [Sliding Puzzle](./0773-sliding-puzzle/) | Hard | [Sliding Window](../../patterns/sliding-window.md) | Python | [Explanation](./0773-sliding-puzzle/Explanation.md) |
-| 775 | [Global and Local Inversions](./0775-global-and-local-inversions/) | Medium | [Array / General](../../patterns/array-general.md) | Python | [Explanation](./0775-global-and-local-inversions/Explanation.md) |
+| 775 | [Global and Local Inversions](./0775-global-and-local-inversions/) | Medium | [Trie](../../patterns/trie.md) | Python | [Explanation](./0775-global-and-local-inversions/Explanation.md) |
 | 777 | [Swap Adjacent in LR String](./0777-swap-adjacent-in-lr-string/) | Medium | [Two Pointers](../../patterns/two-pointers.md) | Python | [Explanation](./0777-swap-adjacent-in-lr-string/Explanation.md) |
 | 778 | [Swim in Rising Water](./0778-swim-in-rising-water/) | Hard | [Array / General](../../patterns/array-general.md) | Python | [Explanation](./0778-swim-in-rising-water/Explanation.md) |
 | 779 | [K-th Symbol in Grammar](./0779-k-th-symbol-in-grammar/) | Medium | [Array / General](../../patterns/array-general.md) | Python | [Explanation](./0779-k-th-symbol-in-grammar/Explanation.md) |
