@@ -203,8 +203,8 @@ By utilizing **Prefix Sum**, each element is processed efficiently, ensuring opt
 
 ## Related Problems
 - [3598. Longest Common Prefix Between Adjacent Strings After Removals](../../3501-4000/3598-longest-common-prefix-between-adjacent-strings-after-removals/)
+- [3472. Longest Palindromic Subsequence After at Most K Operations](../../3001-3500/3472-longest-palindromic-subsequence-after-at-most-k-operations/)
 - [14. Longest Common Prefix](../../0001-0500/0014-longest-common-prefix/)
-- [3043. Find the Length of the Longest Common Prefix](../../3001-3500/3043-find-the-length-of-the-longest-common-prefix/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/longest-common-prefix-of-k-strings-after-removal/)

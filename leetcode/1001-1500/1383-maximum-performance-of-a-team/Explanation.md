@@ -119,9 +119,9 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [1125. Smallest Sufficient Team](../../1001-1500/1125-smallest-sufficient-team/)
+- [1626. Best Team With No Conflicts](../../1501-2000/1626-best-team-with-no-conflicts/)
 - [53. Maximum Subarray](../../0001-0500/0053-maximum-subarray/)
-- [104. Maximum Depth of Binary Tree](../../0001-0500/0104-maximum-depth-of-binary-tree/)
-- [124. Binary Tree Maximum Path Sum](../../0001-0500/0124-binary-tree-maximum-path-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-performance-of-a-team/)

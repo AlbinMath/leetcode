@@ -109,9 +109,9 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1796. Second Largest Digit in a String](../../1501-2000/1796-second-largest-digit-in-a-string/)
 - [1903. Largest Odd Number in String](../../1501-2000/1903-largest-odd-number-in-string/)
 - [2231. Largest Number After Digit Swaps by Parity](../../2001-2500/2231-largest-number-after-digit-swaps-by-parity/)
+- [1796. Second Largest Digit in a String](../../1501-2000/1796-second-largest-digit-in-a-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/largest-3-same-digit-number-in-string/)

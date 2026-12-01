@@ -110,9 +110,9 @@ By utilizing **Prefix Sum**, each element is processed efficiently, ensuring opt
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1281. Subtract the Product and Sum of Digits of an Integer](../../1001-1500/1281-subtract-the-product-and-sum-of-digits-of-an-integer/)
-- [1317. Convert Integer to the Sum of Two No-Zero Integers](../../1001-1500/1317-convert-integer-to-the-sum-of-two-no-zero-integers/)
 - [1780. Check if Number is a Sum of Powers of Three](../../1501-2000/1780-check-if-number-is-a-sum-of-powers-of-three/)
+- [3098. Find the Sum of Subsequence Powers](../../3001-3500/3098-find-the-sum-of-subsequence-powers/)
+- [1281. Subtract the Product and Sum of Digits of an Integer](../../1001-1500/1281-subtract-the-product-and-sum-of-digits-of-an-integer/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/ways-to-express-an-integer-as-sum-of-powers/)

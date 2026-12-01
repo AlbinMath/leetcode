@@ -166,9 +166,9 @@ By utilizing **Database / SQL**, each element is processed efficiently, ensuring
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2722. Join Two Arrays by ID](../../2501-3000/2722-join-two-arrays-by-id/)
 - [577. Employee Bonus](../../0501-1000/0577-employee-bonus/)
 - [690. Employee Importance](../../0501-1000/0690-employee-importance/)
-- [1731. The Number of Employees Which Report to Each Employee](../../1501-2000/1731-the-number-of-employees-which-report-to-each-employee/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier/)

@@ -106,9 +106,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [717. 1-bit and 2-bit Characters](../../0501-1000/0717-1-bit-and-2-bit-characters/)
-- [869. Reordered Power of 2](../../0501-1000/0869-reordered-power-of-2/)
-- [1017. Convert to Base -2](../../1001-1500/1017-convert-to-base-2/)
+- [500. Keyboard Row](../../0001-0500/0500-keyboard-row/)
+- [2810. Faulty Keyboard](../../2501-3000/2810-faulty-keyboard/)
+- [841. Keys and Rooms](../../0501-1000/0841-keys-and-rooms/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/2-keys-keyboard/)

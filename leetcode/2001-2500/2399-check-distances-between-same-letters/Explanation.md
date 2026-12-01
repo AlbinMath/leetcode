@@ -120,8 +120,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3274. Check if Two Chessboard Squares Have the Same Color](../../3001-3500/3274-check-if-two-chessboard-squares-have-the-same-color/)
-- [316. Remove Duplicate Letters](../../0001-0500/0316-remove-duplicate-letters/)
-- [848. Shifting Letters](../../0501-1000/0848-shifting-letters/)
+- [958. Check Completeness of a Binary Tree](../../0501-1000/0958-check-completeness-of-a-binary-tree/)
+- [1003. Check If Word Is Valid After Substitutions](../../1001-1500/1003-check-if-word-is-valid-after-substitutions/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/check-distances-between-same-letters/)

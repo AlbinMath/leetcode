@@ -297,7 +297,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [3980. Minimum Operations to Transform Binary String](../../3501-4000/3980-minimum-operations-to-transform-binary-string/)
 - [2825. Make String a Subsequence Using Cyclic Increments](../../2501-3000/2825-make-string-a-subsequence-using-cyclic-increments/)
-- [606. Construct String from Binary Tree](../../0501-1000/0606-construct-string-from-binary-tree/)
+- [791. Custom Sort String](../../0501-1000/0791-custom-sort-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/transform-binary-string-using-subsequence-sort/)

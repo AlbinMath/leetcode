@@ -166,9 +166,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
+- [3000. Maximum Area of Longest Diagonal Rectangle](../../2501-3000/3000-maximum-area-of-longest-diagonal-rectangle/)
 - [873. Length of Longest Fibonacci Subsequence](../../0501-1000/0873-length-of-longest-fibonacci-subsequence/)
 - [2414. Length of the Longest Alphabetical Continuous Substring](../../2001-2500/2414-length-of-the-longest-alphabetical-continuous-substring/)
-- [2781. Length of the Longest Valid Substring](../../2501-3000/2781-length-of-the-longest-valid-substring/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/length-of-longest-v-shaped-diagonal-segment/)

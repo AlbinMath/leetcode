@@ -121,8 +121,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [1509. Minimum Difference Between Largest and Smallest Value in Three Moves](../../1501-2000/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves/)
-- [185. Department Top Three Salaries](../../0001-0500/0185-department-top-three-salaries/)
-- [326. Power of Three](../../0001-0500/0326-power-of-three/)
+- [1354. Construct Target Array With Multiple Sums](../../1001-1500/1354-construct-target-array-with-multiple-sums/)
+- [2248. Intersection of Multiple Arrays](../../2001-2500/2248-intersection-of-multiple-arrays/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/largest-multiple-of-three/)

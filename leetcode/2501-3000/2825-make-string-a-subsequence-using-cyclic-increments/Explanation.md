@@ -129,7 +129,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [2486. Append Characters to String to Make Subsequence](../../2001-2500/2486-append-characters-to-string-to-make-subsequence/)
 - [3998. Transform Binary String Using Subsequence Sort](../../3501-4000/3998-transform-binary-string-using-subsequence-sort/)
-- [1312. Minimum Insertion Steps to Make a String Palindrome](../../1001-1500/1312-minimum-insertion-steps-to-make-a-string-palindrome/)
+- [1713. Minimum Operations to Make a Subsequence](../../1501-2000/1713-minimum-operations-to-make-a-subsequence/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/make-string-a-subsequence-using-cyclic-increments/)

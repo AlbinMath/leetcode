@@ -133,7 +133,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [1662. Check If Two String Arrays are Equivalent](../../1501-2000/1662-check-if-two-string-arrays-are-equivalent/)
 - [3274. Check if Two Chessboard Squares Have the Same Color](../../3001-3500/3274-check-if-two-chessboard-squares-have-the-same-color/)
-- [1003. Check If Word Is Valid After Substitutions](../../1001-1500/1003-check-if-word-is-valid-after-substitutions/)
+- [2828. Check if a String Is an Acronym of Words](../../2501-3000/2828-check-if-a-string-is-an-acronym-of-words/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/check-if-word-equals-summation-of-two-words/)

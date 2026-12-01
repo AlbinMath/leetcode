@@ -113,9 +113,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
-- [2468. Split Message Based on Limit](../../2001-2500/2468-split-message-based-on-limit/)
-- [3295. Report Spam Message](../../3001-3500/3295-report-spam-message/)
 - [91. Decode Ways](../../0001-0500/0091-decode-ways/)
+- [394. Decode String](../../0001-0500/0394-decode-string/)
+- [535. Encode and Decode TinyURL](../../0501-1000/0535-encode-and-decode-tinyurl/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/decode-the-message/)

@@ -114,9 +114,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
+- [3945. Digit Frequency Score](../../3501-4000/3945-digit-frequency-score/)
 - [2155. All Divisions With the Highest Score of a Binary Array](../../2001-2500/2155-all-divisions-with-the-highest-score-of-a-binary-array/)
 - [3781. Maximum Score After Binary Swaps](../../3501-4000/3781-maximum-score-after-binary-swaps/)
-- [3945. Digit Frequency Score](../../3501-4000/3945-digit-frequency-score/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/binary-digit-score/)

@@ -108,8 +108,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2437. Number of Valid Clock Times](../../2001-2500/2437-number-of-valid-clock-times/)
 - [765. Couples Holding Hands](../../0501-1000/0765-couples-holding-hands/)
+- [2437. Number of Valid Clock Times](../../2001-2500/2437-number-of-valid-clock-times/)
 - [783. Minimum Distance Between BST Nodes](../../0501-1000/0783-minimum-distance-between-bst-nodes/)
 
 ## LeetCode

@@ -179,9 +179,9 @@ By utilizing **Database / SQL**, each element is processed efficiently, ensuring
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1169. Invalid Transactions](../../1001-1500/1169-invalid-transactions/)
-- [1193. Monthly Transactions I](../../1001-1500/1193-monthly-transactions-i/)
-- [2412. Minimum Money Required Before Transactions](../../2001-2500/2412-minimum-money-required-before-transactions/)
+- [620. Not Boring Movies](../../0501-1000/0620-not-boring-movies/)
+- [1452. People Whose List of Favorite Companies Is Not a Subset of Another List](../../1001-1500/1452-people-whose-list-of-favorite-companies-is-not-a-subset-of-another-list/)
+- [1968. Array With Elements Not Equal to Average of Neighbors](../../1501-2000/1968-array-with-elements-not-equal-to-average-of-neighbors/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/customer-who-visited-but-did-not-make-any-transactions/)

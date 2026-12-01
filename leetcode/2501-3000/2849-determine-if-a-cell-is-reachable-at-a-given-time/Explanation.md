@@ -105,9 +105,9 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2577. Minimum Time to Visit a Cell In a Grid](../../2501-3000/2577-minimum-time-to-visit-a-cell-in-a-grid/)
 - [1657. Determine if Two Strings Are Close](../../1501-2000/1657-determine-if-two-strings-are-close/)
 - [1704. Determine if String Halves Are Alike](../../1501-2000/1704-determine-if-string-halves-are-alike/)
-- [2446. Determine if Two Events Have Conflict](../../2001-2500/2446-determine-if-two-events-have-conflict/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/determine-if-a-cell-is-reachable-at-a-given-time/)

@@ -231,7 +231,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [3562. Maximum Profit from Trading Stocks with Discounts](../../3501-4000/3562-maximum-profit-from-trading-stocks-with-discounts/)
 - [3645. Maximum Total from Optimal Activation Order](../../3501-4000/3645-maximum-total-from-optimal-activation-order/)
-- [1235. Maximum Profit in Job Scheduling](../../1001-1500/1235-maximum-profit-in-job-scheduling/)
+- [1111. Maximum Nesting Depth of Two Valid Parentheses Strings](../../1001-1500/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/)

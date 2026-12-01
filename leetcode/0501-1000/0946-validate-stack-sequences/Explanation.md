@@ -121,9 +121,9 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
-- [187. Repeated DNA Sequences](../../0001-0500/0187-repeated-dna-sequences/)
-- [801. Minimum Swaps To Make Sequences Increasing](../../0501-1000/0801-minimum-swaps-to-make-sequences-increasing/)
-- [2145. Count the Hidden Sequences](../../2001-2500/2145-count-the-hidden-sequences/)
+- [155. Min Stack](../../0001-0500/0155-min-stack/)
+- [225. Implement Stack using Queues](../../0001-0500/0225-implement-stack-using-queues/)
+- [895. Maximum Frequency Stack](../../0501-1000/0895-maximum-frequency-stack/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/validate-stack-sequences/)

@@ -147,8 +147,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [1520. Maximum Number of Non-Overlapping Substrings](../../1501-2000/1520-maximum-number-of-non-overlapping-substrings/)
-- [3557. Find Maximum Number of Non Intersecting Substrings](../../3501-4000/3557-find-maximum-number-of-non-intersecting-substrings/)
 - [1546. Maximum Number of Non-Overlapping Subarrays With Sum Equals Target](../../1501-2000/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target/)
+- [3557. Find Maximum Number of Non Intersecting Substrings](../../3501-4000/3557-find-maximum-number-of-non-intersecting-substrings/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/)

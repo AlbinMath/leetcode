@@ -1475,6 +1475,12 @@
     "slug": "count-residue-prefixes",
     "difficulty": "Easy"
   },
+  "count-k-products-in-range": {
+    "id": 4129,
+    "title": "Count K-Products in Range",
+    "slug": "count-k-products-in-range",
+    "difficulty": "Hard"
+  },
   "minimum-operations-to-sort-a-permutation": {
     "id": 3942,
     "title": "Minimum Operations to Sort a Permutation",

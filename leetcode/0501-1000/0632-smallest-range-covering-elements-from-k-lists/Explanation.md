@@ -117,9 +117,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [347. Top K Frequent Elements](../../0001-0500/0347-top-k-frequent-elements/)
-- [658. Find K Closest Elements](../../0501-1000/0658-find-k-closest-elements/)
-- [2261. K Divisible Elements Subarrays](../../2001-2500/2261-k-divisible-elements-subarrays/)
+- [908. Smallest Range I](../../0501-1000/0908-smallest-range-i/)
+- [910. Smallest Range II](../../0501-1000/0910-smallest-range-ii/)
+- [2146. K Highest Ranked Items Within a Price Range](../../2001-2500/2146-k-highest-ranked-items-within-a-price-range/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/smallest-range-covering-elements-from-k-lists/)
