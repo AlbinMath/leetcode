@@ -280,7 +280,7 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 ## Related Problems
 - [3761. Minimum Absolute Distance Between Mirror Pairs](../../3501-4000/3761-minimum-absolute-distance-between-mirror-pairs/)
 - [3783. Mirror Distance of an Integer](../../3501-4000/3783-mirror-distance-of-an-integer/)
-- [858. Mirror Reflection](../../0501-1000/0858-mirror-reflection/)
+- [72. Edit Distance](../../0001-0500/0072-edit-distance/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/mirror-frequency-distance/)

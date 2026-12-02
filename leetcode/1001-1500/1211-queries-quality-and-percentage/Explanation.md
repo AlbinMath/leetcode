@@ -156,8 +156,8 @@ By utilizing **Database / SQL**, each element is processed efficiently, ensuring
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1620. Coordinate With Maximum Network Quality](../../1501-2000/1620-coordinate-with-maximum-network-quality/)
-- [2065. Maximum Path Quality of a Graph](../../2001-2500/2065-maximum-path-quality-of-a-graph/)
+- [1633. Percentage of Users Attended a Contest](../../1501-2000/1633-percentage-of-users-attended-a-contest/)
+- [2278. Percentage of Letter in String](../../2001-2500/2278-percentage-of-letter-in-string/)
 - [985. Sum of Even Numbers After Queries](../../0501-1000/0985-sum-of-even-numbers-after-queries/)
 
 ## LeetCode

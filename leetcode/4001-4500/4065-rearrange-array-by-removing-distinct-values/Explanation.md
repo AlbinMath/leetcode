@@ -193,9 +193,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [2053. Kth Distinct String in an Array](../../2001-2500/2053-kth-distinct-string-in-an-array/)
-- [2521. Distinct Prime Factors of Product of Array](../../2501-3000/2521-distinct-prime-factors-of-product-of-array/)
-- [2670. Find the Distinct Difference Array](../../2501-3000/2670-find-the-distinct-difference-array/)
+- [1471. The k Strongest Values in an Array](../../1001-1500/1471-the-k-strongest-values-in-an-array/)
+- [2711. Difference of Number of Distinct Values on Diagonals](../../2501-3000/2711-difference-of-number-of-distinct-values-on-diagonals/)
+- [3117. Minimum Sum of Values by Dividing Array](../../3001-3500/3117-minimum-sum-of-values-by-dividing-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/rearrange-array-by-removing-distinct-values/)

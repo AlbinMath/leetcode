@@ -72,7 +72,7 @@ A collection of **412** solved LeetCode problems in the range **0001-0500**.
 | 64 | [Minimum Path Sum](./0064-minimum-path-sum/) | Medium | [Two Pointers](../../patterns/two-pointers.md) | JavaScript, Python | [Explanation](./0064-minimum-path-sum/Explanation.md) |
 | 65 | [Valid Number](./0065-valid-number/) | Hard | [Array / General](../../patterns/array-general.md) | Python | [Explanation](./0065-valid-number/Explanation.md) |
 | 66 | [Plus One](./0066-plus-one/) | Easy | [Stack & Queue](../../patterns/stack-queue.md) | Python | [Explanation](./0066-plus-one/Explanation.md) |
-| 67 | [Add Binary](./0067-add-binary/) | Easy | [Binary Search](../../patterns/binary-search.md) | Python | [Explanation](./0067-add-binary/Explanation.md) |
+| 67 | [Add Binary](./0067-add-binary/) | Medium | [Binary Search](../../patterns/binary-search.md) | Python | [Explanation](./0067-add-binary/Explanation.md) |
 | 68 | [Text Justification](./0068-text-justification/) | Hard | [Heap](../../patterns/heap.md) | Python | [Explanation](./0068-text-justification/Explanation.md) |
 | 69 | [Sqrt(x)](./0069-sqrtx/) | Easy | [Two Pointers](../../patterns/two-pointers.md) | Python | [Explanation](./0069-sqrtx/Explanation.md) |
 | 70 | [Climbing Stairs](./0070-climbing-stairs/) | Easy | [Array / General](../../patterns/array-general.md) | JavaScript, Python | [Explanation](./0070-climbing-stairs/Explanation.md) |

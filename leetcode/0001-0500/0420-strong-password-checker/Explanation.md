@@ -146,7 +146,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2299. Strong Password Checker II](../../2001-2500/2299-strong-password-checker-ii/)
-- [1051. Height Checker](../../1001-1500/1051-height-checker/)
+- [3941. Password Strength](../../3501-4000/3941-password-strength/)
 - [2932. Maximum Strong Pair XOR I](../../2501-3000/2932-maximum-strong-pair-xor-i/)
 
 ## LeetCode

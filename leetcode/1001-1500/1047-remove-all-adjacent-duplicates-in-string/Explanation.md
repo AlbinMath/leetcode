@@ -102,8 +102,8 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 
 ## Related Problems
 - [1209. Remove All Adjacent Duplicates in String II](../../1001-1500/1209-remove-all-adjacent-duplicates-in-string-ii/)
-- [26. Remove Duplicates from Sorted Array](../../0001-0500/0026-remove-duplicates-from-sorted-array/)
-- [80. Remove Duplicates from Sorted Array II](../../0001-0500/0080-remove-duplicates-from-sorted-array-ii/)
+- [777. Swap Adjacent in LR String](../../0501-1000/0777-swap-adjacent-in-lr-string/)
+- [2957. Remove Adjacent Almost-Equal Characters](../../2501-3000/2957-remove-adjacent-almost-equal-characters/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/)

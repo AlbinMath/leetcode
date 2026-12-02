@@ -145,9 +145,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
-- [3083. Existence of a Substring in a String and Its Reverse](../../3001-3500/3083-existence-of-a-substring-in-a-string-and-its-reverse/)
-- [3532. Path Existence Queries in a Graph I](../../3501-4000/3532-path-existence-queries-in-a-graph-i/)
-- [3534. Path Existence Queries in a Graph II](../../3501-4000/3534-path-existence-queries-in-a-graph-ii/)
+- [58. Length of Last Word](../../0001-0500/0058-length-of-last-word/)
+- [646. Maximum Length of Pair Chain](../../0501-1000/0646-maximum-length-of-pair-chain/)
+- [718. Maximum Length of Repeated Subarray](../../0501-1000/0718-maximum-length-of-repeated-subarray/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/checking-existence-of-edge-length-limited-paths/)

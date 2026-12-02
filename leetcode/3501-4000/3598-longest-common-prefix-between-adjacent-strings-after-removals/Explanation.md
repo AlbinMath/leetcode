@@ -185,8 +185,8 @@ By utilizing **Prefix Sum**, each element is processed efficiently, ensuring opt
 
 ## Related Problems
 - [3485. Longest Common Prefix of K Strings After Removal](../../3001-3500/3485-longest-common-prefix-of-k-strings-after-removal/)
-- [3561. Resulting String After Adjacent Removals](../../3501-4000/3561-resulting-string-after-adjacent-removals/)
-- [3563. Lexicographically Smallest String After Adjacent Removals](../../3501-4000/3563-lexicographically-smallest-string-after-adjacent-removals/)
+- [14. Longest Common Prefix](../../0001-0500/0014-longest-common-prefix/)
+- [3043. Find the Length of the Longest Common Prefix](../../3001-3500/3043-find-the-length-of-the-longest-common-prefix/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/longest-common-prefix-between-adjacent-strings-after-removals/)

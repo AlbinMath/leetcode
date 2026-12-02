@@ -127,9 +127,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [840. Magic Squares In Grid](../../0501-1000/0840-magic-squares-in-grid/)
-- [1001. Grid Illumination](../../1001-1500/1001-grid-illumination/)
-- [1260. Shift 2D Grid](../../1001-1500/1260-shift-2d-grid/)
+- [30. Substring with Concatenation of All Words](../../0001-0500/0030-substring-with-concatenation-of-all-words/)
+- [432. All O`one Data Structure](../../0001-0500/0432-all-oone-data-structure/)
+- [438. Find All Anagrams in a String](../../0001-0500/0438-find-all-anagrams-in-a-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/execution-of-all-suffix-instructions-staying-in-a-grid/)

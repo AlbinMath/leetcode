@@ -384,8 +384,8 @@ By utilizing **Trie**, each element is processed efficiently, ensuring optimal p
 
 ## Related Problems
 - [208. Implement Trie (Prefix Tree)](../../0001-0500/0208-implement-trie-prefix-tree/)
-- [924. Minimize Malware Spread](../../0501-1000/0924-minimize-malware-spread/)
-- [928. Minimize Malware Spread II](../../0501-1000/0928-minimize-malware-spread-ii/)
+- [775. Global and Local Inversions](../../0501-1000/0775-global-and-local-inversions/)
+- [3193. Count the Number of Inversions](../../3001-3500/3193-count-the-number-of-inversions/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimize-inversions-in-a-prefix-tree/)

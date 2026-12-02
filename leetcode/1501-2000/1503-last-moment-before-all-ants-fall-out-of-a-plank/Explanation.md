@@ -120,8 +120,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [2124. Check if All A's Appears Before All B's](../../2001-2500/2124-check-if-all-as-appears-before-all-bs/)
-- [2412. Minimum Money Required Before Transactions](../../2001-2500/2412-minimum-money-required-before-transactions/)
 - [576. Out of Boundary Paths](../../0501-1000/0576-out-of-boundary-paths/)
+- [2032. Two Out of Three](../../2001-2500/2032-two-out-of-three/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/last-moment-before-all-ants-fall-out-of-a-plank/)

@@ -118,9 +118,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
-- [3418. Maximum Amount of Money Robot Can Earn](../../3001-3500/3418-maximum-amount-of-money-robot-can-earn/)
 - [1423. Maximum Points You Can Obtain from Cards](../../1001-1500/1423-maximum-points-you-can-obtain-from-cards/)
-- [2585. Number of Ways to Earn Points](../../2501-3000/2585-number-of-ways-to-earn-points/)
+- [3418. Maximum Amount of Money Robot Can Earn](../../3001-3500/3418-maximum-amount-of-money-robot-can-earn/)
+- [1610. Maximum Number of Visible Points](../../1501-2000/1610-maximum-number-of-visible-points/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-points-tourist-can-earn/)

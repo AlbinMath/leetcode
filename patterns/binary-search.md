@@ -9,7 +9,6 @@ A collection of LeetCode problems solved using **Binary Search** pattern techniq
 | # | Problem | Language | Time | Space | Explanation |
 |---|---|---|---|---|---|
 | 35 | [Search Insert Position](../leetcode/0001-0500/0035-search-insert-position/) | JavaScript, Python | O(log n) | O(1) | [Explanation](../leetcode/0001-0500/0035-search-insert-position/Explanation.md) |
-| 67 | [Add Binary](../leetcode/0001-0500/0067-add-binary/) | Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0067-add-binary/Explanation.md) |
 | 94 | [Binary Tree Inorder Traversal](../leetcode/0001-0500/0094-binary-tree-inorder-traversal/) | JavaScript, PHP | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0094-binary-tree-inorder-traversal/Explanation.md) |
 | 100 | [Same Tree](../leetcode/0001-0500/0100-same-tree/) | PHP | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0100-same-tree/Explanation.md) |
 | 101 | [Symmetric Tree](../leetcode/0001-0500/0101-symmetric-tree/) | JavaScript, PHP | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0101-symmetric-tree/Explanation.md) |
@@ -71,6 +70,7 @@ A collection of LeetCode problems solved using **Binary Search** pattern techniq
 | 34 | [Find First and Last Position of Element in Sorted Array](../leetcode/0001-0500/0034-find-first-and-last-position-of-element-in-sorted-array/) | JavaScript, Python | O(log n) | O(1) | [Explanation](../leetcode/0001-0500/0034-find-first-and-last-position-of-element-in-sorted-array/Explanation.md) |
 | 62 | [Unique Paths](../leetcode/0001-0500/0062-unique-paths/) | JavaScript, Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0062-unique-paths/Explanation.md) |
 | 63 | [Unique Paths II](../leetcode/0001-0500/0063-unique-paths-ii/) | Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0063-unique-paths-ii/Explanation.md) |
+| 67 | [Add Binary](../leetcode/0001-0500/0067-add-binary/) | Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0067-add-binary/Explanation.md) |
 | 81 | [Search in Rotated Sorted Array II](../leetcode/0001-0500/0081-search-in-rotated-sorted-array-ii/) | PHP | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0081-search-in-rotated-sorted-array-ii/Explanation.md) |
 | 95 | [Unique Binary Search Trees II](../leetcode/0001-0500/0095-unique-binary-search-trees-ii/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0095-unique-binary-search-trees-ii/Explanation.md) |
 | 96 | [Unique Binary Search Trees](../leetcode/0001-0500/0096-unique-binary-search-trees/) | JavaScript | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0096-unique-binary-search-trees/Explanation.md) |

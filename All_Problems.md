@@ -9,8 +9,8 @@ Each problem includes its **problem number, title, difficulty, algorithmic patte
 ### Statistics
 
 - **Total Solved:** 3328+
-- **Easy:** 845+
-- **Medium:** 1687+
+- **Easy:** 844+
+- **Medium:** 1688+
 - **Hard:** 796+
 
 ### Browse by Difficulty
@@ -123,7 +123,7 @@ Each problem includes its **problem number, title, difficulty, algorithmic patte
 | 64 | [Minimum Path Sum](leetcode/0001-0500/0064-minimum-path-sum/) | Medium | [Two Pointers](patterns/two-pointers.md) | JavaScript, Python | Two Pointer Convergence & Scanning | O(n) | O(1) | [Code](leetcode/0001-0500/0064-minimum-path-sum/) | [Explanation](leetcode/0001-0500/0064-minimum-path-sum/Explanation.md) |
 | 65 | [Valid Number](leetcode/0001-0500/0065-valid-number/) | Hard | [Array / General](patterns/array-general.md) | Python | In-Place Array Traversal & Index Mapping | O(n) | O(1) | [Code](leetcode/0001-0500/0065-valid-number/) | [Explanation](leetcode/0001-0500/0065-valid-number/Explanation.md) |
 | 66 | [Plus One](leetcode/0001-0500/0066-plus-one/) | Easy | [Stack & Queue](patterns/stack-queue.md) | Python | Stack Push / Pop Parsing | O(n) | O(n) | [Code](leetcode/0001-0500/0066-plus-one/) | [Explanation](leetcode/0001-0500/0066-plus-one/Explanation.md) |
-| 67 | [Add Binary](leetcode/0001-0500/0067-add-binary/) | Easy | [Binary Search](patterns/binary-search.md) | Python | Modified Binary Search | O(n) | O(1) | [Code](leetcode/0001-0500/0067-add-binary/) | [Explanation](leetcode/0001-0500/0067-add-binary/Explanation.md) |
+| 67 | [Add Binary](leetcode/0001-0500/0067-add-binary/) | Medium | [Binary Search](patterns/binary-search.md) | Python | Modified Binary Search | O(n) | O(1) | [Code](leetcode/0001-0500/0067-add-binary/) | [Explanation](leetcode/0001-0500/0067-add-binary/Explanation.md) |
 | 68 | [Text Justification](leetcode/0001-0500/0068-text-justification/) | Hard | [Heap](patterns/heap.md) | Python | Min/Max Heap Priority Selection | O(n) | O(n) | [Code](leetcode/0001-0500/0068-text-justification/) | [Explanation](leetcode/0001-0500/0068-text-justification/Explanation.md) |
 | 69 | [Sqrt(x)](leetcode/0001-0500/0069-sqrtx/) | Easy | [Two Pointers](patterns/two-pointers.md) | Python | Two Pointer Convergence & Scanning | O(n) | O(1) | [Code](leetcode/0001-0500/0069-sqrtx/) | [Explanation](leetcode/0001-0500/0069-sqrtx/Explanation.md) |
 | 70 | [Climbing Stairs](leetcode/0001-0500/0070-climbing-stairs/) | Easy | [Array / General](patterns/array-general.md) | JavaScript, Python | In-Place Array Traversal & Index Mapping | O(n) | O(1) | [Code](leetcode/0001-0500/0070-climbing-stairs/) | [Explanation](leetcode/0001-0500/0070-climbing-stairs/Explanation.md) |

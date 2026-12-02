@@ -101,9 +101,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [287. Find the Duplicate Number](../../0001-0500/0287-find-the-duplicate-number/)
 - [1284. Minimum Number of Flips to Convert Binary Matrix to Zero Matrix](../../1001-1500/1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix/)
-- [1295. Find Numbers with Even Number of Digits](../../1001-1500/1295-find-numbers-with-even-number-of-digits/)
+- [1304. Find N Unique Integers Sum up to Zero](../../1001-1500/1304-find-n-unique-integers-sum-up-to-zero/)
+- [1342. Number of Steps to Reduce a Number to Zero](../../1001-1500/1342-number-of-steps-to-reduce-a-number-to-zero/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-closest-number-to-zero/)

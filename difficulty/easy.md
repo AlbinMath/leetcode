@@ -18,7 +18,6 @@ A collection of LeetCode **Easy** difficulty problems solved with step-by-step e
 | 35 | [Search Insert Position](../leetcode/0001-0500/0035-search-insert-position/) | Binary Search | JavaScript, Python | O(log n) | O(1) | [Explanation](../leetcode/0001-0500/0035-search-insert-position/Explanation.md) |
 | 58 | [Length of Last Word](../leetcode/0001-0500/0058-length-of-last-word/) | Hash Map | Python | O(n) | O(n) | [Explanation](../leetcode/0001-0500/0058-length-of-last-word/Explanation.md) |
 | 66 | [Plus One](../leetcode/0001-0500/0066-plus-one/) | Stack & Queue | Python | O(n) | O(n) | [Explanation](../leetcode/0001-0500/0066-plus-one/Explanation.md) |
-| 67 | [Add Binary](../leetcode/0001-0500/0067-add-binary/) | Binary Search | Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0067-add-binary/Explanation.md) |
 | 69 | [Sqrt(x)](../leetcode/0001-0500/0069-sqrtx/) | Two Pointers | Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0069-sqrtx/Explanation.md) |
 | 70 | [Climbing Stairs](../leetcode/0001-0500/0070-climbing-stairs/) | Array / General | JavaScript, Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0070-climbing-stairs/Explanation.md) |
 | 83 | [Remove Duplicates from Sorted List](../leetcode/0001-0500/0083-remove-duplicates-from-sorted-list/) | Two Pointers | PHP, Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0083-remove-duplicates-from-sorted-list/Explanation.md) |

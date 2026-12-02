@@ -63,7 +63,7 @@ A collection of LeetCode problems implemented in **Python** with detailed comple
 | 64 | [Minimum Path Sum](../leetcode/0001-0500/0064-minimum-path-sum/) | Medium | Two Pointers | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0064-minimum-path-sum/Explanation.md) |
 | 65 | [Valid Number](../leetcode/0001-0500/0065-valid-number/) | Hard | Array / General | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0065-valid-number/Explanation.md) |
 | 66 | [Plus One](../leetcode/0001-0500/0066-plus-one/) | Easy | Stack & Queue | O(n) | O(n) | [Explanation](../leetcode/0001-0500/0066-plus-one/Explanation.md) |
-| 67 | [Add Binary](../leetcode/0001-0500/0067-add-binary/) | Easy | Binary Search | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0067-add-binary/Explanation.md) |
+| 67 | [Add Binary](../leetcode/0001-0500/0067-add-binary/) | Medium | Binary Search | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0067-add-binary/Explanation.md) |
 | 68 | [Text Justification](../leetcode/0001-0500/0068-text-justification/) | Hard | Heap | O(n) | O(n) | [Explanation](../leetcode/0001-0500/0068-text-justification/Explanation.md) |
 | 69 | [Sqrt(x)](../leetcode/0001-0500/0069-sqrtx/) | Easy | Two Pointers | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0069-sqrtx/Explanation.md) |
 | 70 | [Climbing Stairs](../leetcode/0001-0500/0070-climbing-stairs/) | Easy | Array / General | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0070-climbing-stairs/Explanation.md) |

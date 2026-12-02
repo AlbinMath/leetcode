@@ -15,7 +15,7 @@ A curated selection of LeetCode problems solved using the **Modified Binary Sear
 | 35 | [Search Insert Position](../leetcode/0001-0500/0035-search-insert-position/) | Easy | Binary Search | O(log n) | O(1) | [Explanation](../leetcode/0001-0500/0035-search-insert-position/Explanation.md) |
 | 62 | [Unique Paths](../leetcode/0001-0500/0062-unique-paths/) | Medium | Binary Search | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0062-unique-paths/Explanation.md) |
 | 63 | [Unique Paths II](../leetcode/0001-0500/0063-unique-paths-ii/) | Medium | Binary Search | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0063-unique-paths-ii/Explanation.md) |
-| 67 | [Add Binary](../leetcode/0001-0500/0067-add-binary/) | Easy | Binary Search | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0067-add-binary/Explanation.md) |
+| 67 | [Add Binary](../leetcode/0001-0500/0067-add-binary/) | Medium | Binary Search | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0067-add-binary/Explanation.md) |
 | 81 | [Search in Rotated Sorted Array II](../leetcode/0001-0500/0081-search-in-rotated-sorted-array-ii/) | Medium | Binary Search | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0081-search-in-rotated-sorted-array-ii/Explanation.md) |
 | 94 | [Binary Tree Inorder Traversal](../leetcode/0001-0500/0094-binary-tree-inorder-traversal/) | Easy | Binary Search | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0094-binary-tree-inorder-traversal/Explanation.md) |
 | 95 | [Unique Binary Search Trees II](../leetcode/0001-0500/0095-unique-binary-search-trees-ii/) | Medium | Binary Search | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0095-unique-binary-search-trees-ii/Explanation.md) |

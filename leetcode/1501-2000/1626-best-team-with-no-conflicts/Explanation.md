@@ -128,9 +128,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
+- [1125. Smallest Sufficient Team](../../1001-1500/1125-smallest-sufficient-team/)
+- [1383. Maximum Performance of a Team](../../1001-1500/1383-maximum-performance-of-a-team/)
 - [363. Max Sum of Rectangle No Larger Than K](../../0001-0500/0363-max-sum-of-rectangle-no-larger-than-k/)
-- [1042. Flower Planting With No Adjacent](../../1001-1500/1042-flower-planting-with-no-adjacent/)
-- [1276. Number of Burgers with No Waste of Ingredients](../../1001-1500/1276-number-of-burgers-with-no-waste-of-ingredients/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/best-team-with-no-conflicts/)

@@ -46,6 +46,7 @@ A collection of LeetCode **Medium** difficulty problems solved with step-by-step
 | 62 | [Unique Paths](../leetcode/0001-0500/0062-unique-paths/) | Binary Search | JavaScript, Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0062-unique-paths/Explanation.md) |
 | 63 | [Unique Paths II](../leetcode/0001-0500/0063-unique-paths-ii/) | Binary Search | Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0063-unique-paths-ii/Explanation.md) |
 | 64 | [Minimum Path Sum](../leetcode/0001-0500/0064-minimum-path-sum/) | Two Pointers | JavaScript, Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0064-minimum-path-sum/Explanation.md) |
+| 67 | [Add Binary](../leetcode/0001-0500/0067-add-binary/) | Binary Search | Python | O(n) | O(1) | [Explanation](../leetcode/0001-0500/0067-add-binary/Explanation.md) |
 | 71 | [Simplify Path](../leetcode/0001-0500/0071-simplify-path/) | Stack & Queue | Python | O(n) | O(n) | [Explanation](../leetcode/0001-0500/0071-simplify-path/Explanation.md) |
 | 72 | [Edit Distance](../leetcode/0001-0500/0072-edit-distance/) | Dynamic Programming | JavaScript, Python | O(n) | O(n) | [Explanation](../leetcode/0001-0500/0072-edit-distance/Explanation.md) |
 | 73 | [Set Matrix Zeroes](../leetcode/0001-0500/0073-set-matrix-zeroes/) | Stack & Queue | JavaScript | O(n) | O(n) | [Explanation](../leetcode/0001-0500/0073-set-matrix-zeroes/Explanation.md) |

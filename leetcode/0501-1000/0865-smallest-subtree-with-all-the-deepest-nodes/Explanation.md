@@ -128,8 +128,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2003. Smallest Missing Genetic Value in Each Subtree](../../2001-2500/2003-smallest-missing-genetic-value-in-each-subtree/)
+- [2265. Count Nodes Equal to Average of Subtree](../../2001-2500/2265-count-nodes-equal-to-average-of-subtree/)
 - [3370. Smallest Number With All Set Bits](../../3001-3500/3370-smallest-number-with-all-set-bits/)
-- [3790. Smallest All-Ones Multiple](../../3501-4000/3790-smallest-all-ones-multiple/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/smallest-subtree-with-all-the-deepest-nodes/)

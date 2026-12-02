@@ -101,8 +101,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [1449. Form Largest Integer With Digits That Add up to Target](../../1001-1500/1449-form-largest-integer-with-digits-that-add-up-to-target/)
-- [357. Count Numbers with Unique Digits](../../0001-0500/0357-count-numbers-with-unique-digits/)
-- [402. Remove K Digits](../../0001-0500/0402-remove-k-digits/)
+- [2. Add Two Numbers](../../0001-0500/0002-add-two-numbers/)
+- [67. Add Binary](../../0001-0500/0067-add-binary/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/add-digits/)
