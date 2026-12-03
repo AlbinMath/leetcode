@@ -125,8 +125,8 @@ By utilizing **Database / SQL**, each element is processed efficiently, ensuring
 
 ## Related Problems
 - [1287. Element Appearing More Than 25% In Sorted Array](../../1001-1500/1287-element-appearing-more-than-25-in-sorted-array/)
-- [627. Swap Sex of Employees](../../0501-1000/0627-swap-sex-of-employees/)
-- [1075. Project Employees I](../../1001-1500/1075-project-employees-i/)
+- [1263. Minimum Moves to Move a Box to Their Target Location](../../1001-1500/1263-minimum-moves-to-move-a-box-to-their-target-location/)
+- [2545. Sort the Students by Their Kth Score](../../2501-3000/2545-sort-the-students-by-their-kth-score/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/employees-earning-more-than-their-managers/)

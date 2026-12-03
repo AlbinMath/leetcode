@@ -98,7 +98,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [3149. Find the Minimum Cost Array Permutation](../../3001-3500/3149-find-the-minimum-cost-array-permutation/)
 - [3469. Find Minimum Cost to Remove Array Elements](../../3001-3500/3469-find-minimum-cost-to-remove-array-elements/)
-- [153. Find Minimum in Rotated Sorted Array](../../0001-0500/0153-find-minimum-in-rotated-sorted-array/)
+- [857. Minimum Cost to Hire K Workers](../../0501-1000/0857-minimum-cost-to-hire-k-workers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-minimum-log-transportation-cost/)

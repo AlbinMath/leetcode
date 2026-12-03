@@ -144,9 +144,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [676. Implement Magic Dictionary](../../0501-1000/0676-implement-magic-dictionary/)
-- [1895. Largest Magic Square](../../1501-2000/1895-largest-magic-square/)
-- [2171. Removing Minimum Number of Magic Beans](../../2001-2500/2171-removing-minimum-number-of-magic-beans/)
+- [1001. Grid Illumination](../../1001-1500/1001-grid-illumination/)
+- [1260. Shift 2D Grid](../../1001-1500/1260-shift-2d-grid/)
+- [1293. Shortest Path in a Grid with Obstacles Elimination](../../1001-1500/1293-shortest-path-in-a-grid-with-obstacles-elimination/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/magic-squares-in-grid/)

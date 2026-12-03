@@ -122,8 +122,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [2982. Find Longest Special Substring That Occurs Thrice II](../../2501-3000/2982-find-longest-special-substring-that-occurs-thrice-ii/)
-- [3456. Find Special Substring of Length K](../../3001-3500/3456-find-special-substring-of-length-k/)
 - [1371. Find the Longest Substring Containing Vowels in Even Counts](../../1001-1500/1371-find-the-longest-substring-containing-vowels-in-even-counts/)
+- [1542. Find Longest Awesome Substring](../../1501-2000/1542-find-longest-awesome-substring/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-longest-special-substring-that-occurs-thrice-i/)

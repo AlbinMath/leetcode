@@ -122,8 +122,8 @@ By utilizing **Monotonic Stack**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [2288. Apply Discount to Prices](../../2001-2500/2288-apply-discount-to-prices/)
-- [761. Special Binary String](../../0501-1000/0761-special-binary-string/)
-- [893. Groups of Special-Equivalent Strings](../../0501-1000/0893-groups-of-special-equivalent-strings/)
+- [1357. Apply Discount Every n Orders](../../1001-1500/1357-apply-discount-every-n-orders/)
+- [2144. Minimum Cost of Buying Candies With Discount](../../2001-2500/2144-minimum-cost-of-buying-candies-with-discount/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/)

@@ -127,9 +127,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1451. Rearrange Words in a Sentence](../../1001-1500/1451-rearrange-words-in-a-sentence/)
-- [1455. Check If a Word Occurs As a Prefix of Any Word in a Sentence](../../1001-1500/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/)
-- [1813. Sentence Similarity III](../../1501-2000/1813-sentence-similarity-iii/)
+- [457. Circular Array Loop](../../0001-0500/0457-circular-array-loop/)
+- [622. Design Circular Queue](../../0501-1000/0622-design-circular-queue/)
+- [641. Design Circular Deque](../../0501-1000/0641-design-circular-deque/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/circular-sentence/)

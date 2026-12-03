@@ -181,9 +181,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2925. Maximum Score After Applying Operations on a Tree](../../2501-3000/2925-maximum-score-after-applying-operations-on-a-tree/)
 - [2856. Minimum Array Length After Pair Removals](../../2501-3000/2856-minimum-array-length-after-pair-removals/)
 - [3746. Minimum String Length After Balanced Removals](../../3501-4000/3746-minimum-string-length-after-balanced-removals/)
-- [2925. Maximum Score After Applying Operations on a Tree](../../2501-3000/2925-maximum-score-after-applying-operations-on-a-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-score-after-removals-on-a-tree/)

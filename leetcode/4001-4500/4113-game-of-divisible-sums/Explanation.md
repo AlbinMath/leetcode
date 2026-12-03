@@ -158,9 +158,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
+- [3984. Divisible Game](../../3501-4000/3984-divisible-game/)
 - [974. Subarray Sums Divisible by K](../../0501-1000/0974-subarray-sums-divisible-by-k/)
 - [2894. Divisible and Non-divisible Sums Difference](../../2501-3000/2894-divisible-and-non-divisible-sums-difference/)
-- [3984. Divisible Game](../../3501-4000/3984-divisible-game/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/game-of-divisible-sums/)

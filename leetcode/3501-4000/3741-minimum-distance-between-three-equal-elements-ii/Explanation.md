@@ -116,8 +116,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [3740. Minimum Distance Between Three Equal Elements I](../../3501-4000/3740-minimum-distance-between-three-equal-elements-i/)
-- [453. Minimum Moves to Equal Array Elements](../../0001-0500/0453-minimum-moves-to-equal-array-elements/)
-- [462. Minimum Moves to Equal Array Elements II](../../0001-0500/0462-minimum-moves-to-equal-array-elements-ii/)
+- [783. Minimum Distance Between BST Nodes](../../0501-1000/0783-minimum-distance-between-bst-nodes/)
+- [3761. Minimum Absolute Distance Between Mirror Pairs](../../3501-4000/3761-minimum-absolute-distance-between-mirror-pairs/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-ii/)

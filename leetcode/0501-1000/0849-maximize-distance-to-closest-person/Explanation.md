@@ -117,9 +117,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3464. Maximize the Distance Between Points on a Square](../../3001-3500/3464-maximize-the-distance-between-points-on-a-square/)
 - [3516. Find Closest Person](../../3501-4000/3516-find-closest-person/)
-- [1005. Maximize Sum Of Array After K Negations](../../1001-1500/1005-maximize-sum-of-array-after-k-negations/)
+- [3464. Maximize the Distance Between Points on a Square](../../3001-3500/3464-maximize-the-distance-between-points-on-a-square/)
+- [16. 3Sum Closest](../../0001-0500/0016-3sum-closest/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximize-distance-to-closest-person/)

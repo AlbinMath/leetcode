@@ -100,7 +100,7 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 ## Related Problems
 - [2710. Remove Trailing Zeros From a String](../../2501-3000/2710-remove-trailing-zeros-from-a-string/)
 - [3697. Compute Decimal Representation](../../3501-4000/3697-compute-decimal-representation/)
-- [1089. Duplicate Zeros](../../1001-1500/1089-duplicate-zeros/)
+- [19. Remove Nth Node From End of List](../../0001-0500/0019-remove-nth-node-from-end-of-list/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/remove-zeros-in-decimal-representation/)

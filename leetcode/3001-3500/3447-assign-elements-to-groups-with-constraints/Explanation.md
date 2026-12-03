@@ -124,9 +124,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [455. Assign Cookies](../../0001-0500/0455-assign-cookies/)
-- [2071. Maximum Number of Tasks You Can Assign](../../2001-2500/2071-maximum-number-of-tasks-you-can-assign/)
-- [3558. Number of Ways to Assign Edge Weights I](../../3501-4000/3558-number-of-ways-to-assign-edge-weights-i/)
+- [3380. Maximum Area Rectangle With Point Constraints I](../../3001-3500/3380-maximum-area-rectangle-with-point-constraints-i/)
+- [3382. Maximum Area Rectangle With Point Constraints II](../../3001-3500/3382-maximum-area-rectangle-with-point-constraints-ii/)
+- [203. Remove Linked List Elements](../../0001-0500/0203-remove-linked-list-elements/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/assign-elements-to-groups-with-constraints/)

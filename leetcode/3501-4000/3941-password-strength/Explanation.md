@@ -113,9 +113,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [420. Strong Password Checker](../../0001-0500/0420-strong-password-checker/)
-- [2299. Strong Password Checker II](../../2001-2500/2299-strong-password-checker-ii/)
 - [2281. Sum of Total Strength of Wizards](../../2001-2500/2281-sum-of-total-strength-of-wizards/)
+- [2708. Maximum Strength of a Group](../../2501-3000/2708-maximum-strength-of-a-group/)
+- [3077. Maximum Strength of K Disjoint Subarrays](../../3001-3500/3077-maximum-strength-of-k-disjoint-subarrays/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/password-strength/)

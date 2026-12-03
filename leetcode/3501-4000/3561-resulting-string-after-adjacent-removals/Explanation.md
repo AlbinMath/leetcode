@@ -118,8 +118,8 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 
 ## Related Problems
 - [3563. Lexicographically Smallest String After Adjacent Removals](../../3501-4000/3563-lexicographically-smallest-string-after-adjacent-removals/)
-- [3598. Longest Common Prefix Between Adjacent Strings After Removals](../../3501-4000/3598-longest-common-prefix-between-adjacent-strings-after-removals/)
 - [3746. Minimum String Length After Balanced Removals](../../3501-4000/3746-minimum-string-length-after-balanced-removals/)
+- [3598. Longest Common Prefix Between Adjacent Strings After Removals](../../3501-4000/3598-longest-common-prefix-between-adjacent-strings-after-removals/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/resulting-string-after-adjacent-removals/)

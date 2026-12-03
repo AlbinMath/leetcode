@@ -114,7 +114,7 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 ## Related Problems
 - [1941. Check if All Characters Have Equal Number of Occurrences](../../1501-2000/1941-check-if-all-characters-have-equal-number-of-occurrences/)
 - [1780. Check if Number is a Sum of Powers of Three](../../1501-2000/1780-check-if-number-is-a-sum-of-powers-of-three/)
-- [1784. Check if Binary String Has at Most One Segment of Ones](../../1501-2000/1784-check-if-binary-string-has-at-most-one-segment-of-ones/)
+- [2729. Check if The Number is Fascinating](../../2501-3000/2729-check-if-the-number-is-fascinating/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/check-if-number-has-equal-digit-count-and-digit-value/)

@@ -130,8 +130,8 @@ By utilizing **Heap**, each element is processed efficiently, ensuring optimal p
 
 ## Related Problems
 - [1769. Minimum Number of Operations to Move All Balls to Each Box](../../1501-2000/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/)
-- [4086. Minimum Interval Selection to Cover Target Intervals](../../4001-4500/4086-minimum-interval-selection-to-cover-target-intervals/)
 - [1829. Maximum XOR for Each Query](../../1501-2000/1829-maximum-xor-for-each-query/)
+- [2070. Most Beautiful Item for Each Query](../../2001-2500/2070-most-beautiful-item-for-each-query/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-interval-to-include-each-query/)

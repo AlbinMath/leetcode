@@ -104,9 +104,9 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3133. Minimum Array End](../../3001-3500/3133-minimum-array-end/)
-- [3629. Minimum Jumps to Reach End via Prime Teleportation](../../3501-4000/3629-minimum-jumps-to-reach-end-via-prime-teleportation/)
 - [1301. Number of Paths with Max Score](../../1001-1500/1301-number-of-paths-with-max-score/)
+- [2815. Max Pair Sum in an Array](../../2501-3000/2815-max-pair-sum-in-an-array/)
+- [2966. Divide Array Into Arrays With Max Difference](../../2501-3000/2966-divide-array-into-arrays-with-max-difference/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/reach-end-of-array-with-max-score/)

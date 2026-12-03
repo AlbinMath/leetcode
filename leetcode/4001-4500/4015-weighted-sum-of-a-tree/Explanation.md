@@ -276,9 +276,9 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
-- [3067. Count Pairs of Connectable Servers in a Weighted Tree Network](../../3001-3500/3067-count-pairs-of-connectable-servers-in-a-weighted-tree-network/)
-- [3515. Shortest Path in a Weighted Tree](../../3501-4000/3515-shortest-path-in-a-weighted-tree/)
-- [3585. Find Weighted Median Node in Tree](../../3501-4000/3585-find-weighted-median-node-in-tree/)
+- [124. Binary Tree Maximum Path Sum](../../0001-0500/0124-binary-tree-maximum-path-sum/)
+- [834. Sum of Distances in Tree](../../0501-1000/0834-sum-of-distances-in-tree/)
+- [1038. Binary Search Tree to Greater Sum Tree](../../1001-1500/1038-binary-search-tree-to-greater-sum-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/weighted-sum-of-a-tree/)

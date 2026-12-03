@@ -152,9 +152,9 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [628. Maximum Product of Three Numbers](../../0501-1000/0628-maximum-product-of-three-numbers/)
-- [2455. Average Value of Even Numbers That Are Divisible by Three](../../2001-2500/2455-average-value-of-even-numbers-that-are-divisible-by-three/)
 - [1262. Greatest Sum Divisible by Three](../../1001-1500/1262-greatest-sum-divisible-by-three/)
+- [2455. Average Value of Even Numbers That Are Divisible by Three](../../2001-2500/2455-average-value-of-even-numbers-that-are-divisible-by-three/)
+- [3381. Maximum Subarray Sum With Length Divisible by K](../../3001-3500/3381-maximum-subarray-sum-with-length-divisible-by-k/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-sum-of-three-numbers-divisible-by-three/)

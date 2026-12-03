@@ -101,9 +101,9 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
-- [483. Smallest Good Base](../../0001-0500/0483-smallest-good-base/)
-- [504. Base 7](../../0501-1000/0504-base-7/)
-- [1009. Complement of Base 10 Integer](../../1001-1500/1009-complement-of-base-10-integer/)
+- [650. 2 Keys Keyboard](../../0501-1000/0650-2-keys-keyboard/)
+- [717. 1-bit and 2-bit Characters](../../0501-1000/0717-1-bit-and-2-bit-characters/)
+- [869. Reordered Power of 2](../../0501-1000/0869-reordered-power-of-2/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/convert-to-base-2/)

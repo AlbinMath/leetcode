@@ -103,9 +103,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [801. Minimum Swaps To Make Sequences Increasing](../../0501-1000/0801-minimum-swaps-to-make-sequences-increasing/)
-- [946. Validate Stack Sequences](../../0501-1000/0946-validate-stack-sequences/)
-- [2145. Count the Hidden Sequences](../../2001-2500/2145-count-the-hidden-sequences/)
+- [459. Repeated Substring Pattern](../../0001-0500/0459-repeated-substring-pattern/)
+- [686. Repeated String Match](../../0501-1000/0686-repeated-string-match/)
+- [718. Maximum Length of Repeated Subarray](../../0501-1000/0718-maximum-length-of-repeated-subarray/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/repeated-dna-sequences/)
