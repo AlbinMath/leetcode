@@ -104,9 +104,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [221. Maximal Square](../../0001-0500/0221-maximal-square/)
-- [367. Valid Perfect Square](../../0001-0500/0367-valid-perfect-square/)
-- [473. Matchsticks to Square](../../0001-0500/0473-matchsticks-to-square/)
+- [1324. Print Words Vertically](../../1001-1500/1324-print-words-vertically/)
+- [519. Random Flip Matrix](../../0501-1000/0519-random-flip-matrix/)
+- [926. Flip String to Monotone Increasing](../../0501-1000/0926-flip-string-to-monotone-increasing/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/flip-square-submatrix-vertically/)

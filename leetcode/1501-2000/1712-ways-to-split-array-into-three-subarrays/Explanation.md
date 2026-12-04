@@ -125,7 +125,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [2871. Split Array Into Maximum Number of Subarrays](../../2501-3000/2871-split-array-into-maximum-number-of-subarrays/)
 - [2270. Number of Ways to Split Array](../../2001-2500/2270-number-of-ways-to-split-array/)
-- [659. Split Array into Consecutive Subsequences](../../0501-1000/0659-split-array-into-consecutive-subsequences/)
+- [1013. Partition Array Into Three Parts With Equal Sum](../../1001-1500/1013-partition-array-into-three-parts-with-equal-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/ways-to-split-array-into-three-subarrays/)

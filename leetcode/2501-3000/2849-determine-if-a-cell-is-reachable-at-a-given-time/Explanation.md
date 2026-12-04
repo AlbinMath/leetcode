@@ -107,7 +107,7 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [2543. Check if Point Is Reachable](../../2501-3000/2543-check-if-point-is-reachable/)
 - [3235. Check if the Rectangle Corner Is Reachable](../../3001-3500/3235-check-if-the-rectangle-corner-is-reachable/)
-- [1657. Determine if Two Strings Are Close](../../1501-2000/1657-determine-if-two-strings-are-close/)
+- [949. Largest Time for Given Digits](../../0501-1000/0949-largest-time-for-given-digits/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/determine-if-a-cell-is-reachable-at-a-given-time/)

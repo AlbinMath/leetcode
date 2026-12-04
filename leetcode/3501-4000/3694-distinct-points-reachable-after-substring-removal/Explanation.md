@@ -120,9 +120,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2920. Maximum Points After Collecting Coins From All Nodes](../../2501-3000/2920-maximum-points-after-collecting-coins-from-all-nodes/)
-- [3207. Maximum Points After Enemy Battles](../../3001-3500/3207-maximum-points-after-enemy-battles/)
-- [3767. Maximize Points After Choosing K Tasks](../../3501-4000/3767-maximize-points-after-choosing-k-tasks/)
+- [1946. Largest Number After Mutating Substring](../../1501-2000/1946-largest-number-after-mutating-substring/)
+- [2163. Minimum Difference in Sums After Removal of Elements](../../2001-2500/2163-minimum-difference-in-sums-after-removal-of-elements/)
+- [2301. Match Substring After Replacement](../../2001-2500/2301-match-substring-after-replacement/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/distinct-points-reachable-after-substring-removal/)

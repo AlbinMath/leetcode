@@ -159,9 +159,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3894. Traffic Signal Color](../../3501-4000/3894-traffic-signal-color/)
 - [1900. The Earliest and Latest Rounds Where Players Compete](../../1501-2000/1900-the-earliest-and-latest-rounds-where-players-compete/)
 - [2136. Earliest Possible Day of Full Bloom](../../2001-2500/2136-earliest-possible-day-of-full-bloom/)
+- [3048. Earliest Second to Mark Indices I](../../3001-3500/3048-earliest-second-to-mark-indices-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/earliest-signal-activation-times/)

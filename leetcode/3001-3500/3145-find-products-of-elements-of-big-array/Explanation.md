@@ -178,7 +178,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [2593. Find Score of an Array After Marking All Elements](../../2501-3000/2593-find-score-of-an-array-after-marking-all-elements/)
 - [3469. Find Minimum Cost to Remove Array Elements](../../3001-3500/3469-find-minimum-cost-to-remove-array-elements/)
-- [34. Find First and Last Position of Element in Sorted Array](../../0001-0500/0034-find-first-and-last-position-of-element-in-sorted-array/)
+- [2584. Split the Array to Make Coprime Products](../../2501-3000/2584-split-the-array-to-make-coprime-products/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-products-of-elements-of-big-array/)

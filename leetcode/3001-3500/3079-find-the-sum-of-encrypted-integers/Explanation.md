@@ -106,7 +106,7 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [1304. Find N Unique Integers Sum up to Zero](../../1001-1500/1304-find-n-unique-integers-sum-up-to-zero/)
 - [2177. Find Three Consecutive Integers That Sum to a Given Number](../../2001-2500/2177-find-three-consecutive-integers-that-sum-to-a-given-number/)
-- [371. Sum of Two Integers](../../0001-0500/0371-sum-of-two-integers/)
+- [3210. Find the Encrypted String](../../3001-3500/3210-find-the-encrypted-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-sum-of-encrypted-integers/)

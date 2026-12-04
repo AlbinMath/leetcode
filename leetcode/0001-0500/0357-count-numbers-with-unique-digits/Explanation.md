@@ -98,8 +98,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3519. Count Numbers with Non-Decreasing Digits ](../../3501-4000/3519-count-numbers-with-non-decreasing-digits/)
-- [315. Count of Smaller Numbers After Self](../../0001-0500/0315-count-of-smaller-numbers-after-self/)
 - [1012. Numbers With Repeated Digits](../../1001-1500/1012-numbers-with-repeated-digits/)
+- [1295. Find Numbers with Even Number of Digits](../../1001-1500/1295-find-numbers-with-even-number-of-digits/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-numbers-with-unique-digits/)

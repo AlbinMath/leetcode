@@ -127,9 +127,9 @@ By utilizing **Backtracking**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3361. Shift Distance Between Two Strings](../../3001-3500/3361-shift-distance-between-two-strings/)
-- [4106. Find Mismatched Segments Between Two Strings](../../4001-4500/4106-find-mismatched-segments-between-two-strings/)
 - [1913. Maximum Product Difference Between Two Pairs](../../1501-2000/1913-maximum-product-difference-between-two-pairs/)
+- [3361. Shift Distance Between Two Strings](../../3001-3500/3361-shift-distance-between-two-strings/)
+- [3880. Minimum Absolute Difference Between Two Values](../../3501-4000/3880-minimum-absolute-difference-between-two-values/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/permutation-difference-between-two-strings/)

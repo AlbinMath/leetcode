@@ -122,8 +122,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2915. Length of the Longest Subsequence That Sums to Target](../../2501-3000/2915-length-of-the-longest-subsequence-that-sums-to-target/)
+- [3708. Longest Fibonacci Subarray](../../3501-4000/3708-longest-fibonacci-subarray/)
 - [300. Longest Increasing Subsequence](../../0001-0500/0300-longest-increasing-subsequence/)
-- [516. Longest Palindromic Subsequence](../../0501-1000/0516-longest-palindromic-subsequence/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/length-of-longest-fibonacci-subsequence/)

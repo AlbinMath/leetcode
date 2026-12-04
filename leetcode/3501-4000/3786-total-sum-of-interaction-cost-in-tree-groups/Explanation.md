@@ -154,9 +154,9 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
+- [1595. Minimum Cost to Connect Two Groups of Points](../../1501-2000/1595-minimum-cost-to-connect-two-groups-of-points/)
 - [124. Binary Tree Maximum Path Sum](../../0001-0500/0124-binary-tree-maximum-path-sum/)
 - [834. Sum of Distances in Tree](../../0501-1000/0834-sum-of-distances-in-tree/)
-- [1038. Binary Search Tree to Greater Sum Tree](../../1001-1500/1038-binary-search-tree-to-greater-sum-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/total-sum-of-interaction-cost-in-tree-groups/)

@@ -150,9 +150,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [1171. Remove Zero Sum Consecutive Nodes from Linked List](../../1001-1500/1171-remove-zero-sum-consecutive-nodes-from-linked-list/)
 - [3556. Sum of Largest Prime Substrings](../../3501-4000/3556-sum-of-largest-prime-substrings/)
-- [1090. Largest Values From Labels](../../1001-1500/1090-largest-values-from-labels/)
+- [1171. Remove Zero Sum Consecutive Nodes from Linked List](../../1001-1500/1171-remove-zero-sum-consecutive-nodes-from-linked-list/)
+- [410. Split Array Largest Sum](../../0001-0500/0410-split-array-largest-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/largest-prime-from-consecutive-prime-sum/)

@@ -124,9 +124,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [4099. Minimum Operations to Sort With Locked Indices](../../4001-4500/4099-minimum-operations-to-sort-with-locked-indices/)
 - [328. Odd Even Linked List](../../0001-0500/0328-odd-even-linked-list/)
 - [975. Odd Even Jump](../../0501-1000/0975-odd-even-jump/)
+- [1116. Print Zero Even Odd](../../1001-1500/1116-print-zero-even-odd/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/sort-even-and-odd-indices-independently/)

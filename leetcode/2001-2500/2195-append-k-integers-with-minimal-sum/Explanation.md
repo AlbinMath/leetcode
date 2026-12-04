@@ -109,8 +109,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [363. Max Sum of Rectangle No Larger Than K](../../0001-0500/0363-max-sum-of-rectangle-no-larger-than-k/)
+- [371. Sum of Two Integers](../../0001-0500/0371-sum-of-two-integers/)
 - [560. Subarray Sum Equals K](../../0501-1000/0560-subarray-sum-equals-k/)
-- [698. Partition to K Equal Sum Subsets](../../0501-1000/0698-partition-to-k-equal-sum-subsets/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/append-k-integers-with-minimal-sum/)

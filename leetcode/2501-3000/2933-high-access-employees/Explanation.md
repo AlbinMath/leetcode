@@ -143,9 +143,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
+- [3793. Find Users with High Token Usage](../../3501-4000/3793-find-users-with-high-token-usage/)
 - [181. Employees Earning More Than Their Managers](../../0001-0500/0181-employees-earning-more-than-their-managers/)
 - [627. Swap Sex of Employees](../../0501-1000/0627-swap-sex-of-employees/)
-- [1075. Project Employees I](../../1001-1500/1075-project-employees-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/high-access-employees/)

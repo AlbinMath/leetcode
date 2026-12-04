@@ -188,7 +188,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [2976. Minimum Cost to Convert String I](../../2501-3000/2976-minimum-cost-to-convert-string-i/)
 - [2977. Minimum Cost to Convert String II](../../2501-3000/2977-minimum-cost-to-convert-string-ii/)
-- [3213. Construct String with Minimum Cost](../../3001-3500/3213-construct-string-with-minimum-cost/)
+- [2027. Minimum Moves to Convert String](../../2001-2500/2027-minimum-moves-to-convert-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-cost-to-convert-string-iii/)

@@ -10,7 +10,9 @@ A collection of LeetCode problems solved using **Linked List** pattern technique
 
 ### Medium
 
-*No problems logged yet under this difficulty level.*
+| # | Problem | Language | Time | Space | Explanation |
+|---|---|---|---|---|---|
+| 3447 | [Assign Elements to Groups with Constraints](../leetcode/3001-3500/3447-assign-elements-to-groups-with-constraints/) | Python | O(n) | O(1) | [Explanation](../leetcode/3001-3500/3447-assign-elements-to-groups-with-constraints/Explanation.md) |
 
 ### Hard
 

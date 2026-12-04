@@ -184,9 +184,9 @@ By utilizing **Database / SQL**, each element is processed efficiently, ensuring
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1353. Maximum Number of Events That Can Be Attended](../../1001-1500/1353-maximum-number-of-events-that-can-be-attended/)
-- [1751. Maximum Number of Events That Can Be Attended II](../../1501-2000/1751-maximum-number-of-events-that-can-be-attended-ii/)
 - [1211. Queries Quality and Percentage](../../1001-1500/1211-queries-quality-and-percentage/)
+- [2278. Percentage of Letter in String](../../2001-2500/2278-percentage-of-letter-in-string/)
+- [262. Trips and Users](../../0001-0500/0262-trips-and-users/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/percentage-of-users-attended-a-contest/)

@@ -102,7 +102,7 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 ## Related Problems
 - [2968. Apply Operations to Maximize Frequency Score](../../2501-3000/2968-apply-operations-to-maximize-frequency-score/)
 - [4092. Binary Digit Score](../../4001-4500/4092-binary-digit-score/)
-- [798. Smallest Rotation with Highest Score](../../0501-1000/0798-smallest-rotation-with-highest-score/)
+- [192. Word Frequency](../../0001-0500/0192-word-frequency/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/digit-frequency-score/)

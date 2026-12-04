@@ -120,7 +120,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [1385. Find the Distance Value Between Two Arrays](../../1001-1500/1385-find-the-distance-value-between-two-arrays/)
 - [2657. Find the Prefix Common Array of Two Arrays](../../2501-3000/2657-find-the-prefix-common-array-of-two-arrays/)
-- [1477. Find Two Non-overlapping Sub-arrays Each With Target Sum](../../1001-1500/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/)
+- [4106. Find Mismatched Segments Between Two Strings](../../4001-4500/4106-find-mismatched-segments-between-two-strings/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-common-elements-between-two-arrays/)

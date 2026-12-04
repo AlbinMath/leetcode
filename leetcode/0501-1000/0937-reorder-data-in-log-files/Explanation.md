@@ -117,7 +117,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [1598. Crawler Log Folder](../../1501-2000/1598-crawler-log-folder/)
 - [3560. Find Minimum Log Transportation Cost](../../3501-4000/3560-find-minimum-log-transportation-cost/)
-- [143. Reorder List](../../0001-0500/0143-reorder-list/)
+- [211. Design Add and Search Words Data Structure](../../0001-0500/0211-design-add-and-search-words-data-structure/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/reorder-data-in-log-files/)
