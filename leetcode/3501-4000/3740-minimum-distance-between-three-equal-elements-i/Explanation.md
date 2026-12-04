@@ -120,7 +120,7 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 ## Related Problems
 - [3741. Minimum Distance Between Three Equal Elements II](../../3501-4000/3741-minimum-distance-between-three-equal-elements-ii/)
 - [783. Minimum Distance Between BST Nodes](../../0501-1000/0783-minimum-distance-between-bst-nodes/)
-- [3761. Minimum Absolute Distance Between Mirror Pairs](../../3501-4000/3761-minimum-absolute-distance-between-mirror-pairs/)
+- [1509. Minimum Difference Between Largest and Smallest Value in Three Moves](../../1501-2000/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-distance-between-three-equal-elements-i/)

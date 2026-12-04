@@ -151,9 +151,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [833. Find And Replace in String](../../0501-1000/0833-find-and-replace-in-string/)
-- [1234. Replace the Substring for Balanced String](../../1001-1500/1234-replace-the-substring-for-balanced-string/)
 - [2716. Minimize String Length](../../2501-3000/2716-minimize-string-length/)
+- [4098. Minimize the Maximum Value of GCD-Connected Array](../../4001-4500/4098-minimize-the-maximum-value-of-gcd-connected-array/)
+- [3083. Existence of a Substring in a String and Its Reverse](../../3001-3500/3083-existence-of-a-substring-in-a-string-and-its-reverse/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/replace-question-marks-in-string-to-minimize-its-value/)

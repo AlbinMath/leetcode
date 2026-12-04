@@ -133,8 +133,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2905. Find Indices With Index and Value Difference II](../../2501-3000/2905-find-indices-with-index-and-value-difference-ii/)
-- [2089. Find Target Indices After Sorting Array](../../2001-2500/2089-find-target-indices-after-sorting-array/)
-- [2200. Find All K-Distant Indices in an Array](../../2001-2500/2200-find-all-k-distant-indices-in-an-array/)
+- [389. Find the Difference](../../0001-0500/0389-find-the-difference/)
+- [1509. Minimum Difference Between Largest and Smallest Value in Three Moves](../../1501-2000/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-indices-with-index-and-value-difference-i/)

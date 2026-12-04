@@ -124,9 +124,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [821. Shortest Distance to a Character](../../0501-1000/0821-shortest-distance-to-a-character/)
-- [1848. Minimum Distance to the Target Element](../../1501-2000/1848-minimum-distance-to-the-target-element/)
-- [3243. Shortest Distance After Road Addition Queries I](../../3001-3500/3243-shortest-distance-after-road-addition-queries-i/)
+- [1300. Sum of Mutated Array Closest to Target](../../1001-1500/1300-sum-of-mutated-array-closest-to-target/)
+- [1354. Construct Target Array With Multiple Sums](../../1001-1500/1354-construct-target-array-with-multiple-sums/)
+- [1389. Create Target Array in the Given Order](../../1001-1500/1389-create-target-array-in-the-given-order/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/shortest-distance-to-target-string-in-a-circular-array/)

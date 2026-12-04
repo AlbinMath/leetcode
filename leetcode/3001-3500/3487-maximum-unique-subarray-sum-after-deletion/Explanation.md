@@ -116,7 +116,7 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [2841. Maximum Sum of Almost Unique Subarray](../../2501-3000/2841-maximum-sum-of-almost-unique-subarray/)
 - [1186. Maximum Subarray Sum with One Deletion](../../1001-1500/1186-maximum-subarray-sum-with-one-deletion/)
-- [3962. Maximum Subarray Sum After at Most K Swaps](../../3501-4000/3962-maximum-subarray-sum-after-at-most-k-swaps/)
+- [4072. Maximum Alternating Subarray Sum With One Deletion](../../4001-4500/4072-maximum-alternating-subarray-sum-with-one-deletion/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-unique-subarray-sum-after-deletion/)

@@ -143,7 +143,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [1420. Build Array Where You Can Find The Maximum Exactly K Comparisons](../../1001-1500/1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons/)
 - [2321. Maximum Score Of Spliced Array](../../2001-2500/2321-maximum-score-of-spliced-array/)
-- [2644. Find the Maximum Divisibility Score](../../2501-3000/2644-find-the-maximum-divisibility-score/)
+- [2593. Find Score of an Array After Marking All Elements](../../2501-3000/2593-find-score-of-an-array-after-marking-all-elements/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-maximum-factor-score-of-array/)

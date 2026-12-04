@@ -188,7 +188,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [1312. Minimum Insertion Steps to Make a String Palindrome](../../1001-1500/1312-minimum-insertion-steps-to-make-a-string-palindrome/)
 - [1830. Minimum Number of Operations to Make String Sorted](../../1501-2000/1830-minimum-number-of-operations-to-make-string-sorted/)
-- [2027. Minimum Moves to Convert String](../../2001-2500/2027-minimum-moves-to-convert-string/)
+- [2059. Minimum Operations to Convert Number](../../2001-2500/2059-minimum-operations-to-convert-number/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-steps-to-convert-string-with-operations/)

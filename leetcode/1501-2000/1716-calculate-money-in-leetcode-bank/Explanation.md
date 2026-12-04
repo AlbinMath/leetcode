@@ -111,9 +111,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1873. Calculate Special Bonus](../../1501-2000/1873-calculate-special-bonus/)
-- [2243. Calculate Digit Sum of a String](../../2001-2500/2243-calculate-digit-sum-of-a-string/)
-- [2303. Calculate Amount Paid in Taxes](../../2001-2500/2303-calculate-amount-paid-in-taxes/)
+- [2412. Minimum Money Required Before Transactions](../../2001-2500/2412-minimum-money-required-before-transactions/)
+- [2591. Distribute Money to Maximum Children](../../2501-3000/2591-distribute-money-to-maximum-children/)
+- [3418. Maximum Amount of Money Robot Can Earn](../../3001-3500/3418-maximum-amount-of-money-robot-can-earn/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/calculate-money-in-leetcode-bank/)

@@ -113,7 +113,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [593. Valid Square](../../0501-1000/0593-valid-square/)
 - [3715. Sum of Perfect Square Ancestors](../../3501-4000/3715-sum-of-perfect-square-ancestors/)
-- [20. Valid Parentheses](../../0001-0500/0020-valid-parentheses/)
+- [221. Maximal Square](../../0001-0500/0221-maximal-square/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/valid-perfect-square/)

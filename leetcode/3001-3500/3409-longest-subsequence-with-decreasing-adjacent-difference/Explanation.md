@@ -120,9 +120,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
+- [1218. Longest Arithmetic Subsequence of Given Difference](../../1001-1500/1218-longest-arithmetic-subsequence-of-given-difference/)
 - [2900. Longest Unequal Adjacent Groups Subsequence I](../../2501-3000/2900-longest-unequal-adjacent-groups-subsequence-i/)
 - [2901. Longest Unequal Adjacent Groups Subsequence II](../../2501-3000/2901-longest-unequal-adjacent-groups-subsequence-ii/)
-- [1218. Longest Arithmetic Subsequence of Given Difference](../../1001-1500/1218-longest-arithmetic-subsequence-of-given-difference/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/longest-subsequence-with-decreasing-adjacent-difference/)

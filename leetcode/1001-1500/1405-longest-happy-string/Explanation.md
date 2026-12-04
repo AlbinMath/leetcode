@@ -126,7 +126,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [1048. Longest String Chain](../../1001-1500/1048-longest-string-chain/)
-- [1415. The k-th Lexicographical String of All Happy Strings of Length n](../../1001-1500/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n/)
+- [1392. Longest Happy Prefix](../../1001-1500/1392-longest-happy-prefix/)
 - [2609. Find the Longest Balanced Substring of a Binary String](../../2501-3000/2609-find-the-longest-balanced-substring-of-a-binary-string/)
 
 ## LeetCode

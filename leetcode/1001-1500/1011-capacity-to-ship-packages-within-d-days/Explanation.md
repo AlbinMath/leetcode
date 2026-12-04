@@ -138,8 +138,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [3814. Maximum Capacity Within Budget](../../3501-4000/3814-maximum-capacity-within-budget/)
-- [787. Cheapest Flights Within K Stops](../../0501-1000/0787-cheapest-flights-within-k-stops/)
-- [1208. Get Equal Substrings Within Budget](../../1001-1500/1208-get-equal-substrings-within-budget/)
+- [3492. Maximum Containers on a Ship](../../3001-3500/3492-maximum-containers-on-a-ship/)
+- [957. Prison Cells After N Days](../../0501-1000/0957-prison-cells-after-n-days/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/)

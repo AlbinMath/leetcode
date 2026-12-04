@@ -18,12 +18,11 @@ A curated index of algorithmic paradigms and problem-solving approaches applied 
 | **Min/Max Heap Priority Selection** | 25 problems | [Browse Min/Max Heap Priority Selection](./min-max-heap-priority-selection.md) |
 | **Modified Binary Search** | 183 problems | [Browse Modified Binary Search](./modified-binary-search.md) |
 | **Monotonic Stack Filtering** | 19 problems | [Browse Monotonic Stack Filtering](./monotonic-stack-filtering.md) |
-| **Pointer Traversal & Node Manipulation** | 1 problems | [Browse Pointer Traversal & Node Manipulation](./pointer-traversal-node-manipulation.md) |
 | **Prefix Sum Precomputation** | 55 problems | [Browse Prefix Sum Precomputation](./prefix-sum-precomputation.md) |
 | **Prefix Tree Lookup** | 11 problems | [Browse Prefix Tree Lookup](./prefix-tree-lookup.md) |
 | **SQL Query / Relational Join & Window Function** | 88 problems | [Browse SQL Query / Relational Join & Window Function](./sql-query-relational-join-window-function.md) |
 | **Stack Push / Pop Parsing** | 213 problems | [Browse Stack Push / Pop Parsing](./stack-push-pop-parsing.md) |
-| **Two Pointer Convergence & Scanning** | 672 problems | [Browse Two Pointer Convergence & Scanning](./two-pointer-convergence-scanning.md) |
+| **Two Pointer Convergence & Scanning** | 673 problems | [Browse Two Pointer Convergence & Scanning](./two-pointer-convergence-scanning.md) |
 
 ---
 

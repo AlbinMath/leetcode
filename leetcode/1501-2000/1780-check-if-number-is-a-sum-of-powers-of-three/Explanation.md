@@ -100,8 +100,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [1941. Check if All Characters Have Equal Number of Occurrences](../../1501-2000/1941-check-if-all-characters-have-equal-number-of-occurrences/)
-- [2177. Find Three Consecutive Integers That Sum to a Given Number](../../2001-2500/2177-find-three-consecutive-integers-that-sum-to-a-given-number/)
 - [2283. Check if Number Has Equal Digit Count and Digit Value](../../2001-2500/2283-check-if-number-has-equal-digit-count-and-digit-value/)
+- [2729. Check if The Number is Fascinating](../../2501-3000/2729-check-if-the-number-is-fascinating/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/check-if-number-is-a-sum-of-powers-of-three/)

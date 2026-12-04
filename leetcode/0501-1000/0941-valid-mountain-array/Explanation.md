@@ -116,9 +116,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [2369. Check if There is a Valid Partition For The Array](../../2001-2500/2369-check-if-there-is-a-valid-partition-for-the-array/)
 - [845. Longest Mountain in Array](../../0501-1000/0845-longest-mountain-in-array/)
 - [852. Peak Index in a Mountain Array](../../0501-1000/0852-peak-index-in-a-mountain-array/)
+- [1095. Find in Mountain Array](../../1001-1500/1095-find-in-mountain-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/valid-mountain-array/)

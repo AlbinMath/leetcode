@@ -107,7 +107,7 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 ## Related Problems
 - [3348. Smallest Divisible Digit Product II](../../3001-3500/3348-smallest-divisible-digit-product-ii/)
 - [1015. Smallest Integer Divisible by K](../../1001-1500/1015-smallest-integer-divisible-by-k/)
-- [2040. Kth Smallest Product of Two Sorted Arrays](../../2001-2500/2040-kth-smallest-product-of-two-sorted-arrays/)
+- [3448. Count Substrings Divisible By Last Digit](../../3001-3500/3448-count-substrings-divisible-by-last-digit/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/smallest-divisible-digit-product-i/)

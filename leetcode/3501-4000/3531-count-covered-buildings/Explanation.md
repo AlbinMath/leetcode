@@ -154,9 +154,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [2222. Number of Ways to Select Buildings](../../2001-2500/2222-number-of-ways-to-select-buildings/)
-- [38. Count and Say](../../0001-0500/0038-count-and-say/)
-- [204. Count Primes](../../0001-0500/0204-count-primes/)
+- [1288. Remove Covered Intervals](../../1001-1500/1288-remove-covered-intervals/)
+- [1893. Check if All the Integers in a Range Are Covered](../../1501-2000/1893-check-if-all-the-integers-in-a-range-are-covered/)
+- [2271. Maximum White Tiles Covered by a Carpet](../../2001-2500/2271-maximum-white-tiles-covered-by-a-carpet/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-covered-buildings/)

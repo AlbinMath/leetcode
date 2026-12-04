@@ -124,8 +124,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [2609. Find the Longest Balanced Substring of a Binary String](../../2501-3000/2609-find-the-longest-balanced-substring-of-a-binary-string/)
-- [833. Find And Replace in String](../../0501-1000/0833-find-and-replace-in-string/)
-- [3081. Replace Question Marks in String to Minimize Its Value](../../3001-3500/3081-replace-question-marks-in-string-to-minimize-its-value/)
+- [1585. Check If String Is Transformable With Substring Sort Operations](../../1501-2000/1585-check-if-string-is-transformable-with-substring-sort-operations/)
+- [2734. Lexicographically Smallest String After Substring Operation](../../2501-3000/2734-lexicographically-smallest-string-after-substring-operation/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/replace-the-substring-for-balanced-string/)

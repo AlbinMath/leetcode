@@ -144,9 +144,9 @@ By utilizing **Fast & Slow Pointers**, each element is processed efficiently, en
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [985. Sum of Even Numbers After Queries](../../0501-1000/0985-sum-of-even-numbers-after-queries/)
-- [3911. K-th Smallest Remaining Even Integer in Subarray Queries](../../3501-4000/3911-k-th-smallest-remaining-even-integer-in-subarray-queries/)
 - [2509. Cycle Length Queries in a Tree](../../2501-3000/2509-cycle-length-queries-in-a-tree/)
+- [4128. Weighted Range Sum Queries](../../4001-4500/4128-weighted-range-sum-queries/)
+- [985. Sum of Even Numbers After Queries](../../0501-1000/0985-sum-of-even-numbers-after-queries/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/incremental-even-weighted-cycle-queries/)

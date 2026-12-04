@@ -160,8 +160,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3966. Count Good Integers in a Range](../../3501-4000/3966-count-good-integers-in-a-range/)
-- [1397. Find All Good Strings](../../1001-1500/1397-find-all-good-strings/)
 - [1448. Count Good Nodes in Binary Tree](../../1001-1500/1448-count-good-nodes-in-binary-tree/)
+- [1534. Count Good Triplets](../../1501-2000/1534-count-good-triplets/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-count-of-good-integers/)

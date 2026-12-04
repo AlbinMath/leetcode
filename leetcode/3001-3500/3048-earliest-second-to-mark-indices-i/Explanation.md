@@ -174,8 +174,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [3049. Earliest Second to Mark Indices II](../../3001-3500/3049-earliest-second-to-mark-indices-ii/)
-- [176. Second Highest Salary](../../0001-0500/0176-second-highest-salary/)
-- [671. Second Minimum Node In a Binary Tree](../../0501-1000/0671-second-minimum-node-in-a-binary-tree/)
+- [3080. Mark Elements on Array by Performing Queries](../../3001-3500/3080-mark-elements-on-array-by-performing-queries/)
+- [3241. Time Taken to Mark All Nodes](../../3001-3500/3241-time-taken-to-mark-all-nodes/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/earliest-second-to-mark-indices-i/)

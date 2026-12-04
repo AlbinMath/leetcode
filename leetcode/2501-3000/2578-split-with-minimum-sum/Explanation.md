@@ -107,7 +107,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [64. Minimum Path Sum](../../0001-0500/0064-minimum-path-sum/)
 - [209. Minimum Size Subarray Sum](../../0001-0500/0209-minimum-size-subarray-sum/)
-- [599. Minimum Index Sum of Two Lists](../../0501-1000/0599-minimum-index-sum-of-two-lists/)
+- [410. Split Array Largest Sum](../../0001-0500/0410-split-array-largest-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/split-with-minimum-sum/)

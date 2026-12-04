@@ -103,8 +103,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3153. Sum of Digit Differences of All Pairs](../../3001-3500/3153-sum-of-digit-differences-of-all-pairs/)
 - [2283. Check if Number Has Equal Digit Count and Digit Value](../../2001-2500/2283-check-if-number-has-equal-digit-count-and-digit-value/)
+- [3153. Sum of Digit Differences of All Pairs](../../3001-3500/3153-sum-of-digit-differences-of-all-pairs/)
 - [3622. Check Divisibility by Digit Sum and Product](../../3501-4000/3622-check-divisibility-by-digit-sum-and-product/)
 
 ## LeetCode
