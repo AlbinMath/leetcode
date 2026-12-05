@@ -118,9 +118,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2099. Find Subsequence of Length K With the Largest Sum](../../2001-2500/2099-find-subsequence-of-length-k-with-the-largest-sum/)
 - [2981. Find Longest Special Substring That Occurs Thrice I](../../2501-3000/2981-find-longest-special-substring-that-occurs-thrice-i/)
 - [2982. Find Longest Special Substring That Occurs Thrice II](../../2501-3000/2982-find-longest-special-substring-that-occurs-thrice-ii/)
+- [2099. Find Subsequence of Length K With the Largest Sum](../../2001-2500/2099-find-subsequence-of-length-k-with-the-largest-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-special-substring-of-length-k/)

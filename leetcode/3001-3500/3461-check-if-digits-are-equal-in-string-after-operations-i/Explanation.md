@@ -146,8 +146,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3463. Check If Digits Are Equal in String After Operations II](../../3001-3500/3463-check-if-digits-are-equal-in-string-after-operations-ii/)
-- [1662. Check If Two String Arrays are Equivalent](../../1501-2000/1662-check-if-two-string-arrays-are-equivalent/)
 - [1585. Check If String Is Transformable With Substring Sort Operations](../../1501-2000/1585-check-if-string-is-transformable-with-substring-sort-operations/)
+- [2839. Check if Strings Can be Made Equal With Operations I](../../2501-3000/2839-check-if-strings-can-be-made-equal-with-operations-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/check-if-digits-are-equal-in-string-after-operations-i/)

@@ -111,7 +111,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [2167. Minimum Time to Remove All Cars Containing Illegal Goods](../../2001-2500/2167-minimum-time-to-remove-all-cars-containing-illegal-goods/)
 - [2594. Minimum Time to Repair Cars](../../2501-3000/2594-minimum-time-to-repair-cars/)
-- [149. Max Points on a Line](../../0001-0500/0149-max-points-on-a-line/)
+- [1074. Number of Submatrices That Sum to Target](../../1001-1500/1074-number-of-submatrices-that-sum-to-target/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/points-that-intersect-with-cars/)

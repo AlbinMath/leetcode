@@ -220,9 +220,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3509. Maximum Product of Subsequences With an Alternating Sum Equal to K](../../3501-4000/3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k/)
 - [1546. Maximum Number of Non-Overlapping Subarrays With Sum Equals Target](../../1501-2000/1546-maximum-number-of-non-overlapping-subarrays-with-sum-equals-target/)
 - [1877. Minimize Maximum Pair Sum in Array](../../1501-2000/1877-minimize-maximum-pair-sum-in-array/)
+- [3509. Maximum Product of Subsequences With an Alternating Sum Equal to K](../../3501-4000/3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-product-pair-with-target-sum/)

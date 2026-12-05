@@ -1,4 +1,10 @@
 {
+  "decrypt-the-message": {
+    "id": 4131,
+    "title": "Decrypt the Message",
+    "slug": "decrypt-the-message",
+    "difficulty": "Medium"
+  },
   "find-the-mirror-exception": {
     "id": 4125,
     "title": "Find the Mirror Exception",
@@ -16,6 +22,12 @@
     "title": "Minimum Operations to Make Mountain Array II",
     "slug": "minimum-operations-to-make-mountain-array-ii",
     "difficulty": "Hard"
+  },
+  "time-needed-to-receive-candy": {
+    "id": 4130,
+    "title": "Time Needed to Receive Candy",
+    "slug": "time-needed-to-receive-candy",
+    "difficulty": "Medium"
   },
   "assign-umbrella-on-rainy-days": {
     "id": 4116,
@@ -124,6 +136,12 @@
     "title": "Count Frequency Staircase Subarrays II",
     "slug": "count-frequency-staircase-subarrays-ii",
     "difficulty": "Hard"
+  },
+  "valid-prefix-sum-rearrangement": {
+    "id": 4132,
+    "title": "Valid Prefix Sum Rearrangement",
+    "slug": "valid-prefix-sum-rearrangement",
+    "difficulty": "Medium"
   },
   "count-frequency-staircase-subarrays-i": {
     "id": 4094,
@@ -801,6 +819,12 @@
     "id": 3966,
     "title": "Count Good Integers in a Range",
     "slug": "count-good-integers-in-a-range",
+    "difficulty": "Hard"
+  },
+  "longest-mirror-subsequence": {
+    "id": 4133,
+    "title": "Longest Mirror Subsequence",
+    "slug": "longest-mirror-subsequence",
     "difficulty": "Hard"
   },
   "exactly-one-consecutive-set-bits-pair": {

@@ -122,9 +122,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [410. Split Array Largest Sum](../../0001-0500/0410-split-array-largest-sum/)
-- [659. Split Array into Consecutive Subsequences](../../0501-1000/0659-split-array-into-consecutive-subsequences/)
-- [805. Split Array With Same Average](../../0501-1000/0805-split-array-with-same-average/)
+- [2626. Array Reduce Transformation](../../2501-3000/2626-array-reduce-transformation/)
+- [3355. Zero Array Transformation I](../../3001-3500/3355-zero-array-transformation-i/)
+- [3356. Zero Array Transformation II](../../3001-3500/3356-zero-array-transformation-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/split-and-merge-array-transformation/)

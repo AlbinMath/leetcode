@@ -109,8 +109,8 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 
 ## Related Problems
 - [3726. Remove Zeros in Decimal Representation](../../3501-4000/3726-remove-zeros-in-decimal-representation/)
+- [3701. Compute Alternating Sum](../../3501-4000/3701-compute-alternating-sum/)
 - [762. Prime Number of Set Bits in Binary Representation](../../0501-1000/0762-prime-number-of-set-bits-in-binary-representation/)
-- [1238. Circular Permutation in Binary Representation](../../1001-1500/1238-circular-permutation-in-binary-representation/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/compute-decimal-representation/)

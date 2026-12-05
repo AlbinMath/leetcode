@@ -100,9 +100,9 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
-- [345. Reverse Vowels of a String](../../0001-0500/0345-reverse-vowels-of-a-string/)
-- [1220. Count Vowels Permutation](../../1001-1500/1220-count-vowels-permutation/)
-- [1371. Find the Longest Substring Containing Vowels in Even Counts](../../1001-1500/1371-find-the-longest-substring-containing-vowels-in-even-counts/)
+- [172. Factorial Trailing Zeroes](../../0001-0500/0172-factorial-trailing-zeroes/)
+- [2245. Maximum Trailing Zeros in a Cornered Path](../../2001-2500/2245-maximum-trailing-zeros-in-a-cornered-path/)
+- [2710. Remove Trailing Zeros From a String](../../2501-3000/2710-remove-trailing-zeros-from-a-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/trim-trailing-vowels/)

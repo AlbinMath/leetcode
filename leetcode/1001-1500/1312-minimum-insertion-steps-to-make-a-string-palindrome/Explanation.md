@@ -111,9 +111,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [1347. Minimum Number of Steps to Make Two Strings Anagram](../../1001-1500/1347-minimum-number-of-steps-to-make-two-strings-anagram/)
-- [2186. Minimum Number of Steps to Make Two Strings Anagram II](../../2001-2500/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/)
-- [3579. Minimum Steps to Convert String with Operations](../../3501-4000/3579-minimum-steps-to-convert-string-with-operations/)
+- [2193. Minimum Number of Moves to Make Palindrome](../../2001-2500/2193-minimum-number-of-moves-to-make-palindrome/)
+- [3766. Minimum Operations to Make Binary Palindrome](../../3501-4000/3766-minimum-operations-to-make-binary-palindrome/)
+- [4021. Minimum Operations to Make a Rotated Palindrome I](../../4001-4500/4021-minimum-operations-to-make-a-rotated-palindrome-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-insertion-steps-to-make-a-string-palindrome/)

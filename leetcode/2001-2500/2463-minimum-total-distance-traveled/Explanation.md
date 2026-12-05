@@ -160,8 +160,8 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 
 ## Related Problems
 - [2739. Total Distance Traveled](../../2501-3000/2739-total-distance-traveled/)
-- [477. Total Hamming Distance](../../0001-0500/0477-total-hamming-distance/)
 - [783. Minimum Distance Between BST Nodes](../../0501-1000/0783-minimum-distance-between-bst-nodes/)
+- [1320. Minimum Distance to Type a Word Using Two Fingers](../../1001-1500/1320-minimum-distance-to-type-a-word-using-two-fingers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-total-distance-traveled/)

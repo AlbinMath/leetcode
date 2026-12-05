@@ -292,9 +292,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [303. Range Sum Query - Immutable](../../0001-0500/0303-range-sum-query-immutable/)
-- [304. Range Sum Query 2D - Immutable](../../0001-0500/0304-range-sum-query-2d-immutable/)
-- [307. Range Sum Query - Mutable](../../0001-0500/0307-range-sum-query-mutable/)
+- [985. Sum of Even Numbers After Queries](../../0501-1000/0985-sum-of-even-numbers-after-queries/)
+- [2080. Range Frequency Queries](../../2001-2500/2080-range-frequency-queries/)
+- [2438. Range Product Queries of Powers](../../2001-2500/2438-range-product-queries-of-powers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/weighted-range-sum-queries/)

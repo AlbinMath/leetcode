@@ -164,9 +164,9 @@ By utilizing **Database / SQL**, each element is processed efficiently, ensuring
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [607. Sales Person](../../0501-1000/0607-sales-person/)
-- [849. Maximize Distance to Closest Person](../../0501-1000/0849-maximize-distance-to-closest-person/)
-- [3516. Find Closest Person](../../3501-4000/3516-find-closest-person/)
+- [815. Bus Routes](../../0501-1000/0815-bus-routes/)
+- [1184. Distance Between Bus Stops](../../1001-1500/1184-distance-between-bus-stops/)
+- [2332. The Latest Time to Catch a Bus](../../2001-2500/2332-the-latest-time-to-catch-a-bus/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/last-person-to-fit-in-the-bus/)

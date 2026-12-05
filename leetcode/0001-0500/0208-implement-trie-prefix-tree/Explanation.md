@@ -150,8 +150,8 @@ By utilizing **Trie**, each element is processed efficiently, ensuring optimal p
 
 ## Related Problems
 - [4077. Minimize Inversions in a Prefix Tree](../../4001-4500/4077-minimize-inversions-in-a-prefix-tree/)
-- [94. Binary Tree Inorder Traversal](../../0001-0500/0094-binary-tree-inorder-traversal/)
-- [98. Validate Binary Search Tree](../../0001-0500/0098-validate-binary-search-tree/)
+- [14. Longest Common Prefix](../../0001-0500/0014-longest-common-prefix/)
+- [745. Prefix and Suffix Search](../../0501-1000/0745-prefix-and-suffix-search/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/implement-trie-prefix-tree/)

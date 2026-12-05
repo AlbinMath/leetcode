@@ -114,7 +114,7 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 
 ## Related Problems
 - [2059. Minimum Operations to Convert Number](../../2001-2500/2059-minimum-operations-to-convert-number/)
-- [1284. Minimum Number of Flips to Convert Binary Matrix to Zero Matrix](../../1001-1500/1284-minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix/)
+- [3538. Merge Operations for Minimum Travel Time](../../3501-4000/3538-merge-operations-for-minimum-travel-time/)
 - [1769. Minimum Number of Operations to Move All Balls to Each Box](../../1501-2000/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/)
 
 ## LeetCode

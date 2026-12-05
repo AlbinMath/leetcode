@@ -175,8 +175,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2203. Minimum Weighted Subgraph With the Required Paths](../../2001-2500/2203-minimum-weighted-subgraph-with-the-required-paths/)
+- [3593. Minimum Increments to Equalize Leaf Paths](../../3501-4000/3593-minimum-increments-to-equalize-leaf-paths/)
 - [2412. Minimum Money Required Before Transactions](../../2001-2500/2412-minimum-money-required-before-transactions/)
-- [3789. Minimum Cost to Acquire Required Items](../../3501-4000/3789-minimum-cost-to-acquire-required-items/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-weighted-subgraph-with-the-required-paths-ii/)

@@ -111,8 +111,8 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 
 ## Related Problems
 - [1234. Replace the Substring for Balanced String](../../1001-1500/1234-replace-the-substring-for-balanced-string/)
-- [3713. Longest Balanced Substring I](../../3501-4000/3713-longest-balanced-substring-i/)
-- [3714. Longest Balanced Substring II](../../3501-4000/3714-longest-balanced-substring-ii/)
+- [1545. Find Kth Bit in Nth Binary String](../../1501-2000/1545-find-kth-bit-in-nth-binary-string/)
+- [1980. Find Unique Binary String](../../1501-2000/1980-find-unique-binary-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-longest-balanced-substring-of-a-binary-string/)

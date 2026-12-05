@@ -134,7 +134,7 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 ## Related Problems
 - [1187. Make Array Strictly Increasing](../../1001-1500/1187-make-array-strictly-increasing/)
 - [3818. Minimum Prefix Removal to Make Array Strictly Increasing](../../3501-4000/3818-minimum-prefix-removal-to-make-array-strictly-increasing/)
-- [1827. Minimum Operations to Make the Array Increasing](../../1501-2000/1827-minimum-operations-to-make-the-array-increasing/)
+- [3402. Minimum Operations to Make Columns Strictly Increasing](../../3001-3500/3402-minimum-operations-to-make-columns-strictly-increasing/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/remove-one-element-to-make-the-array-strictly-increasing/)

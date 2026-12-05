@@ -102,9 +102,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2038. Remove Colored Pieces if Both Neighbors are the Same Color](../../2001-2500/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color/)
 - [1662. Check If Two String Arrays are Equivalent](../../1501-2000/1662-check-if-two-string-arrays-are-equivalent/)
 - [1880. Check if Word Equals Summation of Two Words](../../1501-2000/1880-check-if-word-equals-summation-of-two-words/)
-- [2446. Determine if Two Events Have Conflict](../../2001-2500/2446-determine-if-two-events-have-conflict/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/check-if-two-chessboard-squares-have-the-same-color/)

@@ -99,8 +99,8 @@ By utilizing **Trie**, each element is processed efficiently, ensuring optimal p
 
 ## Related Problems
 - [338. Counting Bits](../../0001-0500/0338-counting-bits/)
-- [30. Substring with Concatenation of All Words](../../0001-0500/0030-substring-with-concatenation-of-all-words/)
-- [151. Reverse Words in a String](../../0001-0500/0151-reverse-words-in-a-string/)
+- [14. Longest Common Prefix](../../0001-0500/0014-longest-common-prefix/)
+- [208. Implement Trie (Prefix Tree)](../../0001-0500/0208-implement-trie-prefix-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/counting-words-with-a-given-prefix/)

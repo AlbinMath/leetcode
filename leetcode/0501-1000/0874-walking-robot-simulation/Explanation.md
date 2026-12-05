@@ -167,8 +167,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [2069. Walking Robot Simulation II](../../2001-2500/2069-walking-robot-simulation-ii/)
+- [1223. Dice Roll Simulation](../../1001-1500/1223-dice-roll-simulation/)
 - [657. Robot Return to Origin](../../0501-1000/0657-robot-return-to-origin/)
-- [1041. Robot Bounded In Circle](../../1001-1500/1041-robot-bounded-in-circle/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/walking-robot-simulation/)

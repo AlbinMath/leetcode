@@ -99,9 +99,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [3584. Maximum Product of First and Last Elements of a Subsequence](../../3501-4000/3584-maximum-product-of-first-and-last-elements-of-a-subsequence/)
 - [628. Maximum Product of Three Numbers](../../0501-1000/0628-maximum-product-of-three-numbers/)
 - [713. Subarray Product Less Than K](../../0501-1000/0713-subarray-product-less-than-k/)
-- [1577. Number of Ways Where Square of Number Is Equal to Product of Two Numbers](../../1501-2000/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/product-of-the-last-k-numbers/)

@@ -115,9 +115,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1385. Find the Distance Value Between Two Arrays](../../1001-1500/1385-find-the-distance-value-between-two-arrays/)
-- [2956. Find Common Elements Between Two Arrays](../../2501-3000/2956-find-common-elements-between-two-arrays/)
 - [3146. Permutation Difference between Two Strings](../../3001-3500/3146-permutation-difference-between-two-strings/)
+- [3361. Shift Distance Between Two Strings](../../3001-3500/3361-shift-distance-between-two-strings/)
+- [1385. Find the Distance Value Between Two Arrays](../../1001-1500/1385-find-the-distance-value-between-two-arrays/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-mismatched-segments-between-two-strings/)

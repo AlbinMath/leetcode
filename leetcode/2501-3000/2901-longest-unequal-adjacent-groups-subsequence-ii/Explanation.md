@@ -209,7 +209,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [2900. Longest Unequal Adjacent Groups Subsequence I](../../2501-3000/2900-longest-unequal-adjacent-groups-subsequence-i/)
 - [3409. Longest Subsequence With Decreasing Adjacent Difference](../../3001-3500/3409-longest-subsequence-with-decreasing-adjacent-difference/)
-- [300. Longest Increasing Subsequence](../../0001-0500/0300-longest-increasing-subsequence/)
+- [2246. Longest Path With Different Adjacent Characters](../../2001-2500/2246-longest-path-with-different-adjacent-characters/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/longest-unequal-adjacent-groups-subsequence-ii/)

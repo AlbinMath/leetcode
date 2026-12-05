@@ -104,7 +104,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [709. To Lower Case](../../0501-1000/0709-to-lower-case/)
 - [784. Letter Case Permutation](../../0501-1000/0784-letter-case-permutation/)
-- [17. Letter Combinations of a Phone Number](../../0001-0500/0017-letter-combinations-of-a-phone-number/)
+- [1071. Greatest Common Divisor of Strings](../../1001-1500/1071-greatest-common-divisor-of-strings/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/greatest-english-letter-in-upper-and-lower-case/)

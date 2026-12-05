@@ -135,9 +135,9 @@ By utilizing **Sliding Window**, each element is processed efficiently, ensuring
 - **Follow-up:** How do you handle non-positive integer values in subarray sum windows?
 
 ## Related Problems
-- [464. Can I Win](../../0001-0500/0464-can-i-win/)
-- [2555. Maximize Win From Two Segments](../../2501-3000/2555-maximize-win-from-two-segments/)
-- [3175. Find The First Player to win K Games in a Row](../../3001-3500/3175-find-the-first-player-to-win-k-games-in-a-row/)
+- [64. Minimum Path Sum](../../0001-0500/0064-minimum-path-sum/)
+- [76. Minimum Window Substring](../../0001-0500/0076-minimum-window-substring/)
+- [111. Minimum Depth of Binary Tree](../../0001-0500/0111-minimum-depth-of-binary-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-hours-of-training-to-win-a-competition/)

@@ -110,7 +110,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [576. Out of Boundary Paths](../../0501-1000/0576-out-of-boundary-paths/)
 - [1503. Last Moment Before All Ants Fall Out of a Plank](../../1501-2000/1503-last-moment-before-all-ants-fall-out-of-a-plank/)
-- [1. Two Sum](../../0001-0500/0001-two-sum/)
+- [185. Department Top Three Salaries](../../0001-0500/0185-department-top-three-salaries/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/two-out-of-three/)

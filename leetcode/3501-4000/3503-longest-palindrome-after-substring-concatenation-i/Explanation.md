@@ -118,7 +118,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [3504. Longest Palindrome After Substring Concatenation II](../../3501-4000/3504-longest-palindrome-after-substring-concatenation-ii/)
 - [3900. Longest Balanced Substring After One Swap](../../3501-4000/3900-longest-balanced-substring-after-one-swap/)
-- [3. Longest Substring Without Repeating Characters](../../0001-0500/0003-longest-substring-without-repeating-characters/)
+- [409. Longest Palindrome](../../0001-0500/0409-longest-palindrome/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/longest-palindrome-after-substring-concatenation-i/)
