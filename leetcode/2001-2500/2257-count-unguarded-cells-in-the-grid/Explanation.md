@@ -134,8 +134,8 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 
 ## Related Problems
 - [2579. Count Total Number of Colored Cells](../../2501-3000/2579-count-total-number-of-colored-cells/)
-- [3529. Count Cells in Overlapping Horizontal and Vertical Substrings](../../3501-4000/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings/)
-- [3797. Count Routes to Climb a Rectangular Grid](../../3501-4000/3797-count-routes-to-climb-a-rectangular-grid/)
+- [2617. Minimum Number of Visited Cells in a Grid](../../2501-3000/2617-minimum-number-of-visited-cells-in-a-grid/)
+- [3276. Select Cells in Grid With Maximum Score](../../3001-3500/3276-select-cells-in-grid-with-maximum-score/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-unguarded-cells-in-the-grid/)

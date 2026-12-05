@@ -124,9 +124,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1812. Determine Color of a Chessboard Square](../../1501-2000/1812-determine-color-of-a-chessboard-square/)
 - [2038. Remove Colored Pieces if Both Neighbors are the Same Color](../../2001-2500/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color/)
 - [2672. Number of Adjacent Elements With the Same Color](../../2501-3000/2672-number-of-adjacent-elements-with-the-same-color/)
+- [3274. Check if Two Chessboard Squares Have the Same Color](../../3001-3500/3274-check-if-two-chessboard-squares-have-the-same-color/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/make-a-square-with-the-same-color/)

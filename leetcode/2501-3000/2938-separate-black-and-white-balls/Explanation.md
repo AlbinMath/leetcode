@@ -118,9 +118,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2379. Minimum Recolors to Get K Consecutive Black Blocks](../../2001-2500/2379-minimum-recolors-to-get-k-consecutive-black-blocks/)
-- [2768. Number of Black Blocks](../../2501-3000/2768-number-of-black-blocks/)
-- [1467. Probability of a Two Boxes Having The Same Number of Distinct Balls](../../1001-1500/1467-probability-of-a-two-boxes-having-the-same-number-of-distinct-balls/)
+- [1977. Number of Ways to Separate Numbers](../../1501-2000/1977-number-of-ways-to-separate-numbers/)
+- [2553. Separate the Digits in an Array](../../2501-3000/2553-separate-the-digits-in-an-array/)
+- [3453. Separate Squares I](../../3001-3500/3453-separate-squares-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/separate-black-and-white-balls/)

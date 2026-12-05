@@ -125,8 +125,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [1304. Find N Unique Integers Sum up to Zero](../../1001-1500/1304-find-n-unique-integers-sum-up-to-zero/)
+- [1611. Minimum One Bit Operations to Make Integers Zero](../../1501-2000/1611-minimum-one-bit-operations-to-make-integers-zero/)
 - [2239. Find Closest Number to Zero](../../2001-2500/2239-find-closest-number-to-zero/)
-- [3238. Find the Number of Winning Players](../../3001-3500/3238-find-the-number-of-winning-players/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-players-with-zero-or-one-losses/)

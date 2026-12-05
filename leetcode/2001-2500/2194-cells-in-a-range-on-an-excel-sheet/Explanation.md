@@ -111,7 +111,7 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 ## Related Problems
 - [168. Excel Sheet Column Title](../../0001-0500/0168-excel-sheet-column-title/)
 - [171. Excel Sheet Column Number](../../0001-0500/0171-excel-sheet-column-number/)
-- [201. Bitwise AND of Numbers Range](../../0001-0500/0201-bitwise-and-of-numbers-range/)
+- [957. Prison Cells After N Days](../../0501-1000/0957-prison-cells-after-n-days/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/cells-in-a-range-on-an-excel-sheet/)

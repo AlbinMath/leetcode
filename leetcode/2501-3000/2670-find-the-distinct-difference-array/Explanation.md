@@ -119,9 +119,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [389. Find the Difference](../../0001-0500/0389-find-the-difference/)
-- [2035. Partition Array Into Two Arrays to Minimize Sum Difference](../../2001-2500/2035-partition-array-into-two-arrays-to-minimize-sum-difference/)
-- [2215. Find the Difference of Two Arrays](../../2001-2500/2215-find-the-difference-of-two-arrays/)
+- [2053. Kth Distinct String in an Array](../../2001-2500/2053-kth-distinct-string-in-an-array/)
+- [2521. Distinct Prime Factors of Product of Array](../../2501-3000/2521-distinct-prime-factors-of-product-of-array/)
+- [2711. Difference of Number of Distinct Values on Diagonals](../../2501-3000/2711-difference-of-number-of-distinct-values-on-diagonals/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-distinct-difference-array/)

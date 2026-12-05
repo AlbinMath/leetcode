@@ -118,8 +118,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [2568. Minimum Impossible OR](../../2501-3000/2568-minimum-impossible-or/)
-- [60. Permutation Sequence](../../0001-0500/0060-permutation-sequence/)
-- [128. Longest Consecutive Sequence](../../0001-0500/0128-longest-consecutive-sequence/)
+- [1155. Number of Dice Rolls With Target Sum](../../1001-1500/1155-number-of-dice-rolls-with-target-sum/)
+- [214. Shortest Palindrome](../../0001-0500/0214-shortest-palindrome/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/shortest-impossible-sequence-of-rolls/)

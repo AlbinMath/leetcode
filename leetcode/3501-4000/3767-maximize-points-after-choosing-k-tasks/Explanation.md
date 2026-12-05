@@ -140,7 +140,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [1005. Maximize Sum Of Array After K Negations](../../1001-1500/1005-maximize-sum-of-array-after-k-negations/)
 - [2202. Maximize the Topmost Element After K Moves](../../2001-2500/2202-maximize-the-topmost-element-after-k-moves/)
-- [4093. Maximize Sum After At Most K Digit Rearrangements](../../4001-4500/4093-maximize-sum-after-at-most-k-digit-rearrangements/)
+- [3920. Maximize Fixed Points After Deletions](../../3501-4000/3920-maximize-fixed-points-after-deletions/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximize-points-after-choosing-k-tasks/)

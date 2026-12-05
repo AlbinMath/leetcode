@@ -173,9 +173,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1130. Minimum Cost Tree From Leaf Values](../../1001-1500/1130-minimum-cost-tree-from-leaf-values/)
 - [1526. Minimum Number of Increments on Subarrays to Form a Target Array](../../1501-2000/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/)
-- [2203. Minimum Weighted Subgraph With the Required Paths](../../2001-2500/2203-minimum-weighted-subgraph-with-the-required-paths/)
+- [3444. Minimum Increments for Target Multiples in an Array](../../3001-3500/3444-minimum-increments-for-target-multiples-in-an-array/)
+- [2808. Minimum Seconds to Equalize a Circular Array](../../2501-3000/2808-minimum-seconds-to-equalize-a-circular-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-increments-to-equalize-leaf-paths/)

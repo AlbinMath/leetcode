@@ -101,9 +101,9 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [102. Binary Tree Level Order Traversal](../../0001-0500/0102-binary-tree-level-order-traversal/)
-- [103. Binary Tree Zigzag Level Order Traversal](../../0001-0500/0103-binary-tree-zigzag-level-order-traversal/)
-- [107. Binary Tree Level Order Traversal II](../../0001-0500/0107-binary-tree-level-order-traversal-ii/)
+- [93. Restore IP Addresses](../../0001-0500/0093-restore-ip-addresses/)
+- [1416. Restore The Array](../../1001-1500/1416-restore-the-array/)
+- [1743. Restore the Array From Adjacent Pairs](../../1501-2000/1743-restore-the-array-from-adjacent-pairs/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/restore-finishing-order/)

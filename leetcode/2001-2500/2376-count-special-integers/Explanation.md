@@ -119,9 +119,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1955. Count Number of Special Subsequences](../../1501-2000/1955-count-number-of-special-subsequences/)
-- [1995. Count Special Quadruplets](../../1501-2000/1995-count-special-quadruplets/)
-- [3120. Count the Number of Special Characters I](../../3001-3500/3120-count-the-number-of-special-characters-i/)
+- [2180. Count Integers With Even Digit Sum](../../2001-2500/2180-count-integers-with-even-digit-sum/)
+- [2276. Count Integers in Intervals](../../2001-2500/2276-count-integers-in-intervals/)
+- [2442. Count Number of Distinct Integers After Reverse Operations](../../2001-2500/2442-count-number-of-distinct-integers-after-reverse-operations/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-special-integers/)

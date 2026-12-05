@@ -145,8 +145,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2903. Find Indices With Index and Value Difference I](../../2501-3000/2903-find-indices-with-index-and-value-difference-i/)
-- [28. Find the Index of the First Occurrence in a String](../../0001-0500/0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - [389. Find the Difference](../../0001-0500/0389-find-the-difference/)
+- [1509. Minimum Difference Between Largest and Smallest Value in Three Moves](../../1501-2000/1509-minimum-difference-between-largest-and-smallest-value-in-three-moves/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-indices-with-index-and-value-difference-ii/)

@@ -109,9 +109,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
+- [3661. Maximum Walls Destroyed by Robots](../../3501-4000/3661-maximum-walls-destroyed-by-robots/)
 - [1931. Painting a Grid With Three Different Colors](../../1501-2000/1931-painting-a-grid-with-three-different-colors/)
 - [1943. Describe the Painting](../../1501-2000/1943-describe-the-painting/)
-- [3661. Maximum Walls Destroyed by Robots](../../3501-4000/3661-maximum-walls-destroyed-by-robots/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/painting-the-walls/)

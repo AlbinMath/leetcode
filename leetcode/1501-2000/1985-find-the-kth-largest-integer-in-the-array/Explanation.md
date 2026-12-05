@@ -117,8 +117,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [1394. Find Lucky Integer in an Array](../../1001-1500/1394-find-lucky-integer-in-an-array/)
-- [1738. Find Kth Largest XOR Coordinate Value](../../1501-2000/1738-find-kth-largest-xor-coordinate-value/)
 - [3131. Find the Integer Added to Array I](../../3001-3500/3131-find-the-integer-added-to-array-i/)
+- [3132. Find the Integer Added to Array II](../../3001-3500/3132-find-the-integer-added-to-array-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-kth-largest-integer-in-the-array/)

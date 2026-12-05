@@ -108,9 +108,9 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
+- [1587. Bank Account Summary II](../../1501-2000/1587-bank-account-summary-ii/)
 - [315. Count of Smaller Numbers After Self](../../0001-0500/0315-count-of-smaller-numbers-after-self/)
 - [861. Score After Flipping Matrix](../../0501-1000/0861-score-after-flipping-matrix/)
-- [957. Prison Cells After N Days](../../0501-1000/0957-prison-cells-after-n-days/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/account-balance-after-rounded-purchase/)

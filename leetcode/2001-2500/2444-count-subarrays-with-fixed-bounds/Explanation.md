@@ -115,8 +115,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3768. Minimum Inversion Count in Subarrays of Fixed Length](../../3501-4000/3768-minimum-inversion-count-in-subarrays-of-fixed-length/)
 - [4089. Count Subarrays With Loose Bounds](../../4001-4500/4089-count-subarrays-with-loose-bounds/)
+- [3768. Minimum Inversion Count in Subarrays of Fixed Length](../../3501-4000/3768-minimum-inversion-count-in-subarrays-of-fixed-length/)
 - [1248. Count Number of Nice Subarrays](../../1001-1500/1248-count-number-of-nice-subarrays/)
 
 ## LeetCode

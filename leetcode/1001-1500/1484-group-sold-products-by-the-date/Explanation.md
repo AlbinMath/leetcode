@@ -146,9 +146,9 @@ By utilizing **Database / SQL**, each element is processed efficiently, ensuring
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1164. Product Price at a Given Date](../../1001-1500/1164-product-price-at-a-given-date/)
-- [1507. Reformat Date](../../1501-2000/1507-reformat-date/)
-- [3280. Convert Date to Binary](../../3001-3500/3280-convert-date-to-binary/)
+- [25. Reverse Nodes in k-Group](../../0001-0500/0025-reverse-nodes-in-k-group/)
+- [49. Group Anagrams](../../0001-0500/0049-group-anagrams/)
+- [1282. Group the People Given the Group Size They Belong To](../../1001-1500/1282-group-the-people-given-the-group-size-they-belong-to/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/group-sold-products-by-the-date/)

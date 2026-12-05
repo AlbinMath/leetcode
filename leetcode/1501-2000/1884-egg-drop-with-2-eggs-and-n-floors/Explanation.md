@@ -108,8 +108,8 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 
 ## Related Problems
 - [887. Super Egg Drop](../../0501-1000/0887-super-egg-drop/)
-- [50. Pow(x, n)](../../0001-0500/0050-powx-n/)
-- [51. N-Queens](../../0001-0500/0051-n-queens/)
+- [2882. Drop Duplicate Rows](../../2501-3000/2882-drop-duplicate-rows/)
+- [2883. Drop Missing Data](../../2501-3000/2883-drop-missing-data/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/egg-drop-with-2-eggs-and-n-floors/)

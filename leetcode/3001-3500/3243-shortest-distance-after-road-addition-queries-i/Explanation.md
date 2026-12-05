@@ -159,8 +159,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3244. Shortest Distance After Road Addition Queries II](../../3001-3500/3244-shortest-distance-after-road-addition-queries-ii/)
-- [985. Sum of Even Numbers After Queries](../../0501-1000/0985-sum-of-even-numbers-after-queries/)
-- [1722. Minimize Hamming Distance After Swap Operations](../../1501-2000/1722-minimize-hamming-distance-after-swap-operations/)
+- [821. Shortest Distance to a Character](../../0501-1000/0821-shortest-distance-to-a-character/)
+- [2515. Shortest Distance to Target String in a Circular Array](../../2501-3000/2515-shortest-distance-to-target-string-in-a-circular-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/shortest-distance-after-road-addition-queries-i/)
