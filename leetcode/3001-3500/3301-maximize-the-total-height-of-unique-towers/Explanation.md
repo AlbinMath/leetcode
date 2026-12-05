@@ -120,8 +120,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3196. Maximize Total Cost of Alternating Subarrays](../../3001-3500/3196-maximize-total-cost-of-alternating-subarrays/)
-- [477. Total Hamming Distance](../../0001-0500/0477-total-hamming-distance/)
-- [1010. Pairs of Songs With Total Durations Divisible by 60](../../1001-1500/1010-pairs-of-songs-with-total-durations-divisible-by-60/)
+- [2865. Beautiful Towers I](../../2501-3000/2865-beautiful-towers-i/)
+- [2866. Beautiful Towers II](../../2501-3000/2866-beautiful-towers-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximize-the-total-height-of-unique-towers/)

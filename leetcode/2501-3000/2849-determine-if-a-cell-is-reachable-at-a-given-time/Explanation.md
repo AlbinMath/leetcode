@@ -105,9 +105,9 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [949. Largest Time for Given Digits](../../0501-1000/0949-largest-time-for-given-digits/)
-- [1450. Number of Students Doing Homework at a Given Time](../../1001-1500/1450-number-of-students-doing-homework-at-a-given-time/)
 - [2577. Minimum Time to Visit a Cell In a Grid](../../2501-3000/2577-minimum-time-to-visit-a-cell-in-a-grid/)
+- [2543. Check if Point Is Reachable](../../2501-3000/2543-check-if-point-is-reachable/)
+- [3235. Check if the Rectangle Corner Is Reachable](../../3001-3500/3235-check-if-the-rectangle-corner-is-reachable/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/determine-if-a-cell-is-reachable-at-a-given-time/)

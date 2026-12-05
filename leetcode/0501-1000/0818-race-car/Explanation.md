@@ -123,9 +123,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
+- [2188. Minimum Time to Finish the Race](../../2001-2500/2188-minimum-time-to-finish-the-race/)
 - [853. Car Fleet](../../0501-1000/0853-car-fleet/)
 - [1094. Car Pooling](../../1001-1500/1094-car-pooling/)
-- [1776. Car Fleet II](../../1501-2000/1776-car-fleet-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/race-car/)

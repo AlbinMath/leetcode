@@ -118,8 +118,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [1321. Restaurant Growth](../../1001-1500/1321-restaurant-growth/)
-- [586. Customer Placing the Largest Number of Orders](../../0501-1000/0586-customer-placing-the-largest-number-of-orders/)
-- [1357. Apply Discount Every n Orders](../../1001-1500/1357-apply-discount-every-n-orders/)
+- [1174. Immediate Food Delivery II](../../1001-1500/1174-immediate-food-delivery-ii/)
+- [2086. Minimum Number of Food Buckets to Feed the Hamsters](../../2001-2500/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/display-table-of-food-orders-in-a-restaurant/)

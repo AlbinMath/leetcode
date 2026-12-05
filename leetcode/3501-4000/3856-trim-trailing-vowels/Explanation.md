@@ -100,9 +100,9 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
+- [669. Trim a Binary Search Tree](../../0501-1000/0669-trim-a-binary-search-tree/)
 - [172. Factorial Trailing Zeroes](../../0001-0500/0172-factorial-trailing-zeroes/)
 - [2245. Maximum Trailing Zeros in a Cornered Path](../../2001-2500/2245-maximum-trailing-zeros-in-a-cornered-path/)
-- [2710. Remove Trailing Zeros From a String](../../2501-3000/2710-remove-trailing-zeros-from-a-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/trim-trailing-vowels/)

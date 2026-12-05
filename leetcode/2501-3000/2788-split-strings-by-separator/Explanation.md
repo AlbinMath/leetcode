@@ -135,7 +135,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [1221. Split a String in Balanced Strings](../../1001-1500/1221-split-a-string-in-balanced-strings/)
 - [1616. Split Two Strings to Make Palindrome](../../1501-2000/1616-split-two-strings-to-make-palindrome/)
-- [43. Multiply Strings](../../0001-0500/0043-multiply-strings/)
+- [1556. Thousand Separator](../../1501-2000/1556-thousand-separator/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/split-strings-by-separator/)

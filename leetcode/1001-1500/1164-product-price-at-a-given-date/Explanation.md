@@ -144,9 +144,9 @@ By utilizing **Database / SQL**, each element is processed efficiently, ensuring
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1251. Average Selling Price](../../1001-1500/1251-average-selling-price/)
-- [1333. Filter Restaurants by Vegan-Friendly, Price and Distance](../../1001-1500/1333-filter-restaurants-by-vegan-friendly-price-and-distance/)
-- [2034. Stock Price Fluctuation ](../../2001-2500/2034-stock-price-fluctuation/)
+- [1484. Group Sold Products By The Date](../../1001-1500/1484-group-sold-products-by-the-date/)
+- [1507. Reformat Date](../../1501-2000/1507-reformat-date/)
+- [3280. Convert Date to Binary](../../3001-3500/3280-convert-date-to-binary/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/product-price-at-a-given-date/)

@@ -110,7 +110,7 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2940. Find Building Where Alice and Bob Can Meet](../../2501-3000/2940-find-building-where-alice-and-bob-can-meet/)
-- [1042. Flower Planting With No Adjacent](../../1001-1500/1042-flower-planting-with-no-adjacent/)
+- [3273. Minimum Amount of Damage Dealt to Bob](../../3001-3500/3273-minimum-amount-of-damage-dealt-to-bob/)
 - [45. Jump Game II](../../0001-0500/0045-jump-game-ii/)
 
 ## LeetCode

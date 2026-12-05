@@ -115,8 +115,8 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 
 ## Related Problems
 - [3234. Count the Number of Substrings With Dominant Ones](../../3001-3500/3234-count-the-number-of-substrings-with-dominant-ones/)
-- [3917. Count Indices With Opposite Parity](../../3501-4000/3917-count-indices-with-opposite-parity/)
 - [3997. Count Dominant Nodes in a Binary Tree](../../3501-4000/3997-count-dominant-nodes-in-a-binary-tree/)
+- [4120. Count Dominant Elements](../../4001-4500/4120-count-dominant-elements/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-dominant-indices/)

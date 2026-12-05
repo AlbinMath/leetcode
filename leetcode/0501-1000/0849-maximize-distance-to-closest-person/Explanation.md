@@ -119,7 +119,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [3516. Find Closest Person](../../3501-4000/3516-find-closest-person/)
 - [3464. Maximize the Distance Between Points on a Square](../../3001-3500/3464-maximize-the-distance-between-points-on-a-square/)
-- [16. 3Sum Closest](../../0001-0500/0016-3sum-closest/)
+- [607. Sales Person](../../0501-1000/0607-sales-person/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximize-distance-to-closest-person/)

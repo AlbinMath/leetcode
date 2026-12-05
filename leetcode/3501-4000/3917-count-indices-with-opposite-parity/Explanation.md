@@ -116,8 +116,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [3833. Count Dominant Indices](../../3501-4000/3833-count-dominant-indices/)
-- [38. Count and Say](../../0001-0500/0038-count-and-say/)
-- [204. Count Primes](../../0001-0500/0204-count-primes/)
+- [905. Sort Array By Parity](../../0501-1000/0905-sort-array-by-parity/)
+- [922. Sort Array By Parity II](../../0501-1000/0922-sort-array-by-parity-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-indices-with-opposite-parity/)

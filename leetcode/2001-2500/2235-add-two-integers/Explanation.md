@@ -89,8 +89,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [2. Add Two Numbers](../../0001-0500/0002-add-two-numbers/)
-- [445. Add Two Numbers II](../../0001-0500/0445-add-two-numbers-ii/)
-- [2723. Add Two Promises](../../2501-3000/2723-add-two-promises/)
+- [29. Divide Two Integers](../../0001-0500/0029-divide-two-integers/)
+- [371. Sum of Two Integers](../../0001-0500/0371-sum-of-two-integers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/add-two-integers/)

@@ -104,9 +104,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3127. Make a Square with the Same Color](../../3001-3500/3127-make-a-square-with-the-same-color/)
 - [3274. Check if Two Chessboard Squares Have the Same Color](../../3001-3500/3274-check-if-two-chessboard-squares-have-the-same-color/)
-- [1857. Largest Color Value in a Directed Graph](../../1501-2000/1857-largest-color-value-in-a-directed-graph/)
+- [3127. Make a Square with the Same Color](../../3001-3500/3127-make-a-square-with-the-same-color/)
+- [688. Knight Probability in Chessboard](../../0501-1000/0688-knight-probability-in-chessboard/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/determine-color-of-a-chessboard-square/)

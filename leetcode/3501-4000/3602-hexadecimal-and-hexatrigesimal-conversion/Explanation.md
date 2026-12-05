@@ -111,9 +111,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [405. Convert a Number to Hexadecimal](../../0001-0500/0405-convert-a-number-to-hexadecimal/)
 - [6. Zigzag Conversion](../../0001-0500/0006-zigzag-conversion/)
 - [3497. Analyze Subscription Conversion ](../../3001-3500/3497-analyze-subscription-conversion/)
-- [3528. Unit Conversion I](../../3501-4000/3528-unit-conversion-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/hexadecimal-and-hexatrigesimal-conversion/)

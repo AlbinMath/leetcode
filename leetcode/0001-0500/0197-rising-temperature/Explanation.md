@@ -129,8 +129,8 @@ By utilizing **Database / SQL**, each element is processed efficiently, ensuring
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2469. Convert the Temperature](../../2001-2500/2469-convert-the-temperature/)
 - [778. Swim in Rising Water](../../0501-1000/0778-swim-in-rising-water/)
+- [2469. Convert the Temperature](../../2001-2500/2469-convert-the-temperature/)
 - [175. Combine Two Tables](../../0001-0500/0175-combine-two-tables/)
 
 ## LeetCode
