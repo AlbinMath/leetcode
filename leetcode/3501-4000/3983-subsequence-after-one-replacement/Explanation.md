@@ -132,7 +132,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [3732. Maximum Product of Three Elements After One Replacement](../../3501-4000/3732-maximum-product-of-three-elements-after-one-replacement/)
 - [4066. Maximum Equal Adjacent Pairs After at Most One Replacement](../../4001-4500/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/)
-- [3472. Longest Palindromic Subsequence After at Most K Operations](../../3001-3500/3472-longest-palindromic-subsequence-after-at-most-k-operations/)
+- [2301. Match Substring After Replacement](../../2001-2500/2301-match-substring-after-replacement/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/)

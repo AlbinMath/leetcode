@@ -122,9 +122,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
+- [3499. Maximize Active Section with Trade I](../../3001-3500/3499-maximize-active-section-with-trade-i/)
+- [3501. Maximize Active Section with Trade II](../../3501-4000/3501-maximize-active-section-with-trade-ii/)
 - [262. Trips and Users](../../0001-0500/0262-trips-and-users/)
-- [1517. Find Users With Valid E-Mails](../../1501-2000/1517-find-users-with-valid-e-mails/)
-- [1633. Percentage of Users Attended a Contest](../../1501-2000/1633-percentage-of-users-attended-a-contest/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/finding-the-users-active-minutes/)

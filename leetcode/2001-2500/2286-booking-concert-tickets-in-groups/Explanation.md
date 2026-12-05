@@ -260,9 +260,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [830. Positions of Large Groups](../../0501-1000/0830-positions-of-large-groups/)
-- [839. Similar String Groups](../../0501-1000/0839-similar-string-groups/)
-- [893. Groups of Special-Equivalent Strings](../../0501-1000/0893-groups-of-special-equivalent-strings/)
+- [4080. Design Bus Seat Booking System](../../4001-4500/4080-design-bus-seat-booking-system/)
+- [983. Minimum Cost For Tickets](../../0501-1000/0983-minimum-cost-for-tickets/)
+- [2073. Time Needed to Buy Tickets](../../2001-2500/2073-time-needed-to-buy-tickets/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/booking-concert-tickets-in-groups/)

@@ -111,8 +111,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3169. Count Days Without Meetings](../../3001-3500/3169-count-days-without-meetings/)
-- [38. Count and Say](../../0001-0500/0038-count-and-say/)
-- [204. Count Primes](../../0001-0500/0204-count-primes/)
+- [2134. Minimum Swaps to Group All 1's Together II](../../2001-2500/2134-minimum-swaps-to-group-all-1s-together-ii/)
+- [957. Prison Cells After N Days](../../0501-1000/0957-prison-cells-after-n-days/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-days-spent-together/)

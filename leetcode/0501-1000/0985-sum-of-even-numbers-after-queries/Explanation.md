@@ -119,7 +119,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [2569. Handling Sum Queries After Update](../../2501-3000/2569-handling-sum-queries-after-update/)
 - [2718. Sum of Matrix After Queries](../../2501-3000/2718-sum-of-matrix-after-queries/)
-- [129. Sum Root to Leaf Numbers](../../0001-0500/0129-sum-root-to-leaf-numbers/)
+- [315. Count of Smaller Numbers After Self](../../0001-0500/0315-count-of-smaller-numbers-after-self/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/sum-of-even-numbers-after-queries/)

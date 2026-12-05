@@ -116,9 +116,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2287. Rearrange Characters to Make Target String](../../2001-2500/2287-rearrange-characters-to-make-target-string/)
-- [3365. Rearrange K Substrings to Form Target String](../../3001-3500/3365-rearrange-k-substrings-to-form-target-string/)
-- [3992. Rearrange String to Avoid Character Pair](../../3501-4000/3992-rearrange-string-to-avoid-character-pair/)
+- [606. Construct String from Binary Tree](../../0501-1000/0606-construct-string-from-binary-tree/)
+- [761. Special Binary String](../../0501-1000/0761-special-binary-string/)
+- [1016. Binary String With Substrings Representing 1 To N](../../1001-1500/1016-binary-string-with-substrings-representing-1-to-n/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/time-needed-to-rearrange-a-binary-string/)

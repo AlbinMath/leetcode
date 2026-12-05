@@ -111,9 +111,9 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [10. Regular Expression Matching](../../0001-0500/0010-regular-expression-matching/)
-- [44. Wildcard Matching](../../0001-0500/0044-wildcard-matching/)
-- [792. Number of Matching Subsequences](../../0501-1000/0792-number-of-matching-subsequences/)
+- [53. Maximum Subarray](../../0001-0500/0053-maximum-subarray/)
+- [104. Maximum Depth of Binary Tree](../../0001-0500/0104-maximum-depth-of-binary-tree/)
+- [124. Binary Tree Maximum Path Sum](../../0001-0500/0124-binary-tree-maximum-path-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-matching-of-players-with-trainers/)

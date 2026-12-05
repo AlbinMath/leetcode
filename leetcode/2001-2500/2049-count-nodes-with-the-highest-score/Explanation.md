@@ -152,7 +152,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [798. Smallest Rotation with Highest Score](../../0501-1000/0798-smallest-rotation-with-highest-score/)
 - [2155. All Divisions With the Highest Score of a Binary Array](../../2001-2500/2155-all-divisions-with-the-highest-score-of-a-binary-array/)
-- [2302. Count Subarrays With Score Less Than K](../../2001-2500/2302-count-subarrays-with-score-less-than-k/)
+- [2374. Node With Highest Edge Score](../../2001-2500/2374-node-with-highest-edge-score/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-nodes-with-the-highest-score/)

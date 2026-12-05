@@ -142,9 +142,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
-- [1782. Count Pairs Of Nodes](../../1501-2000/1782-count-pairs-of-nodes/)
-- [1803. Count Pairs With XOR in a Range](../../1501-2000/1803-count-pairs-with-xor-in-a-range/)
-- [1814. Count Nice Pairs in an Array](../../1501-2000/1814-count-nice-pairs-in-an-array/)
+- [3515. Shortest Path in a Weighted Tree](../../3501-4000/3515-shortest-path-in-a-weighted-tree/)
+- [3585. Find Weighted Median Node in Tree](../../3501-4000/3585-find-weighted-median-node-in-tree/)
+- [4015. Weighted Sum of a Tree](../../4001-4500/4015-weighted-sum-of-a-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network/)

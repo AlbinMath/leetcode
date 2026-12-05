@@ -107,9 +107,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2601. Prime Subtraction Operation](../../2501-3000/2601-prime-subtraction-operation/)
 - [166. Fraction to Recurring Decimal](../../0001-0500/0166-fraction-to-recurring-decimal/)
 - [786. K-th Smallest Prime Fraction](../../0501-1000/0786-k-th-smallest-prime-fraction/)
-- [2601. Prime Subtraction Operation](../../2501-3000/2601-prime-subtraction-operation/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/fraction-addition-and-subtraction/)

@@ -98,9 +98,9 @@ By utilizing **Trie**, each element is processed efficiently, ensuring optimal p
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [828. Count Unique Characters of All Substrings of a Given String](../../0501-1000/0828-count-unique-characters-of-all-substrings-of-a-given-string/)
-- [902. Numbers At Most N Given Digit Set](../../0501-1000/0902-numbers-at-most-n-given-digit-set/)
-- [949. Largest Time for Given Digits](../../0501-1000/0949-largest-time-for-given-digits/)
+- [14. Longest Common Prefix](../../0001-0500/0014-longest-common-prefix/)
+- [208. Implement Trie (Prefix Tree)](../../0001-0500/0208-implement-trie-prefix-tree/)
+- [745. Prefix and Suffix Search](../../0501-1000/0745-prefix-and-suffix-search/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/counting-words-with-a-given-prefix/)

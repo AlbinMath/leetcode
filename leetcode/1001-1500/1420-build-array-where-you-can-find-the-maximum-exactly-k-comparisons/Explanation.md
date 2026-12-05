@@ -141,8 +141,8 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 
 ## Related Problems
 - [2200. Find All K-Distant Indices in an Array](../../2001-2500/2200-find-all-k-distant-indices-in-an-array/)
-- [2294. Partition Array Such That Maximum Difference Is K](../../2001-2500/2294-partition-array-such-that-maximum-difference-is-k/)
 - [2386. Find the K-Sum of an Array](../../2001-2500/2386-find-the-k-sum-of-an-array/)
+- [2917. Find the K-or of an Array](../../2501-3000/2917-find-the-k-or-of-an-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/build-array-where-you-can-find-the-maximum-exactly-k-comparisons/)

@@ -122,7 +122,7 @@ By utilizing **Sliding Window**, each element is processed efficiently, ensuring
 ## Related Problems
 - [806. Number of Lines To Write String](../../0501-1000/0806-number-of-lines-to-write-string/)
 - [1035. Uncrossed Lines](../../1001-1500/1035-uncrossed-lines/)
-- [149. Max Points on a Line](../../0001-0500/0149-max-points-on-a-line/)
+- [64. Minimum Path Sum](../../0001-0500/0064-minimum-path-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-lines-to-represent-a-line-chart/)

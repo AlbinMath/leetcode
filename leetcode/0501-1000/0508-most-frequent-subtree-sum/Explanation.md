@@ -117,9 +117,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [2809. Minimum Time to Make Array Sum At Most x](../../2501-3000/2809-minimum-time-to-make-array-sum-at-most-x/)
-- [3462. Maximum Sum With at Most K Elements](../../3001-3500/3462-maximum-sum-with-at-most-k-elements/)
-- [3544. Subtree Inversion Sum](../../3501-4000/3544-subtree-inversion-sum/)
+- [1838. Frequency of the Most Frequent Element](../../1501-2000/1838-frequency-of-the-most-frequent-element/)
+- [2190. Most Frequent Number Following Key In an Array](../../2001-2500/2190-most-frequent-number-following-key-in-an-array/)
+- [2404. Most Frequent Even Element](../../2001-2500/2404-most-frequent-even-element/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/most-frequent-subtree-sum/)

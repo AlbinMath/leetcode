@@ -112,7 +112,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [658. Find K Closest Elements](../../0501-1000/0658-find-k-closest-elements/)
 - [1521. Find a Value of a Mysterious Function Closest to Target](../../1501-2000/1521-find-a-value-of-a-mysterious-function-closest-to-target/)
-- [2217. Find Palindrome With Fixed Length](../../2001-2500/2217-find-palindrome-with-fixed-length/)
+- [2239. Find Closest Number to Zero](../../2001-2500/2239-find-closest-number-to-zero/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-closest-palindrome/)

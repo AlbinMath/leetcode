@@ -126,9 +126,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
-- [1315. Sum of Nodes with Even-Valued Grandparent](../../1001-1500/1315-sum-of-nodes-with-even-valued-grandparent/)
-- [121. Best Time to Buy and Sell Stock](../../0001-0500/0121-best-time-to-buy-and-sell-stock/)
-- [122. Best Time to Buy and Sell Stock II](../../0001-0500/0122-best-time-to-buy-and-sell-stock-ii/)
+- [2038. Remove Colored Pieces if Both Neighbors are the Same Color](../../2001-2500/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color/)
+- [2579. Count Total Number of Colored Cells](../../2501-3000/2579-count-total-number-of-colored-cells/)
+- [4085. Find Root of a Colored Tree](../../4001-4500/4085-find-root-of-a-colored-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/sell-diminishing-valued-colored-balls/)

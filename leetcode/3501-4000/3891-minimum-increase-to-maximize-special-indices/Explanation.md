@@ -148,8 +148,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [1974. Minimum Time to Type Word Using Special Typewriter](../../1501-2000/1974-minimum-time-to-type-word-using-special-typewriter/)
+- [2528. Maximize the Minimum Powered City](../../2501-3000/2528-maximize-the-minimum-powered-city/)
 - [2662. Minimum Cost of a Path With Special Roads](../../2501-3000/2662-minimum-cost-of-a-path-with-special-roads/)
-- [2844. Minimum Operations to Make a Special Number](../../2501-3000/2844-minimum-operations-to-make-a-special-number/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-increase-to-maximize-special-indices/)

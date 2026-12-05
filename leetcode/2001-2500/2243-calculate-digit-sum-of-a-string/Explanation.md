@@ -119,9 +119,9 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [1796. Second Largest Digit in a String](../../1501-2000/1796-second-largest-digit-in-a-string/)
 - [1945. Sum of Digits of String After Convert](../../1501-2000/1945-sum-of-digits-of-string-after-convert/)
-- [2160. Minimum Sum of Four Digit Number After Splitting Digits](../../2001-2500/2160-minimum-sum-of-four-digit-number-after-splitting-digits/)
-- [2180. Count Integers With Even Digit Sum](../../2001-2500/2180-count-integers-with-even-digit-sum/)
+- [2264. Largest 3-Same-Digit Number in String](../../2001-2500/2264-largest-3-same-digit-number-in-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/calculate-digit-sum-of-a-string/)

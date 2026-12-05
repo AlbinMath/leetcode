@@ -90,9 +90,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
-- [650. 2 Keys Keyboard](../../0501-1000/0650-2-keys-keyboard/)
-- [717. 1-bit and 2-bit Characters](../../0501-1000/0717-1-bit-and-2-bit-characters/)
-- [1017. Convert to Base -2](../../1001-1500/1017-convert-to-base-2/)
+- [231. Power of Two](../../0001-0500/0231-power-of-two/)
+- [326. Power of Three](../../0001-0500/0326-power-of-three/)
+- [342. Power of Four](../../0001-0500/0342-power-of-four/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/reordered-power-of-2/)

@@ -129,8 +129,8 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 
 ## Related Problems
 - [1851. Minimum Interval to Include Each Query](../../1501-2000/1851-minimum-interval-to-include-each-query/)
-- [1938. Maximum Genetic Difference Query](../../1501-2000/1938-maximum-genetic-difference-query/)
 - [2070. Most Beautiful Item for Each Query](../../2001-2500/2070-most-beautiful-item-for-each-query/)
+- [1938. Maximum Genetic Difference Query](../../1501-2000/1938-maximum-genetic-difference-query/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-xor-for-each-query/)

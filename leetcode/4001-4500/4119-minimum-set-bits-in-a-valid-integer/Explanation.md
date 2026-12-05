@@ -141,9 +141,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1505. Minimum Possible Integer After at Most K Adjacent Swaps On Digits](../../1501-2000/1505-minimum-possible-integer-after-at-most-k-adjacent-swaps-on-digits/)
-- [2457. Minimum Addition to Make Integer Beautiful](../../2001-2500/2457-minimum-addition-to-make-integer-beautiful/)
-- [2571. Minimum Operations to Reduce an Integer to 0](../../2501-3000/2571-minimum-operations-to-reduce-an-integer-to-0/)
+- [762. Prime Number of Set Bits in Binary Representation](../../0501-1000/0762-prime-number-of-set-bits-in-binary-representation/)
+- [2162. Minimum Cost to Set Cooking Time](../../2001-2500/2162-minimum-cost-to-set-cooking-time/)
+- [2859. Sum of Values at Indices With K Set Bits](../../2501-3000/2859-sum-of-values-at-indices-with-k-set-bits/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/)

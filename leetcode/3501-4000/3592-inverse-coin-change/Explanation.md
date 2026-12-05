@@ -246,7 +246,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [322. Coin Change](../../0001-0500/0322-coin-change/)
 - [518. Coin Change II](../../0501-1000/0518-coin-change-ii/)
-- [3222. Find the Winning Player in Coin Game](../../3001-3500/3222-find-the-winning-player-in-coin-game/)
+- [629. K Inverse Pairs Array](../../0501-1000/0629-k-inverse-pairs-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/inverse-coin-change/)

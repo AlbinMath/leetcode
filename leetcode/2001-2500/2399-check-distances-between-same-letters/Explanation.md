@@ -120,8 +120,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3274. Check if Two Chessboard Squares Have the Same Color](../../3001-3500/3274-check-if-two-chessboard-squares-have-the-same-color/)
-- [783. Minimum Distance Between BST Nodes](../../0501-1000/0783-minimum-distance-between-bst-nodes/)
-- [1026. Maximum Difference Between Node and Ancestor](../../1001-1500/1026-maximum-difference-between-node-and-ancestor/)
+- [834. Sum of Distances in Tree](../../0501-1000/0834-sum-of-distances-in-tree/)
+- [2615. Sum of Distances](../../2501-3000/2615-sum-of-distances/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/check-distances-between-same-letters/)

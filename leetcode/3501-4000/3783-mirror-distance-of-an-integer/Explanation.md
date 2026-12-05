@@ -107,7 +107,7 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 ## Related Problems
 - [3761. Minimum Absolute Distance Between Mirror Pairs](../../3501-4000/3761-minimum-absolute-distance-between-mirror-pairs/)
 - [3889. Mirror Frequency Distance](../../3501-4000/3889-mirror-frequency-distance/)
-- [72. Edit Distance](../../0001-0500/0072-edit-distance/)
+- [7. Reverse Integer](../../0001-0500/0007-reverse-integer/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/mirror-distance-of-an-integer/)

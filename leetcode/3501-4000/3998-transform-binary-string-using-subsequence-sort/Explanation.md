@@ -295,9 +295,9 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 - **Follow-up:** Can space complexity be reduced from $O(n^2)$ to $O(n)$ or $O(1)$?
 
 ## Related Problems
-- [3980. Minimum Operations to Transform Binary String](../../3501-4000/3980-minimum-operations-to-transform-binary-string/)
 - [2825. Make String a Subsequence Using Cyclic Increments](../../2501-3000/2825-make-string-a-subsequence-using-cyclic-increments/)
-- [3675. Minimum Operations to Transform String](../../3501-4000/3675-minimum-operations-to-transform-string/)
+- [3980. Minimum Operations to Transform Binary String](../../3501-4000/3980-minimum-operations-to-transform-binary-string/)
+- [2434. Using a Robot to Print the Lexicographically Smallest String](../../2001-2500/2434-using-a-robot-to-print-the-lexicographically-smallest-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/transform-binary-string-using-subsequence-sort/)

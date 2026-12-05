@@ -121,7 +121,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [3335. Total Characters in String After Transformations I](../../3001-3500/3335-total-characters-in-string-after-transformations-i/)
 - [3337. Total Characters in String After Transformations II](../../3001-3500/3337-total-characters-in-string-after-transformations-ii/)
-- [477. Total Hamming Distance](../../0001-0500/0477-total-hamming-distance/)
+- [8. String to Integer (atoi)](../../0001-0500/0008-string-to-integer-atoi/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/)
