@@ -125,8 +125,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [1397. Find All Good Strings](../../1001-1500/1397-find-all-good-strings/)
-- [4106. Find Mismatched Segments Between Two Strings](../../4001-4500/4106-find-mismatched-segments-between-two-strings/)
 - [3287. Find the Maximum Sequence Value of Array](../../3001-3500/3287-find-the-maximum-sequence-value-of-array/)
+- [3302. Find the Lexicographically Smallest Valid Sequence](../../3001-3500/3302-find-the-lexicographically-smallest-valid-sequence/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-sequence-of-strings-appeared-on-the-screen/)

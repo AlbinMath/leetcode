@@ -114,9 +114,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2515. Shortest Distance to Target String in a Circular Array](../../2501-3000/2515-shortest-distance-to-target-string-in-a-circular-array/)
+- [2904. Shortest and Lexicographically Smallest Beautiful String](../../2501-3000/2904-shortest-and-lexicographically-smallest-beautiful-string/)
 - [2177. Find Three Consecutive Integers That Sum to a Given Number](../../2001-2500/2177-find-three-consecutive-integers-that-sum-to-a-given-number/)
-- [2455. Average Value of Even Numbers That Are Divisible by Three](../../2001-2500/2455-average-value-of-even-numbers-that-are-divisible-by-three/)
-- [2937. Make Three Strings Equal](../../2501-3000/2937-make-three-strings-equal/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/shortest-string-that-contains-three-strings/)

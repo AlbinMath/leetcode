@@ -125,8 +125,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [1946. Largest Number After Mutating Substring](../../1501-2000/1946-largest-number-after-mutating-substring/)
-- [2264. Largest 3-Same-Digit Number in String](../../2001-2500/2264-largest-3-same-digit-number-in-string/)
 - [2160. Minimum Sum of Four Digit Number After Splitting Digits](../../2001-2500/2160-minimum-sum-of-four-digit-number-after-splitting-digits/)
+- [2264. Largest 3-Same-Digit Number in String](../../2001-2500/2264-largest-3-same-digit-number-in-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/largest-number-after-digit-swaps-by-parity/)

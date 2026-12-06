@@ -111,7 +111,7 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 ## Related Problems
 - [718. Maximum Length of Repeated Subarray](../../0501-1000/0718-maximum-length-of-repeated-subarray/)
 - [1567. Maximum Length of Subarray With Positive Product](../../1501-2000/1567-maximum-length-of-subarray-with-positive-product/)
-- [2945. Find Maximum Non-decreasing Array Length](../../2501-3000/2945-find-maximum-non-decreasing-array-length/)
+- [3277. Maximum XOR Score Subarray Queries](../../3001-3500/3277-maximum-xor-score-subarray-queries/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-maximum-balanced-xor-subarray-length/)

@@ -120,8 +120,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3274. Check if Two Chessboard Squares Have the Same Color](../../3001-3500/3274-check-if-two-chessboard-squares-have-the-same-color/)
-- [100. Same Tree](../../0001-0500/0100-same-tree/)
-- [805. Split Array With Same Average](../../0501-1000/0805-split-array-with-same-average/)
+- [316. Remove Duplicate Letters](../../0001-0500/0316-remove-duplicate-letters/)
+- [848. Shifting Letters](../../0501-1000/0848-shifting-letters/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/check-distances-between-same-letters/)

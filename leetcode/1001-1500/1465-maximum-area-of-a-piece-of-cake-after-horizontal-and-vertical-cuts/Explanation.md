@@ -115,8 +115,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [1637. Widest Vertical Area Between Two Points Containing No Points](../../1501-2000/1637-widest-vertical-area-between-two-points-containing-no-points/)
+- [3529. Count Cells in Overlapping Horizontal and Vertical Substrings](../../3501-4000/3529-count-cells-in-overlapping-horizontal-and-vertical-substrings/)
 - [2975. Maximum Square Area by Removing Fences From a Field](../../2501-3000/2975-maximum-square-area-by-removing-fences-from-a-field/)
-- [3000. Maximum Area of Longest Diagonal Rectangle](../../2501-3000/3000-maximum-area-of-longest-diagonal-rectangle/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-area-of-a-piece-of-cake-after-horizontal-and-vertical-cuts/)

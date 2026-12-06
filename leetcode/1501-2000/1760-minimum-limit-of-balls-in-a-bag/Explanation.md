@@ -116,7 +116,7 @@ By utilizing **Sliding Window**, each element is processed efficiently, ensuring
 ## Related Problems
 - [1769. Minimum Number of Operations to Move All Balls to Each Box](../../1501-2000/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/)
 - [3824. Minimum K to Reduce Array Within Limit](../../3501-4000/3824-minimum-k-to-reduce-array-within-limit/)
-- [64. Minimum Path Sum](../../0001-0500/0064-minimum-path-sum/)
+- [948. Bag of Tokens](../../0501-1000/0948-bag-of-tokens/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-limit-of-balls-in-a-bag/)

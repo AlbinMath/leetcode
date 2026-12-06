@@ -134,8 +134,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [3274. Check if Two Chessboard Squares Have the Same Color](../../3001-3500/3274-check-if-two-chessboard-squares-have-the-same-color/)
+- [4103. Remove Elements by Type and Color](../../4001-4500/4103-remove-elements-by-type-and-color/)
 - [2672. Number of Adjacent Elements With the Same Color](../../2501-3000/2672-number-of-adjacent-elements-with-the-same-color/)
-- [3127. Make a Square with the Same Color](../../3001-3500/3127-make-a-square-with-the-same-color/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/remove-colored-pieces-if-both-neighbors-are-the-same-color/)

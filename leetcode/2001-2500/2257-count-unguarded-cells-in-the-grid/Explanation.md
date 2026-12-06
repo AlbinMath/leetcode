@@ -133,9 +133,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [2579. Count Total Number of Colored Cells](../../2501-3000/2579-count-total-number-of-colored-cells/)
 - [2617. Minimum Number of Visited Cells in a Grid](../../2501-3000/2617-minimum-number-of-visited-cells-in-a-grid/)
 - [3276. Select Cells in Grid With Maximum Score](../../3001-3500/3276-select-cells-in-grid-with-maximum-score/)
-- [3797. Count Routes to Climb a Rectangular Grid](../../3501-4000/3797-count-routes-to-climb-a-rectangular-grid/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-unguarded-cells-in-the-grid/)

@@ -127,9 +127,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [849. Maximize Distance to Closest Person](../../0501-1000/0849-maximize-distance-to-closest-person/)
-- [1005. Maximize Sum Of Array After K Negations](../../1001-1500/1005-maximize-sum-of-array-after-k-negations/)
-- [1330. Reverse Subarray To Maximize Array Value](../../1001-1500/1330-reverse-subarray-to-maximize-array-value/)
+- [855. Exam Room](../../0501-1000/0855-exam-room/)
+- [1349. Maximum Students Taking Exam](../../1001-1500/1349-maximum-students-taking-exam/)
+- [3709. Design Exam Scores Tracker](../../3501-4000/3709-design-exam-scores-tracker/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximize-the-confusion-of-an-exam/)

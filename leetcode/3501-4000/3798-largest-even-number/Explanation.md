@@ -100,9 +100,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [179. Largest Number](../../0001-0500/0179-largest-number/)
-- [586. Customer Placing the Largest Number of Orders](../../0501-1000/0586-customer-placing-the-largest-number-of-orders/)
-- [747. Largest Number At Least Twice of Others](../../0501-1000/0747-largest-number-at-least-twice-of-others/)
+- [1295. Find Numbers with Even Number of Digits](../../1001-1500/1295-find-numbers-with-even-number-of-digits/)
+- [2595. Number of Even and Odd Bits](../../2501-3000/2595-number-of-even-and-odd-bits/)
+- [3996. Even Number of Knight Moves](../../3501-4000/3996-even-number-of-knight-moves/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/largest-even-number/)

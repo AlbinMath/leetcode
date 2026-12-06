@@ -169,8 +169,8 @@ By utilizing **Database / SQL**, each element is processed efficiently, ensuring
 
 ## Related Problems
 - [831. Masking Personal Information](../../0501-1000/0831-masking-personal-information/)
-- [181. Employees Earning More Than Their Managers](../../0001-0500/0181-employees-earning-more-than-their-managers/)
-- [627. Swap Sex of Employees](../../0501-1000/0627-swap-sex-of-employees/)
+- [41. First Missing Positive](../../0001-0500/0041-first-missing-positive/)
+- [268. Missing Number](../../0001-0500/0268-missing-number/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/employees-with-missing-information/)

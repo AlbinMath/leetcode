@@ -143,8 +143,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3021. Alice and Bob Playing Flower Game](../../3001-3500/3021-alice-and-bob-playing-flower-game/)
-- [363. Max Sum of Rectangle No Larger Than K](../../0001-0500/0363-max-sum-of-rectangle-no-larger-than-k/)
-- [1276. Number of Burgers with No Waste of Ingredients](../../1001-1500/1276-number-of-burgers-with-no-waste-of-ingredients/)
+- [777. Swap Adjacent in LR String](../../0501-1000/0777-swap-adjacent-in-lr-string/)
+- [1047. Remove All Adjacent Duplicates In String](../../1001-1500/1047-remove-all-adjacent-duplicates-in-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/flower-planting-with-no-adjacent/)

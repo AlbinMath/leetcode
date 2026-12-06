@@ -176,8 +176,8 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 
 ## Related Problems
 - [2954. Count the Number of Infection Sequences](../../2501-3000/2954-count-the-number-of-infection-sequences/)
-- [1248. Count Number of Nice Subarrays](../../1001-1500/1248-count-number-of-nice-subarrays/)
-- [1395. Count Number of Teams](../../1001-1500/1395-count-number-of-teams/)
+- [3238. Find the Number of Winning Players](../../3001-3500/3238-find-the-number-of-winning-players/)
+- [2145. Count the Hidden Sequences](../../2001-2500/2145-count-the-hidden-sequences/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-the-number-of-winning-sequences/)

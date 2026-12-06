@@ -111,7 +111,7 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 ## Related Problems
 - [2284. Sender With Largest Word Count](../../2001-2500/2284-sender-with-largest-word-count/)
 - [2580. Count Ways to Group Overlapping Ranges](../../2501-3000/2580-count-ways-to-group-overlapping-ranges/)
-- [38. Count and Say](../../0001-0500/0038-count-and-say/)
+- [84. Largest Rectangle in Histogram](../../0001-0500/0084-largest-rectangle-in-histogram/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-largest-group/)

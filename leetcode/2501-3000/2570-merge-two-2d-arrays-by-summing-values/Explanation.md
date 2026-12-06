@@ -136,8 +136,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [4. Median of Two Sorted Arrays](../../0001-0500/0004-median-of-two-sorted-arrays/)
-- [21. Merge Two Sorted Lists](../../0001-0500/0021-merge-two-sorted-lists/)
 - [349. Intersection of Two Arrays](../../0001-0500/0349-intersection-of-two-arrays/)
+- [350. Intersection of Two Arrays II](../../0001-0500/0350-intersection-of-two-arrays-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/merge-two-2d-arrays-by-summing-values/)

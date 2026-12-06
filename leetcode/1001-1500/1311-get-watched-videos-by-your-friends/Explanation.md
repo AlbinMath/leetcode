@@ -128,9 +128,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
+- [1744. Can You Eat Your Favorite Candy on Your Favorite Day?](../../1501-2000/1744-can-you-eat-your-favorite-candy-on-your-favorite-day/)
 - [602. Friend Requests II: Who Has the Most Friends](../../0501-1000/0602-friend-requests-ii-who-has-the-most-friends/)
 - [825. Friends Of Appropriate Ages](../../0501-1000/0825-friends-of-appropriate-ages/)
-- [1583. Count Unhappy Friends](../../1501-2000/1583-count-unhappy-friends/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/get-watched-videos-by-your-friends/)
