@@ -137,9 +137,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [957. Prison Cells After N Days](../../0501-1000/0957-prison-cells-after-n-days/)
-- [1011. Capacity To Ship Packages Within D Days](../../1001-1500/1011-capacity-to-ship-packages-within-d-days/)
-- [1141. User Activity for the Past 30 Days I](../../1001-1500/1141-user-activity-for-the-past-30-days-i/)
+- [455. Assign Cookies](../../0001-0500/0455-assign-cookies/)
+- [2071. Maximum Number of Tasks You Can Assign](../../2001-2500/2071-maximum-number-of-tasks-you-can-assign/)
+- [3447. Assign Elements to Groups with Constraints](../../3001-3500/3447-assign-elements-to-groups-with-constraints/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/assign-umbrella-on-rainy-days/)

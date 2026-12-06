@@ -164,8 +164,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [3650. Minimum Cost Path with Edge Reversals](../../3501-4000/3650-minimum-cost-path-with-edge-reversals/)
-- [671. Second Minimum Node In a Binary Tree](../../0501-1000/0671-second-minimum-node-in-a-binary-tree/)
-- [2846. Minimum Edge Weight Equilibrium Queries in a Tree](../../2501-3000/2846-minimum-edge-weight-equilibrium-queries-in-a-tree/)
+- [3502. Minimum Cost to Reach Every Position](../../3501-4000/3502-minimum-cost-to-reach-every-position/)
+- [4053. Minimum Operations to Make Every Element Palindromic](../../4001-4500/4053-minimum-operations-to-make-every-element-palindromic/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable/)

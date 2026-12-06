@@ -107,9 +107,9 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [865. Smallest Subtree with all the Deepest Nodes](../../0501-1000/0865-smallest-subtree-with-all-the-deepest-nodes/)
-- [2413. Smallest Even Multiple](../../2001-2500/2413-smallest-even-multiple/)
-- [3370. Smallest Number With All Set Bits](../../3001-3500/3370-smallest-number-with-all-set-bits/)
+- [1277. Count Square Submatrices with All Ones](../../1001-1500/1277-count-square-submatrices-with-all-ones/)
+- [1504. Count Submatrices With All Ones](../../1501-2000/1504-count-submatrices-with-all-ones/)
+- [3195. Find the Minimum Area to Cover All Ones I](../../3001-3500/3195-find-the-minimum-area-to-cover-all-ones-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/smallest-all-ones-multiple/)

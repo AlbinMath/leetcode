@@ -93,9 +93,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2910. Minimum Number of Groups to Create a Valid Assignment](../../2501-3000/2910-minimum-number-of-groups-to-create-a-valid-assignment/)
 - [1386. Cinema Seat Allocation](../../1001-1500/1386-cinema-seat-allocation/)
 - [1845. Seat Reservation Manager](../../1501-2000/1845-seat-reservation-manager/)
+- [2037. Minimum Number of Moves to Seat Everyone](../../2001-2500/2037-minimum-number-of-moves-to-seat-everyone/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/airplane-seat-assignment-probability/)

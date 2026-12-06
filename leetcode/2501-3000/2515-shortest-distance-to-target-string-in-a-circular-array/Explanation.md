@@ -124,9 +124,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [1408. String Matching in an Array](../../1001-1500/1408-string-matching-in-an-array/)
-- [1639. Number of Ways to Form a Target String Given a Dictionary](../../1501-2000/1639-number-of-ways-to-form-a-target-string-given-a-dictionary/)
-- [1961. Check If String Is a Prefix of Array](../../1501-2000/1961-check-if-string-is-a-prefix-of-array/)
+- [821. Shortest Distance to a Character](../../0501-1000/0821-shortest-distance-to-a-character/)
+- [1848. Minimum Distance to the Target Element](../../1501-2000/1848-minimum-distance-to-the-target-element/)
+- [3243. Shortest Distance After Road Addition Queries I](../../3001-3500/3243-shortest-distance-after-road-addition-queries-i/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/shortest-distance-to-target-string-in-a-circular-array/)

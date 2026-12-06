@@ -159,8 +159,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [3507. Minimum Pair Removal to Sort Array I](../../3501-4000/3507-minimum-pair-removal-to-sort-array-i/)
-- [2366. Minimum Replacements to Sort the Array](../../2001-2500/2366-minimum-replacements-to-sort-the-array/)
-- [2855. Minimum Right Shifts to Sort the Array](../../2501-3000/2855-minimum-right-shifts-to-sort-the-array/)
+- [2856. Minimum Array Length After Pair Removals](../../2501-3000/2856-minimum-array-length-after-pair-removals/)
+- [3818. Minimum Prefix Removal to Make Array Strictly Increasing](../../3501-4000/3818-minimum-prefix-removal-to-make-array-strictly-increasing/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-pair-removal-to-sort-array-ii/)

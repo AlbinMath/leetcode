@@ -125,8 +125,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [1931. Painting a Grid With Three Different Colors](../../1501-2000/1931-painting-a-grid-with-three-different-colors/)
-- [1642. Furthest Building You Can Reach](../../1501-2000/1642-furthest-building-you-can-reach/)
-- [2833. Furthest Point From Origin](../../2501-3000/2833-furthest-point-from-origin/)
+- [1. Two Sum](../../0001-0500/0001-two-sum/)
+- [2. Add Two Numbers](../../0001-0500/0002-add-two-numbers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/two-furthest-houses-with-different-colors/)

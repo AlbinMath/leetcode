@@ -119,9 +119,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [3396. Minimum Number of Operations to Make Elements in Array Distinct](../../3001-3500/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/)
 - [1897. Redistribute Characters to Make All Strings Equal](../../1501-2000/1897-redistribute-characters-to-make-all-strings-equal/)
 - [1941. Check if All Characters Have Equal Number of Occurrences](../../1501-2000/1941-check-if-all-characters-have-equal-number-of-occurrences/)
+- [2712. Minimum Cost to Make All Characters Equal](../../2501-3000/2712-minimum-cost-to-make-all-characters-equal/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/make-number-of-distinct-characters-equal/)

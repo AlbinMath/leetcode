@@ -97,9 +97,9 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2147. Number of Ways to Divide a Long Corridor](../../2001-2500/2147-number-of-ways-to-divide-a-long-corridor/)
-- [2406. Divide Intervals Into Minimum Number of Groups](../../2001-2500/2406-divide-intervals-into-minimum-number-of-groups/)
-- [2493. Divide Nodes Into the Maximum Number of Groups](../../2001-2500/2493-divide-nodes-into-the-maximum-number-of-groups/)
+- [357. Count Numbers with Unique Digits](../../0001-0500/0357-count-numbers-with-unique-digits/)
+- [1248. Count Number of Nice Subarrays](../../1001-1500/1248-count-number-of-nice-subarrays/)
+- [1267. Count Servers that Communicate](../../1001-1500/1267-count-servers-that-communicate/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-the-digits-that-divide-a-number/)

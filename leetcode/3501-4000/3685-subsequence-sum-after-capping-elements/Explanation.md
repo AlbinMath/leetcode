@@ -134,7 +134,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [3165. Maximum Sum of Subsequence With Non-adjacent Elements](../../3001-3500/3165-maximum-sum-of-subsequence-with-non-adjacent-elements/)
 - [891. Sum of Subsequence Widths](../../0501-1000/0891-sum-of-subsequence-widths/)
-- [985. Sum of Even Numbers After Queries](../../0501-1000/0985-sum-of-even-numbers-after-queries/)
+- [1425. Constrained Subsequence Sum](../../1001-1500/1425-constrained-subsequence-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/subsequence-sum-after-capping-elements/)

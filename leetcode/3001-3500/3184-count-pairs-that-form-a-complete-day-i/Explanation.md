@@ -105,8 +105,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [3185. Count Pairs That Form a Complete Day II](../../3001-3500/3185-count-pairs-that-form-a-complete-day-ii/)
+- [3704. Count No-Zero Pairs That Sum to N](../../3501-4000/3704-count-no-zero-pairs-that-sum-to-n/)
 - [1442. Count Triplets That Can Form Two Arrays of Equal XOR](../../1001-1500/1442-count-triplets-that-can-form-two-arrays-of-equal-xor/)
-- [2791. Count Paths That Can Form a Palindrome in a Tree](../../2501-3000/2791-count-paths-that-can-form-a-palindrome-in-a-tree/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-pairs-that-form-a-complete-day-i/)

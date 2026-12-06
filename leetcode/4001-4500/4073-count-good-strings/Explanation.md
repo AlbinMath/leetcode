@@ -133,8 +133,8 @@ By utilizing **Tree & Graph**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2466. Count Ways To Build Good Strings](../../2001-2500/2466-count-ways-to-build-good-strings/)
-- [1397. Find All Good Strings](../../1001-1500/1397-find-all-good-strings/)
 - [1448. Count Good Nodes in Binary Tree](../../1001-1500/1448-count-good-nodes-in-binary-tree/)
+- [1534. Count Good Triplets](../../1501-2000/1534-count-good-triplets/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-good-strings/)

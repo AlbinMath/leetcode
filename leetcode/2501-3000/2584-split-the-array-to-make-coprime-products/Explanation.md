@@ -141,9 +141,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [2197. Replace Non-Coprime Numbers in Array](../../2001-2500/2197-replace-non-coprime-numbers-in-array/)
 - [410. Split Array Largest Sum](../../0001-0500/0410-split-array-largest-sum/)
 - [659. Split Array into Consecutive Subsequences](../../0501-1000/0659-split-array-into-consecutive-subsequences/)
+- [805. Split Array With Same Average](../../0501-1000/0805-split-array-with-same-average/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/split-the-array-to-make-coprime-products/)

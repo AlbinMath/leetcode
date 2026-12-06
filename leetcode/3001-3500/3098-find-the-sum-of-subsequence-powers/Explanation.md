@@ -179,8 +179,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2099. Find Subsequence of Length K With the Largest Sum](../../2001-2500/2099-find-subsequence-of-length-k-with-the-largest-sum/)
-- [1780. Check if Number is a Sum of Powers of Three](../../1501-2000/1780-check-if-number-is-a-sum-of-powers-of-three/)
-- [2787. Ways to Express an Integer as Sum of Powers](../../2501-3000/2787-ways-to-express-an-integer-as-sum-of-powers/)
+- [891. Sum of Subsequence Widths](../../0501-1000/0891-sum-of-subsequence-widths/)
+- [1425. Constrained Subsequence Sum](../../1001-1500/1425-constrained-subsequence-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-sum-of-subsequence-powers/)

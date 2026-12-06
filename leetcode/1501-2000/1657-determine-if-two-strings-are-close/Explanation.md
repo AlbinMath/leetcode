@@ -148,8 +148,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [1662. Check If Two String Arrays are Equivalent](../../1501-2000/1662-check-if-two-string-arrays-are-equivalent/)
-- [1704. Determine if String Halves Are Alike](../../1501-2000/1704-determine-if-string-halves-are-alike/)
 - [2068. Check Whether Two Strings are Almost Equivalent](../../2001-2500/2068-check-whether-two-strings-are-almost-equivalent/)
+- [2446. Determine if Two Events Have Conflict](../../2001-2500/2446-determine-if-two-events-have-conflict/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/determine-if-two-strings-are-close/)
