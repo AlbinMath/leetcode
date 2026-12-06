@@ -137,9 +137,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [799. Champagne Tower](../../0501-1000/0799-champagne-tower/)
 - [882. Reachable Nodes In Subdivided Graph](../../0501-1000/0882-reachable-nodes-in-subdivided-graph/)
 - [2368. Reachable Nodes With Restrictions](../../2001-2500/2368-reachable-nodes-with-restrictions/)
-- [2543. Check if Point Is Reachable](../../2501-3000/2543-check-if-point-is-reachable/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/best-reachable-tower/)

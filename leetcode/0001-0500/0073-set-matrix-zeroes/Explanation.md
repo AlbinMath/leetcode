@@ -155,9 +155,9 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [172. Factorial Trailing Zeroes](../../0001-0500/0172-factorial-trailing-zeroes/)
-- [283. Move Zeroes](../../0001-0500/0283-move-zeroes/)
-- [474. Ones and Zeroes](../../0001-0500/0474-ones-and-zeroes/)
+- [645. Set Mismatch](../../0501-1000/0645-set-mismatch/)
+- [757. Set Intersection Size At Least Two](../../0501-1000/0757-set-intersection-size-at-least-two/)
+- [762. Prime Number of Set Bits in Binary Representation](../../0501-1000/0762-prime-number-of-set-bits-in-binary-representation/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/set-matrix-zeroes/)

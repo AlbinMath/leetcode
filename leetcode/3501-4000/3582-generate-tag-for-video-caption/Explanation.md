@@ -112,8 +112,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3441. Minimum Cost Good Caption](../../3001-3500/3441-minimum-cost-good-caption/)
-- [591. Tag Validator](../../0501-1000/0591-tag-validator/)
+- [1024. Video Stitching](../../1001-1500/1024-video-stitching/)
+- [2456. Most Popular Video Creator](../../2001-2500/2456-most-popular-video-creator/)
 - [22. Generate Parentheses](../../0001-0500/0022-generate-parentheses/)
 
 ## LeetCode

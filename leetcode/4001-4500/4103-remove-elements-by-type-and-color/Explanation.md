@@ -136,7 +136,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [203. Remove Linked List Elements](../../0001-0500/0203-remove-linked-list-elements/)
-- [2038. Remove Colored Pieces if Both Neighbors are the Same Color](../../2001-2500/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color/)
+- [2672. Number of Adjacent Elements With the Same Color](../../2501-3000/2672-number-of-adjacent-elements-with-the-same-color/)
 - [3469. Find Minimum Cost to Remove Array Elements](../../3001-3500/3469-find-minimum-cost-to-remove-array-elements/)
 
 ## LeetCode

@@ -169,9 +169,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
+- [3634. Minimum Removals to Balance Array](../../3501-4000/3634-minimum-removals-to-balance-array/)
+- [2808. Minimum Seconds to Equalize a Circular Array](../../2501-3000/2808-minimum-seconds-to-equalize-a-circular-array/)
 - [453. Minimum Moves to Equal Array Elements](../../0001-0500/0453-minimum-moves-to-equal-array-elements/)
-- [462. Minimum Moves to Equal Array Elements II](../../0001-0500/0462-minimum-moves-to-equal-array-elements-ii/)
-- [1674. Minimum Moves to Make Array Complementary](../../1501-2000/1674-minimum-moves-to-make-array-complementary/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-moves-to-balance-circular-array/)

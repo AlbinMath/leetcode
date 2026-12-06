@@ -196,8 +196,8 @@ By utilizing **Prefix Sum**, each element is processed efficiently, ensuring opt
 
 ## Related Problems
 - [4113. Game of Divisible Sums](../../4001-4500/4113-game-of-divisible-sums/)
-- [368. Largest Divisible Subset](../../0001-0500/0368-largest-divisible-subset/)
-- [974. Subarray Sums Divisible by K](../../0501-1000/0974-subarray-sums-divisible-by-k/)
+- [45. Jump Game II](../../0001-0500/0045-jump-game-ii/)
+- [55. Jump Game](../../0001-0500/0055-jump-game/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/divisible-game/)

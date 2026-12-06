@@ -136,8 +136,8 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 
 ## Related Problems
 - [1473. Paint House III](../../1001-1500/1473-paint-house-iii/)
+- [1411. Number of Ways to Paint N × 3 Grid](../../1001-1500/1411-number-of-ways-to-paint-n-3-grid/)
 - [198. House Robber](../../0001-0500/0198-house-robber/)
-- [213. House Robber II](../../0001-0500/0213-house-robber-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/paint-house-iv/)

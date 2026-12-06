@@ -152,8 +152,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [3367. Maximize Sum of Weights after Edge Removals](../../3001-3500/3367-maximize-sum-of-weights-after-edge-removals/)
-- [3419. Minimize the Maximum Edge Weight of Graph](../../3001-3500/3419-minimize-the-maximum-edge-weight-of-graph/)
-- [3547. Maximum Sum of Edge Values in a Graph](../../3501-4000/3547-maximum-sum-of-edge-values-in-a-graph/)
+- [3558. Number of Ways to Assign Edge Weights I](../../3501-4000/3558-number-of-ways-to-assign-edge-weights-i/)
+- [3559. Number of Ways to Assign Edge Weights II](../../3501-4000/3559-number-of-ways-to-assign-edge-weights-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/modify-graph-edge-weights/)

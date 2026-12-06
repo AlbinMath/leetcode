@@ -354,8 +354,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [2834. Find the Minimum Possible Sum of a Beautiful Array](../../2501-3000/2834-find-the-minimum-possible-sum-of-a-beautiful-array/)
 - [1498. Number of Subsequences That Satisfy the Given Sum Condition](../../1001-1500/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/)
+- [2834. Find the Minimum Possible Sum of a Beautiful Array](../../2501-3000/2834-find-the-minimum-possible-sum-of-a-beautiful-array/)
 - [3082. Find the Sum of the Power of All Subsequences](../../3001-3500/3082-find-the-sum-of-the-power-of-all-subsequences/)
 
 ## LeetCode

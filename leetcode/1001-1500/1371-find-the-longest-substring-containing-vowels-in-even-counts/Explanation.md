@@ -109,8 +109,8 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1542. Find Longest Awesome Substring](../../1501-2000/1542-find-longest-awesome-substring/)
 - [1839. Longest Substring Of All Vowels in Order](../../1501-2000/1839-longest-substring-of-all-vowels-in-order/)
+- [1542. Find Longest Awesome Substring](../../1501-2000/1542-find-longest-awesome-substring/)
 - [2609. Find the Longest Balanced Substring of a Binary String](../../2501-3000/2609-find-the-longest-balanced-substring-of-a-binary-string/)
 
 ## LeetCode

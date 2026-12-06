@@ -129,7 +129,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [1822. Sign of the Product of an Array](../../1501-2000/1822-sign-of-the-product-of-an-array/)
 - [2149. Rearrange Array Elements by Sign](../../2001-2500/2149-rearrange-array-elements-by-sign/)
-- [66. Plus One](../../0001-0500/0066-plus-one/)
+- [84. Largest Rectangle in Histogram](../../0001-0500/0084-largest-rectangle-in-histogram/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/largest-plus-sign/)

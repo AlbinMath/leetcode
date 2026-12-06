@@ -95,9 +95,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
+- [3444. Minimum Increments for Target Multiples in an Array](../../3001-3500/3444-minimum-increments-for-target-multiples-in-an-array/)
 - [1. Two Sum](../../0001-0500/0001-two-sum/)
 - [39. Combination Sum](../../0001-0500/0039-combination-sum/)
-- [40. Combination Sum II](../../0001-0500/0040-combination-sum-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/sum-multiples/)

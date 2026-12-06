@@ -111,8 +111,8 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 
 ## Related Problems
 - [2610. Convert an Array Into a 2D Array With Conditions](../../2501-3000/2610-convert-an-array-into-a-2d-array-with-conditions/)
-- [1480. Running Sum of 1d Array](../../1001-1500/1480-running-sum-of-1d-array/)
 - [659. Split Array into Consecutive Subsequences](../../0501-1000/0659-split-array-into-consecutive-subsequences/)
+- [842. Split Array into Fibonacci Sequence](../../0501-1000/0842-split-array-into-fibonacci-sequence/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/convert-1d-array-into-2d-array/)

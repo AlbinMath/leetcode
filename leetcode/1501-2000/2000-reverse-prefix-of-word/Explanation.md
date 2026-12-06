@@ -114,9 +114,9 @@ By utilizing **Trie**, each element is processed efficiently, ensuring optimal p
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [3794. Reverse String Prefix](../../3501-4000/3794-reverse-string-prefix/)
 - [1455. Check If a Word Occurs As a Prefix of Any Word in a Sentence](../../1001-1500/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/)
-- [7. Reverse Integer](../../0001-0500/0007-reverse-integer/)
+- [3794. Reverse String Prefix](../../3501-4000/3794-reverse-string-prefix/)
+- [14. Longest Common Prefix](../../0001-0500/0014-longest-common-prefix/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/reverse-prefix-of-word/)

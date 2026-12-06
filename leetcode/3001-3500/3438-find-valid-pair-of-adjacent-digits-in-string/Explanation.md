@@ -119,9 +119,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [719. Find K-th Smallest Pair Distance](../../0501-1000/0719-find-k-th-smallest-pair-distance/)
-- [2342. Max Sum of a Pair With Equal Sum of Digits](../../2001-2500/2342-max-sum-of-a-pair-with-equal-sum-of-digits/)
-- [3979. Maximum Valid Pair Sum](../../3501-4000/3979-maximum-valid-pair-sum/)
+- [28. Find the Index of the First Occurrence in a String](../../0001-0500/0028-find-the-index-of-the-first-occurrence-in-a-string/)
+- [438. Find All Anagrams in a String](../../0001-0500/0438-find-all-anagrams-in-a-string/)
+- [678. Valid Parenthesis String](../../0501-1000/0678-valid-parenthesis-string/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-valid-pair-of-adjacent-digits-in-string/)

@@ -135,9 +135,9 @@ By utilizing **Sliding Window**, each element is processed efficiently, ensuring
 - **Follow-up:** How do you handle non-positive integer values in subarray sum windows?
 
 ## Related Problems
+- [2212. Maximum Points in an Archery Competition](../../2001-2500/2212-maximum-points-in-an-archery-competition/)
+- [2358. Maximum Number of Groups Entering a Competition](../../2001-2500/2358-maximum-number-of-groups-entering-a-competition/)
 - [464. Can I Win](../../0001-0500/0464-can-i-win/)
-- [2555. Maximize Win From Two Segments](../../2501-3000/2555-maximize-win-from-two-segments/)
-- [3175. Find The First Player to win K Games in a Row](../../3001-3500/3175-find-the-first-player-to-win-k-games-in-a-row/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-hours-of-training-to-win-a-competition/)

@@ -384,8 +384,8 @@ By utilizing **Trie**, each element is processed efficiently, ensuring optimal p
 
 ## Related Problems
 - [208. Implement Trie (Prefix Tree)](../../0001-0500/0208-implement-trie-prefix-tree/)
-- [775. Global and Local Inversions](../../0501-1000/0775-global-and-local-inversions/)
-- [3193. Count the Number of Inversions](../../3001-3500/3193-count-the-number-of-inversions/)
+- [14. Longest Common Prefix](../../0001-0500/0014-longest-common-prefix/)
+- [745. Prefix and Suffix Search](../../0501-1000/0745-prefix-and-suffix-search/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimize-inversions-in-a-prefix-tree/)

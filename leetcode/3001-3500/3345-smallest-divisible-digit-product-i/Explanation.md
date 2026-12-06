@@ -106,8 +106,8 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 
 ## Related Problems
 - [3348. Smallest Divisible Digit Product II](../../3001-3500/3348-smallest-divisible-digit-product-ii/)
-- [2040. Kth Smallest Product of Two Sorted Arrays](../../2001-2500/2040-kth-smallest-product-of-two-sorted-arrays/)
-- [3622. Check Divisibility by Digit Sum and Product](../../3501-4000/3622-check-divisibility-by-digit-sum-and-product/)
+- [2605. Form Smallest Number From Two Digit Arrays](../../2501-3000/2605-form-smallest-number-from-two-digit-arrays/)
+- [3448. Count Substrings Divisible By Last Digit](../../3001-3500/3448-count-substrings-divisible-by-last-digit/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/smallest-divisible-digit-product-i/)

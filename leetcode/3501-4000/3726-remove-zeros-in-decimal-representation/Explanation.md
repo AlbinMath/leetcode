@@ -98,9 +98,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2710. Remove Trailing Zeros From a String](../../2501-3000/2710-remove-trailing-zeros-from-a-string/)
 - [3697. Compute Decimal Representation](../../3501-4000/3697-compute-decimal-representation/)
-- [19. Remove Nth Node From End of List](../../0001-0500/0019-remove-nth-node-from-end-of-list/)
+- [2710. Remove Trailing Zeros From a String](../../2501-3000/2710-remove-trailing-zeros-from-a-string/)
+- [166. Fraction to Recurring Decimal](../../0001-0500/0166-fraction-to-recurring-decimal/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/remove-zeros-in-decimal-representation/)

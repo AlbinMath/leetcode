@@ -131,7 +131,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [3786. Total Sum of Interaction Cost in Tree Groups](../../3501-4000/3786-total-sum-of-interaction-cost-in-tree-groups/)
 - [3974. Maximum Total Sum of K Selected Elements](../../3501-4000/3974-maximum-total-sum-of-k-selected-elements/)
-- [477. Total Hamming Distance](../../0001-0500/0477-total-hamming-distance/)
+- [2708. Maximum Strength of a Group](../../2501-3000/2708-maximum-strength-of-a-group/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/sum-of-total-strength-of-wizards/)

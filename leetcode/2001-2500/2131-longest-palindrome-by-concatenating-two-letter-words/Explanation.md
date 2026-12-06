@@ -131,7 +131,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [2135. Count Words Obtained After Adding a Letter](../../2001-2500/2135-count-words-obtained-after-adding-a-letter/)
 - [3664. Two-Letter Card Game](../../3501-4000/3664-two-letter-card-game/)
-- [884. Uncommon Words from Two Sentences](../../0501-1000/0884-uncommon-words-from-two-sentences/)
+- [409. Longest Palindrome](../../0001-0500/0409-longest-palindrome/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/longest-palindrome-by-concatenating-two-letter-words/)

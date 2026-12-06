@@ -132,7 +132,7 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 - **Follow-up:** How does performance change if the array contains duplicate elements?
 
 ## Related Problems
-- [1667. Fix Names in a Table](../../1501-2000/1667-fix-names-in-a-table/)
+- [827. Making A Large Island](../../0501-1000/0827-making-a-large-island/)
 - [62. Unique Paths](../../0001-0500/0062-unique-paths/)
 - [63. Unique Paths II](../../0001-0500/0063-unique-paths-ii/)
 

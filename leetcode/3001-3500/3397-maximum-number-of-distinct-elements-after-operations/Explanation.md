@@ -113,9 +113,9 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [2442. Count Number of Distinct Integers After Reverse Operations](../../2001-2500/2442-count-number-of-distinct-integers-after-reverse-operations/)
 - [3396. Minimum Number of Operations to Make Elements in Array Distinct](../../3001-3500/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/)
 - [3779. Minimum Number of Operations to Have Distinct Elements](../../3501-4000/3779-minimum-number-of-operations-to-have-distinct-elements/)
+- [2442. Count Number of Distinct Integers After Reverse Operations](../../2001-2500/2442-count-number-of-distinct-integers-after-reverse-operations/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-number-of-distinct-elements-after-operations/)

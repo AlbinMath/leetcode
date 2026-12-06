@@ -121,7 +121,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [322. Coin Change](../../0001-0500/0322-coin-change/)
 - [3592. Inverse Coin Change](../../3501-4000/3592-inverse-coin-change/)
-- [3222. Find the Winning Player in Coin Game](../../3001-3500/3222-find-the-winning-player-in-coin-game/)
+- [860. Lemonade Change](../../0501-1000/0860-lemonade-change/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/coin-change-ii/)
