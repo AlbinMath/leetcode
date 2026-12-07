@@ -11,10 +11,10 @@ A comprehensive catalog of data structures utilized across all solved LeetCode p
 | **DP Table / Array** | 238 problems | [Browse DP Table / Array](./dp-table-array.md) |
 | **Dictionary / Hash Map** | 482 problems | [Browse Dictionary / Hash Map](./dictionary-hash-map.md) |
 | **Heap / Priority Queue** | 25 problems | [Browse Heap / Priority Queue](./heap-priority-queue.md) |
-| **Integer Bitmask** | 163 problems | [Browse Integer Bitmask](./integer-bitmask.md) |
+| **Integer Bitmask** | 164 problems | [Browse Integer Bitmask](./integer-bitmask.md) |
 | **Linked List / Pointer** | 17 problems | [Browse Linked List / Pointer](./linked-list-pointer.md) |
 | **Prefix Array** | 55 problems | [Browse Prefix Array](./prefix-array.md) |
-| **Primitive Types** | 170 problems | [Browse Primitive Types](./primitive-types.md) |
+| **Primitive Types** | 169 problems | [Browse Primitive Types](./primitive-types.md) |
 | **Recursion Tree** | 57 problems | [Browse Recursion Tree](./recursion-tree.md) |
 | **Relational Table** | 88 problems | [Browse Relational Table](./relational-table.md) |
 | **Sorted Array** | 183 problems | [Browse Sorted Array](./sorted-array.md) |

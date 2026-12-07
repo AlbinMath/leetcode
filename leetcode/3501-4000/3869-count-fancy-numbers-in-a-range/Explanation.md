@@ -184,7 +184,7 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 ## Related Problems
 - [1523. Count Odd Numbers in an Interval Range](../../1501-2000/1523-count-odd-numbers-in-an-interval-range/)
 - [2801. Count Stepping Numbers in Range](../../2501-3000/2801-count-stepping-numbers-in-range/)
-- [315. Count of Smaller Numbers After Self](../../0001-0500/0315-count-of-smaller-numbers-after-self/)
+- [201. Bitwise AND of Numbers Range](../../0001-0500/0201-bitwise-and-of-numbers-range/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-fancy-numbers-in-a-range/)

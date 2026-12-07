@@ -1,7 +1,7 @@
 # LeetCode 3000: Maximum Area of Longest Diagonal Rectangle
 
 **LeetCode Problem #3000 — Maximum Area of Longest Diagonal Rectangle**
-Solve LeetCode Maximum Area of Longest Diagonal Rectangle using JavaScript and Math & Logic. This solution finds the optimal result using Mathematical Simulation & Modular Arithmetic in O(n) time.
+Solve LeetCode Maximum Area of Longest Diagonal Rectangle using JavaScript and Bit Manipulation. This solution finds the optimal result using Bitwise Masking & Bit Shift in O(n) time.
 
 ## Problem Information
 | Property | Value |
@@ -10,9 +10,9 @@ Solve LeetCode Maximum Area of Longest Diagonal Rectangle using JavaScript and M
 | LeetCode | #3000 |
 | Difficulty | Easy |
 | Language | JavaScript |
-| Algorithm | Mathematical Simulation & Modular Arithmetic |
-| Data Structure | Primitive Types |
-| Pattern | Math & Logic |
+| Algorithm | Bitwise Masking & Bit Shift |
+| Data Structure | Integer Bitmask |
+| Pattern | Bit Manipulation |
 | Time Complexity | O(n) |
 | Space Complexity | O(1) |
 
@@ -42,7 +42,7 @@ So, the rectangle at index 1 has a greater diagonal length therefore we return a
 - **Explanation:** Length of diagonal is the same for both which is 5, so maximum area = 12.
 
 ## Key Insight
-Leverage **Math & Logic** with **Primitive Types** to process inputs efficiently and achieve optimal time and space complexity.
+Leverage **Bit Manipulation** with **Integer Bitmask** to process inputs efficiently and achieve optimal time and space complexity.
 
 ## Approach
 To solve **Maximum Area of Longest Diagonal Rectangle**, we observe the problem requirements and utilize the **Math & Logic** technique. We iterate through the inputs using **Mathematical Simulation & Modular Arithmetic**, leveraging a **Primitive Types** to efficiently manage state and achieve optimal complexity.
@@ -54,7 +54,7 @@ To solve **Maximum Area of Longest Diagonal Rectangle**, we observe the problem 
 
 ## Example Walkthrough
 1. **Input State:** We begin with `dimensions = [[9,3],[8,6]]`.
-2. **Processing Steps:** We apply **Mathematical Simulation & Modular Arithmetic** using our **Primitive Types**:
+2. **Processing Steps:** We apply **Bitwise Masking & Bit Shift** using our **Integer Bitmask**:
    - Initialize the state according to the problem setup.
    - Trace intermediate operations and invariant checks.
 3. **Result:** Arrive at the expected output `48`.
@@ -64,14 +64,14 @@ So, the rectangle at index 1 has a greater diagonal length therefore we return a
 
 ## Complexity Analysis
 - **Time Complexity:** O(n) — The algorithm processes input elements in optimal amortized time.
-- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Primitive Types.
+- **Space Complexity:** O(1) — Memory footprint corresponds to auxiliary storage for Integer Bitmask.
 
 ## Pattern
-**Math & Logic**
+**Bit Manipulation**
 
 ## Topics
-- Math
-- Simulation
+- Bit Manipulation
+- Bitwise Math
 
 ## Language
 JavaScript
@@ -103,7 +103,7 @@ var areaOfMaxDiagonal = function(dimensions) {
 ```
 
 ## Why This Works
-By utilizing **Math & Logic**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
+By utilizing **Bit Manipulation**, each element is processed efficiently, ensuring optimal performance while avoiding unnecessary re-computations.
 
 ## Common Mistakes
 1. Missing edge cases (empty inputs, boundary limits, negative values).

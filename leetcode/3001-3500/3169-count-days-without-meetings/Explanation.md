@@ -118,8 +118,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2409. Count Days Spent Together](../../2001-2500/2409-count-days-spent-together/)
-- [38. Count and Say](../../0001-0500/0038-count-and-say/)
-- [204. Count Primes](../../0001-0500/0204-count-primes/)
+- [3439. Reschedule Meetings for Maximum Free Time I](../../3001-3500/3439-reschedule-meetings-for-maximum-free-time-i/)
+- [3440. Reschedule Meetings for Maximum Free Time II](../../3001-3500/3440-reschedule-meetings-for-maximum-free-time-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/count-days-without-meetings/)

@@ -125,7 +125,7 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 ## Related Problems
 - [3732. Maximum Product of Three Elements After One Replacement](../../3501-4000/3732-maximum-product-of-three-elements-after-one-replacement/)
 - [3780. Maximum Sum of Three Numbers Divisible by Three](../../3501-4000/3780-maximum-sum-of-three-numbers-divisible-by-three/)
-- [152. Maximum Product Subarray](../../0001-0500/0152-maximum-product-subarray/)
+- [2455. Average Value of Even Numbers That Are Divisible by Three](../../2001-2500/2455-average-value-of-even-numbers-that-are-divisible-by-three/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/maximum-product-of-three-numbers/)

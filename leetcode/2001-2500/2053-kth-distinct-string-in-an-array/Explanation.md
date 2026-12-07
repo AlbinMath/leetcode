@@ -126,9 +126,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [215. Kth Largest Element in an Array](../../0001-0500/0215-kth-largest-element-in-an-array/)
-- [1545. Find Kth Bit in Nth Binary String](../../1501-2000/1545-find-kth-bit-in-nth-binary-string/)
-- [1985. Find the Kth Largest Integer in the Array](../../1501-2000/1985-find-the-kth-largest-integer-in-the-array/)
+- [2521. Distinct Prime Factors of Product of Array](../../2501-3000/2521-distinct-prime-factors-of-product-of-array/)
+- [2670. Find the Distinct Difference Array](../../2501-3000/2670-find-the-distinct-difference-array/)
+- [3396. Minimum Number of Operations to Make Elements in Array Distinct](../../3001-3500/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/)

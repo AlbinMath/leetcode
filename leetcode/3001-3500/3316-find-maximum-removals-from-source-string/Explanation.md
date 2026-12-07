@@ -147,7 +147,7 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 ## Related Problems
 - [2744. Find Maximum Number of String Pairs](../../2501-3000/2744-find-maximum-number-of-string-pairs/)
 - [3403. Find the Lexicographically Largest String From the Box I](../../3001-3500/3403-find-the-lexicographically-largest-string-from-the-box-i/)
-- [28. Find the Index of the First Occurrence in a String](../../0001-0500/0028-find-the-index-of-the-first-occurrence-in-a-string/)
+- [797. All Paths From Source to Target](../../0501-1000/0797-all-paths-from-source-to-target/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-maximum-removals-from-source-string/)

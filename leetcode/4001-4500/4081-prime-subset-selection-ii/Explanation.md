@@ -177,8 +177,8 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 
 ## Related Problems
 - [4079. Prime Subset Selection I](../../4001-4500/4079-prime-subset-selection-i/)
-- [4086. Minimum Interval Selection to Cover Target Intervals](../../4001-4500/4086-minimum-interval-selection-to-cover-target-intervals/)
-- [762. Prime Number of Set Bits in Binary Representation](../../0501-1000/0762-prime-number-of-set-bits-in-binary-representation/)
+- [368. Largest Divisible Subset](../../0001-0500/0368-largest-divisible-subset/)
+- [416. Partition Equal Subset Sum](../../0001-0500/0416-partition-equal-subset-sum/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/prime-subset-selection-ii/)

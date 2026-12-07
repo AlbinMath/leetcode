@@ -177,8 +177,8 @@ By utilizing **Stack & Queue**, each element is processed efficiently, ensuring 
 
 ## Related Problems
 - [3112. Minimum Time to Visit Disappearing Nodes](../../3001-3500/3112-minimum-time-to-visit-disappearing-nodes/)
-- [539. Minimum Time Difference](../../0501-1000/0539-minimum-time-difference/)
-- [1266. Minimum Time Visiting All Points](../../1001-1500/1266-minimum-time-visiting-all-points/)
+- [2849. Determine if a Cell Is Reachable at a Given Time](../../2501-3000/2849-determine-if-a-cell-is-reachable-at-a-given-time/)
+- [4084. Last Visited Cell in a Directional Grid](../../4001-4500/4084-last-visited-cell-in-a-directional-grid/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimum-time-to-visit-a-cell-in-a-grid/)

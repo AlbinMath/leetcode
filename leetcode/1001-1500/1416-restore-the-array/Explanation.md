@@ -116,8 +116,8 @@ By utilizing **Dynamic Programming**, each element is processed efficiently, ens
 
 ## Related Problems
 - [1743. Restore the Array From Adjacent Pairs](../../1501-2000/1743-restore-the-array-from-adjacent-pairs/)
-- [26. Remove Duplicates from Sorted Array](../../0001-0500/0026-remove-duplicates-from-sorted-array/)
-- [33. Search in Rotated Sorted Array](../../0001-0500/0033-search-in-rotated-sorted-array/)
+- [93. Restore IP Addresses](../../0001-0500/0093-restore-ip-addresses/)
+- [3668. Restore Finishing Order](../../3501-4000/3668-restore-finishing-order/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/restore-the-array/)

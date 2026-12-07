@@ -110,9 +110,9 @@ By utilizing **Bit Manipulation**, each element is processed efficiently, ensuri
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [1371. Find the Longest Substring Containing Vowels in Even Counts](../../1001-1500/1371-find-the-longest-substring-containing-vowels-in-even-counts/)
-- [1542. Find Longest Awesome Substring](../../1501-2000/1542-find-longest-awesome-substring/)
-- [2730. Find the Longest Semi-Repetitive Substring](../../2501-3000/2730-find-the-longest-semi-repetitive-substring/)
+- [1234. Replace the Substring for Balanced String](../../1001-1500/1234-replace-the-substring-for-balanced-string/)
+- [3713. Longest Balanced Substring I](../../3501-4000/3713-longest-balanced-substring-i/)
+- [3714. Longest Balanced Substring II](../../3501-4000/3714-longest-balanced-substring-ii/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/find-the-longest-balanced-substring-of-a-binary-string/)

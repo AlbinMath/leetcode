@@ -108,8 +108,8 @@ By utilizing **Math & Logic**, each element is processed efficiently, ensuring o
 
 ## Related Problems
 - [2019. The Score of Students Solving Math Expression](../../2001-2500/2019-the-score-of-students-solving-math-expression/)
-- [798. Smallest Rotation with Highest Score](../../0501-1000/0798-smallest-rotation-with-highest-score/)
-- [856. Score of Parentheses](../../0501-1000/0856-score-of-parentheses/)
+- [596. Classes With at Least 5 Students](../../0501-1000/0596-classes-with-at-least-5-students/)
+- [1280. Students and Examinations](../../1001-1500/1280-students-and-examinations/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/sort-the-students-by-their-kth-score/)

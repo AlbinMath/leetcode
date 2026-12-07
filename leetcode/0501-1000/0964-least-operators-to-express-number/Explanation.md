@@ -120,7 +120,7 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 ## Related Problems
 - [747. Largest Number At Least Twice of Others](../../0501-1000/0747-largest-number-at-least-twice-of-others/)
 - [1481. Least Number of Unique Integers after K Removals](../../1001-1500/1481-least-number-of-unique-integers-after-k-removals/)
-- [395. Longest Substring with At Least K Repeating Characters](../../0001-0500/0395-longest-substring-with-at-least-k-repeating-characters/)
+- [2787. Ways to Express an Integer as Sum of Powers](../../2501-3000/2787-ways-to-express-an-integer-as-sum-of-powers/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/least-operators-to-express-number/)

@@ -122,8 +122,8 @@ By utilizing **Binary Search**, each element is processed efficiently, ensuring 
 
 ## Related Problems
 - [637. Average of Levels in Binary Tree](../../0501-1000/0637-average-of-levels-in-binary-tree/)
-- [3750. Minimum Number of Flips to Reverse Binary String](../../3501-4000/3750-minimum-number-of-flips-to-reverse-binary-string/)
 - [1609. Even Odd Tree](../../1501-2000/1609-even-odd-tree/)
+- [2864. Maximum Odd Binary Number](../../2501-3000/2864-maximum-odd-binary-number/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/reverse-odd-levels-of-binary-tree/)

@@ -160,8 +160,8 @@ By utilizing **Prefix Sum**, each element is processed efficiently, ensuring opt
 
 ## Related Problems
 - [1375. Number of Times Binary String Is Prefix-Aligned](../../1001-1500/1375-number-of-times-binary-string-is-prefix-aligned/)
+- [1319. Number of Operations to Make Network Connected](../../1001-1500/1319-number-of-operations-to-make-network-connected/)
 - [1815. Maximum Number of Groups Getting Fresh Donuts](../../1501-2000/1815-maximum-number-of-groups-getting-fresh-donuts/)
-- [2358. Maximum Number of Groups Entering a Competition](../../2001-2500/2358-maximum-number-of-groups-entering-a-competition/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/number-of-prefix-connected-groups/)

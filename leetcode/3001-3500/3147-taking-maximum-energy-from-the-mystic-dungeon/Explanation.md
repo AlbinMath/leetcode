@@ -114,8 +114,8 @@ By utilizing **Heap**, each element is processed efficiently, ensuring optimal p
 
 ## Related Problems
 - [3259. Maximum Energy Boost From Two Drinks](../../3001-3500/3259-maximum-energy-boost-from-two-drinks/)
-- [1349. Maximum Students Taking Exam](../../1001-1500/1349-maximum-students-taking-exam/)
 - [1298. Maximum Candies You Can Get from Boxes](../../1001-1500/1298-maximum-candies-you-can-get-from-boxes/)
+- [1349. Maximum Students Taking Exam](../../1001-1500/1349-maximum-students-taking-exam/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/taking-maximum-energy-from-the-mystic-dungeon/)

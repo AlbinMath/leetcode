@@ -119,8 +119,8 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 
 ## Related Problems
 - [1526. Minimum Number of Increments on Subarrays to Form a Target Array](../../1501-2000/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array/)
-- [989. Add to Array-Form of Integer](../../0501-1000/0989-add-to-array-form-of-integer/)
 - [1712. Ways to Split Array Into Three Subarrays](../../1501-2000/1712-ways-to-split-array-into-three-subarrays/)
+- [2799. Count Complete Subarrays in an Array](../../2501-3000/2799-count-complete-subarrays-in-an-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/form-array-by-concatenating-subarrays-of-another-array/)

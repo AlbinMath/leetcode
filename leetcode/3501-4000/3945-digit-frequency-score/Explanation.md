@@ -100,9 +100,9 @@ By utilizing **Hash Map**, each element is processed efficiently, ensuring optim
 - **Follow-up:** Can you solve the problem in $O(1)$ extra space if the input array is sorted?
 
 ## Related Problems
-- [2968. Apply Operations to Maximize Frequency Score](../../2501-3000/2968-apply-operations-to-maximize-frequency-score/)
 - [4092. Binary Digit Score](../../4001-4500/4092-binary-digit-score/)
-- [192. Word Frequency](../../0001-0500/0192-word-frequency/)
+- [2968. Apply Operations to Maximize Frequency Score](../../2501-3000/2968-apply-operations-to-maximize-frequency-score/)
+- [233. Number of Digit One](../../0001-0500/0233-number-of-digit-one/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/digit-frequency-score/)

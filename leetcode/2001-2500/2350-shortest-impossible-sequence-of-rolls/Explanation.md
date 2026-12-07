@@ -117,9 +117,9 @@ By utilizing **Array / General**, each element is processed efficiently, ensurin
 - **Follow-up:** How would you scale this solution for large input streams?
 
 ## Related Problems
-- [214. Shortest Palindrome](../../0001-0500/0214-shortest-palindrome/)
-- [581. Shortest Unsorted Continuous Subarray](../../0501-1000/0581-shortest-unsorted-continuous-subarray/)
-- [748. Shortest Completing Word](../../0501-1000/0748-shortest-completing-word/)
+- [1155. Number of Dice Rolls With Target Sum](../../1001-1500/1155-number-of-dice-rolls-with-target-sum/)
+- [2568. Minimum Impossible OR](../../2501-3000/2568-minimum-impossible-or/)
+- [60. Permutation Sequence](../../0001-0500/0060-permutation-sequence/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/shortest-impossible-sequence-of-rolls/)

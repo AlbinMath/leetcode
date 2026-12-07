@@ -127,9 +127,9 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [1073. Adding Two Negabinary Numbers](../../1001-1500/1073-adding-two-negabinary-numbers/)
-- [2109. Adding Spaces to a String](../../2001-2500/2109-adding-spaces-to-a-string/)
-- [2135. Count Words Obtained After Adding a Letter](../../2001-2500/2135-count-words-obtained-after-adding-a-letter/)
+- [924. Minimize Malware Spread](../../0501-1000/0924-minimize-malware-spread/)
+- [928. Minimize Malware Spread II](../../0501-1000/0928-minimize-malware-spread-ii/)
+- [1675. Minimize Deviation in Array](../../1501-2000/1675-minimize-deviation-in-array/)
 
 ## LeetCode
 [View problem on LeetCode](https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression/)

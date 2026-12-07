@@ -129,8 +129,8 @@ By utilizing **Two Pointers**, each element is processed efficiently, ensuring o
 - **Follow-up:** Can this approach be extended to 3Sum or 4Sum variants?
 
 ## Related Problems
-- [2325. Decode the Message](../../2001-2500/2325-decode-the-message/)
-- [3295. Report Spam Message](../../3001-3500/3295-report-spam-message/)
+- [981. Time Based Key-Value Store](../../0501-1000/0981-time-based-key-value-store/)
+- [2151. Maximum Good People Based on Statements](../../2001-2500/2151-maximum-good-people-based-on-statements/)
 - [410. Split Array Largest Sum](../../0001-0500/0410-split-array-largest-sum/)
 
 ## LeetCode
